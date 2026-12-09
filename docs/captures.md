@@ -58,7 +58,7 @@ Les matchs affichés sont des exemples de démonstration.
 
 ## Sur ordinateur
 
-<img src="../assets/screenshots/desktop/cockpit-grille.jpg" alt="Le Cockpit AXION sur ordinateur, six matchs en grille avec leurs courbes" width="1000" />
+<img src="../assets/screenshots/desktop/cockpit-grille.jpg" alt="Le Cockpit AXION sur ordinateur, trois matchs en grille avec leurs courbes" width="1000" />
 
 <sub>Le Cockpit sur ordinateur, en grille.</sub>
 

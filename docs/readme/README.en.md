@@ -20,7 +20,7 @@ across more than 1,500 competitions. On the web, as an installable app and on An
 <br />
 <br />
 
-<img src="../../assets/screenshots/desktop/cockpit-grille.jpg" alt="The AXION Cockpit on desktop: six live matches, each with its two pressure curves" width="1000" />
+<img src="../../assets/screenshots/desktop/cockpit-grille.jpg" alt="The AXION Cockpit on desktop: live matches side by side, each with its two pressure curves" width="1000" />
 
 </div>
 

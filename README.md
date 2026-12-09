@@ -165,9 +165,9 @@ affiche « Stats indisponibles » et la courbe devient une estimation, signalée
 
 <div align="center">
 
-<img src="assets/screenshots/desktop/cockpit-grille.jpg" alt="Le Cockpit AXION sur ordinateur : six matchs en direct en grille, chacun avec ses deux courbes de pression, le score, la minute et l'indice de pression de chaque équipe" width="1000" />
+<img src="assets/screenshots/desktop/cockpit-grille.jpg" alt="Le Cockpit AXION sur ordinateur : les matchs en direct côte à côte, chacun avec ses deux courbes de pression, le score, la minute et l'indice de pression de chaque équipe" width="1000" />
 
-<sub>Le Cockpit sur ordinateur : six matchs en direct, deux courbes de pression par match.</sub>
+<sub>Le Cockpit sur ordinateur : les matchs en direct côte à côte, deux courbes de pression par match.</sub>
 
 </div>
 
