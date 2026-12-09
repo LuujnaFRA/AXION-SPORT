@@ -1,0 +1,32 @@
+name: Liens
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Vérifier les liens et les images
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 3
+            --accept 200,206,429
+            --exclude "^mailto:"
+            --exclude "play\.google\.com"
+            --exclude "x\.com"
+            --exclude "youtube\.com"
+            --exclude "github\.com/LuujnaFRA/AXION-SPORT/(security|issues)"
+            "./**/*.md"
+          fail: true

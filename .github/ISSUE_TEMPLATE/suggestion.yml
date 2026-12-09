@@ -1,0 +1,36 @@
+name: Suggestion
+description: Proposer une idée ou une amélioration pour AXION
+title: "[Suggestion] "
+labels:
+  - suggestion
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de partager votre idée. Pour un problème de compte ou d'abonnement, utilisez plutôt
+        le [support](https://axionsport.fr/contact). N'indiquez aucune donnée personnelle.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Domaine
+      options:
+        - Cockpit et cartes de match
+        - Courbes et indice PRYVX
+        - Filtres et alertes
+        - Application Android ou installable
+        - Guide, lexique, articles
+        - Autre
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Votre idée
+      description: Ce que vous aimeriez pouvoir faire, et dans quelle situation de match.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Pourquoi c'est utile
+      description: Ce que cela vous apporterait.

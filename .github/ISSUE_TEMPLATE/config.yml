@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support AXION (compte, abonnement, problème dans l'application)
+    url: https://axionsport.fr/contact
+    about: Le support répond sous 24 à 48 h ouvrées, sous 12 h pour les abonnés AXION Pro. Vous pouvez aussi écrire à axion.momentum@gmail.com.
+  - name: Signaler une faille de sécurité
+    url: https://github.com/LuujnaFRA/AXION-SPORT/security/advisories/new
+    about: Signalement privé. N'ouvrez pas d'issue publique pour une faille.
+  - name: Découvrir AXION
+    url: https://axionsport.fr
+    about: Le site officiel, le Cockpit en direct et le guide.
