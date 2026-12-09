@@ -4,10 +4,9 @@
 
 ## Nous contacter
 
-| Canal | Pour | |
+| Canal | Pour | Adresse |
 |---|---|---|
 | ✉️ E-mail | Toute demande | [axion.momentum@gmail.com](mailto:axion.momentum@gmail.com) |
-| 💬 Formulaire | Suivi de vos demandes depuis votre compte | [axionsport.fr/contact](https://axionsport.fr/contact) |
 
 ## Délais de réponse
 

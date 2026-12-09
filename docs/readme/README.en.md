@@ -85,7 +85,6 @@ Full terms: [axionsport.fr/cgv](https://axionsport.fr/cgv).
 ## Contact
 
 - Email: [axion.momentum@gmail.com](mailto:axion.momentum@gmail.com)
-- Contact form: [axionsport.fr/contact](https://axionsport.fr/contact)
 - Response within 24–48 business hours, under 12 hours for AXION Pro subscribers.
 
 ## Intellectual property

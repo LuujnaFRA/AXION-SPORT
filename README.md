@@ -69,7 +69,7 @@ hors-jeu et passes. Le résultat se lit en un coup d'œil, sous forme de deux co
 
 ## Pourquoi AXION
 
-| | |
+| Avantage | Ce que vous y gagnez |
 |---|---|
 | **Voir ce que le score cache** | Les courbes de pression montrent les temps forts, les sièges offensifs et les bascules, souvent avant que le score ne bouge. |
 | **Tous les matchs, un seul écran** | Le Cockpit réunit tous les matchs en direct de plus de 1 500 compétitions : championnats, coupes continentales, équipes réserves. |
@@ -291,10 +291,9 @@ Toutes les questions : [docs/faq.md](docs/faq.md).
 
 ## Support et contact
 
-| | |
+| Canal | Détail |
 |---|---|
 | ✉️ **E-mail** | [axion.momentum@gmail.com](mailto:axion.momentum@gmail.com) |
-| 💬 **Formulaire** | [axionsport.fr/contact](https://axionsport.fr/contact), avec suivi de vos demandes |
 | ⏱️ **Délai de réponse** | 24 à 48 h ouvrées · sous 12 h pour les abonnés AXION Pro |
 
 Une question avant de vous abonner, une suggestion ou une demande partenaire : écrivez-nous.
@@ -302,15 +301,11 @@ Plus d'informations dans [docs/support.md](docs/support.md).
 
 ## Liens officiels
 
-| | |
+| Canal | Lien |
 |---|---|
-| Site officiel | [axionsport.fr](https://axionsport.fr) |
-| Cockpit en direct | [axionsport.fr/terminal](https://axionsport.fr/terminal) |
-| Guide | [axionsport.fr/guide](https://axionsport.fr/guide) |
-| Application Android | [Google Play](https://play.google.com/store/apps/details?id=fr.axionsport.app) |
-| YouTube | [@AxionSportFR](https://www.youtube.com/@AxionSportFR) |
-| X | [@AxionSportFR](https://x.com/AxionSportFR) |
-| Informations légales | [Mentions légales](https://axionsport.fr/mentions) · [CGU](https://axionsport.fr/cgu) · [CGV](https://axionsport.fr/cgv) · [Confidentialité](https://axionsport.fr/confidentialite) |
+| 🌐 **Site officiel** | [axionsport.fr](https://axionsport.fr) |
+| 📱 **Application Android** | [Google Play](https://play.google.com/store/apps/details?id=fr.axionsport.app) |
+| ✉️ **E-mail** | [axion.momentum@gmail.com](mailto:axion.momentum@gmail.com) |
 
 Méfiez-vous des copies : AXION n'est distribué que sur axionsport.fr et sur Google Play.
 
