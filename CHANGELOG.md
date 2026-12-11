@@ -6,6 +6,31 @@ résumées dans [docs/evolutions.md](docs/evolutions.md).
 
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## [2.0.0] - 2026-12-11
+
+### Ajouté
+
+- 26 nouvelles captures de l'application réelle en thème clair : 18 sur ordinateur, 8 sur
+  smartphone, avec des matchs et un compte de démonstration fictifs.
+- Documentation du compte : [compte et profil](docs/compte-et-profil.md),
+  [niveaux et badges](docs/progression-et-badges.md) et [parrainage](docs/parrainage.md).
+- Gestion de l'abonnement (pause, résiliation, factures) dans [offres et abonnement](docs/offres.md).
+- Nouvel aperçu social du dépôt.
+
+### Modifié
+
+- README entièrement restructuré : chiffres clés, visite guidée, profil, niveaux et badges,
+  parrainage, abonnement, sécurité du compte, index de la documentation.
+- Galerie de captures, plateformes (langues et thèmes), évolutions, technologie et version
+  anglaise mises à jour.
+- Langues : l'application est présentée en français et en anglais.
+
+### Retiré
+
+- Anciennes captures en thème sombre.
+- Détails du calcul du moteur PRYVX, des règles exactes du filtre PRYVX Pression et des sources
+  de données : ils sont propriétaires.
+
 ## [1.0.0] - 2026-12-09
 
 ### Ajouté

@@ -18,6 +18,8 @@
 | Filtre PRYVX Pression | — | — | ✅ |
 | Alertes sonores et notifications | — | — | ✅ |
 | Appareils simultanés | — | 1 | **2** |
+| Niveaux, badges, profil personnalisé | — | ✅ | ✅ |
+| Matchs gratuits avec le parrainage | — | jusqu'à 6 au total | — |
 | Prix | Gratuit | Gratuit | Voir ci-dessous |
 
 ## AXION Pro
@@ -39,8 +41,29 @@
 
 </div>
 
+## Gérer son abonnement
+
+Tout se gère depuis l'onglet **Abonnement** de votre profil :
+
+| Action | Comment |
+|---|---|
+| **Voir sa formule** | Formule active, prix, date d'échéance et économie réalisée avec l'annuel. |
+| **Changer de carte** | Bouton « Modifier ma carte bancaire », sur une page sécurisée Stripe. |
+| **Faire une pause** | De 1 à 3 mois (trêve, intersaison, vacances), sans prélèvement ; l'abonnement reprend tout seul. |
+| **Résilier** | En un clic, sans frais ni motif (décret n° 2023-417) ; vos accès Pro restent garantis jusqu'à la fin de la période payée. |
+| **Télécharger ses factures** | Toutes les factures, depuis le profil ou le portail Stripe. |
+
+Un abonnement pris dans l'application Android se gère et se résilie depuis Google Play.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/17-offre-pro.jpg" alt="Comparatif Gratuit & Démo et AXION Pro illimité, avec le choix mensuel, semestriel ou annuel" /><br /><sub><b>Les offres</b></sub></td>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/07-abonnement.jpg" alt="Onglet Abonnement du profil" width="300" /><br /><sub><b>L'onglet Abonnement</b></sub></td>
+</tr>
+</table>
+
 ## Parrainage
 
-Invitez vos amis : chaque inscription par votre lien vous offre des matchs gratuits supplémentaires,
-et une semaine d'AXION Pro quand un filleul s'abonne. Les conditions exactes et les plafonds sont
-détaillés sur [axionsport.fr/parrainage](https://axionsport.fr/parrainage).
+Invitez vos amis : chaque inscription par votre lien vous offre un match gratuit de plus (jusqu'à
+6 au total), et vous recevez une semaine d'AXION Pro quand un filleul s'abonne (au maximum une
+tous les 6 mois). Détails : [Parrainage](parrainage.md).

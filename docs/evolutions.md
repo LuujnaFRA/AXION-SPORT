@@ -7,8 +7,12 @@ AXION évolue en continu. L'historique complet et détaillé des versions est pu
 
 ## Les grandes étapes
 
-| Version | Date | Nouveauté |
+| Étape | Date | Nouveauté |
 |---|---|---|
+| Profil et progression | Décembre 2026 | Niveaux d'analyste et 8 badges, bannières de profil, écran d'ouverture, appareils connectés, e-mails des matchs du soir et du lundi. |
+| Abonnement | Décembre 2026 | Mise en pause de 1 à 3 mois, résiliation en un clic, factures dans le profil. |
+| Parrainage | Décembre 2026 | Une semaine d'AXION Pro offerte quand un filleul s'abonne, en plus des matchs gratuits. |
+| Accueil | Novembre 2026 | Guide d'accueil après l'inscription, essai gratuit de 3 jours, programme de parrainage. |
 | Android 1.0.3 | 2026 | Application Android officielle sur Google Play, essai gratuit de 3 jours, menu « Matchs en direct » plus clair. |
 | v5.2.0 | Octobre 2026 | Filtre « Populaire » : les grandes affiches professionnelles en un clic. |
 | v5.1.0 | Octobre 2026 | Nouveau moteur PRYVX : un indice de pression fidèle au match, minute par minute. |

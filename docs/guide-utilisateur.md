@@ -26,7 +26,7 @@ votre adresse, le compte gratuit donne accès à **3 vrais matchs en direct** av
 
 ## 3. Lire une carte de match
 
-<img src="../assets/screenshots/mobile/02-cockpit.jpg" alt="Une carte de match dans le Cockpit" width="300" align="right" />
+<img src="../assets/screenshots/mobile/03-statistiques.jpg" alt="Une carte de match dans le Cockpit" width="300" align="right" />
 
 De haut en bas :
 

@@ -30,13 +30,12 @@ est financé uniquement par les abonnements AXION Pro.
 ## Lire les données
 
 ### Qu'est-ce que l'indice PRYVX ?
-L'indice de pression offensive d'une équipe, calculé chaque minute sur une échelle fixe de 0 à
-100, à partir des xG, tirs cadrés, corners, hors-jeu et passes. Les actions récentes pèsent le
-plus. Voir [Fonctionnalités](fonctionnalites.md#lindice-pryvx).
+L'indice de pression offensive d'une équipe, donné chaque minute sur une échelle fixe de 0 à
+100, à partir des statistiques officielles du match. Le détail du calcul est propriétaire. Voir [Fonctionnalités](fonctionnalites.md#lindice-pryvx).
 
 ### Comment fonctionne le filtre PRYVX Pression ?
-Il retient un match quand, au même instant : on est à la 70e minute ou plus, une équipe est menée
-de 1 à 3 buts sans carton rouge, et sa pression dépasse celle de l'adversaire d'au moins 30 points.
+Il retient un match quand, en fin de rencontre, une équipe menée prend nettement le dessus sur son
+adversaire. Le match sort du filtre dès que la situation change.
 
 ### Pourquoi seulement l'équipe menée ?
 Parce que c'est la situation la plus lisible : en fin de match, l'équipe qui perd doit attaquer,

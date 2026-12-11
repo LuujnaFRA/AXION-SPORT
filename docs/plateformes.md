@@ -17,7 +17,7 @@ vous suivent d'un appareil à l'autre. AXION Pro permet deux appareils connecté
 Ouvrez [axionsport.fr](https://axionsport.fr) dans un navigateur récent (Chrome, Edge, Firefox,
 Safari). Sur grand écran, le Cockpit affiche les matchs en grille.
 
-<img src="../assets/screenshots/desktop/cockpit-grille.jpg" alt="Le Cockpit sur ordinateur, en grille" width="800" />
+<img src="../assets/screenshots/desktop/02-cockpit.jpg" alt="Le Cockpit sur ordinateur, en grille" width="800" />
 
 ## Application installable (PWA)
 
@@ -50,5 +50,18 @@ n'est officiel.
 
 ## Langues
 
-L'interface et les pages publiques sont disponibles en **français**, **anglais**, **espagnol**,
-**portugais**, **allemand** et **italien**.
+L'application est disponible en **français** et en **anglais** : le drapeau, en haut de l'écran,
+change la langue à tout moment.
+
+## Thème clair ou sombre
+
+Le bouton soleil / lune de l'en-tête bascule entre le **thème clair** et le **thème sombre**. Le
+choix est mémorisé sur l'appareil.
+
+<table>
+<tr>
+<td width="33%" align="center"><img src="../assets/screenshots/mobile/01-accueil.jpg" alt="Accueil sur smartphone" /><br /><sub>Accueil</sub></td>
+<td width="33%" align="center"><img src="../assets/screenshots/mobile/02-cockpit.jpg" alt="Cockpit sur smartphone" /><br /><sub>Cockpit</sub></td>
+<td width="33%" align="center"><img src="../assets/screenshots/mobile/08-guide.jpg" alt="Guide sur smartphone" /><br /><sub>Guide</sub></td>
+</tr>
+</table>

@@ -2,48 +2,43 @@
 
 [← Documentation](README.md)
 
-Une présentation publique des choix techniques d'AXION. Le code source, le détail du moteur
-PRYVX et l'infrastructure sont propriétaires et ne sont pas publiés.
+Une présentation publique des choix techniques d'AXION. Le code source, le moteur PRYVX, ses
+calculs, les sources de données et l'infrastructure sont **propriétaires et ne sont pas publiés**.
 
 ## Vue d'ensemble
 
 ```mermaid
 flowchart LR
-    D["Données officielles<br/>des matchs en direct"] --> S["Serveurs AXION<br/>relevé continu"]
-    S --> P["Moteur PRYVX<br/>indice 0-100 par minute"]
-    P --> A["Application AXION<br/>web · PWA · Android"]
-    A --> U["Vous<br/>courbes, filtres, alertes"]
+    D["⚽ Données officielles<br/>des matchs en direct"] --> P["🧠 Moteur PRYVX<br/>indice 0-100 par minute"]
+    P --> A["📱 Application AXION<br/>web · PWA · Android"]
+    A --> U["👤 Vous<br/>courbes, filtres, alertes"]
 ```
 
-## Les briques
+## Les briques visibles
 
 | Domaine | Choix |
 |---|---|
-| Interface | React et TypeScript, conception mobile d'abord, thème clair et sombre |
-| Application installable | Progressive Web App : installation, mode hors connexion, notifications push |
+| Interface | Application web moderne en TypeScript, conçue mobile d'abord, thème clair et sombre |
+| Application installable | Progressive Web App : installation, plein écran, notifications push |
 | Android | Application publiée sur Google Play, même compte que le site |
-| Données sportives | Statistiques officielles fournies par API-Football, minute par minute |
-| Comptes | Connexion par e-mail ou Google, vérification de l'adresse, gestion des appareils |
+| Comptes | Connexion par e-mail vérifié ou Google, gestion des appareils connectés |
 | Paiements | Stripe sur le site, Google Play Billing sur Android |
-| Pages publiques | Rendu côté serveur pour les pages résultats, programme et classements, en six langues |
+| Langues | Français et anglais |
 
 ## Temps réel
 
-- Les matchs en cours sont relevés **chaque minute** côté serveur, pour que la courbe reste continue.
 - L'application se met à jour **toute seule**, toutes les 15 secondes avec AXION Pro (45 secondes en gratuit).
 - Entre deux mises à jour, les courbes **glissent** vers la nouvelle valeur au lieu de sauter.
+- Favoris, alertes, préférences et progression sont **synchronisés** entre vos appareils.
 
 ## Fiabilité des données
 
-AXION n'invente jamais de statistiques. Selon ce que fournit chaque compétition :
+AXION n'invente jamais de statistiques. Quand une compétition ne fournit pas de données
+suffisantes, la carte du match l'indique et la courbe est signalée comme une estimation.
 
-| Données disponibles | Ce que fait AXION |
-|---|---|
-| Statistiques d'équipe | La pression est mesurée minute par minute (cas idéal). |
-| Statistiques des joueurs seulement | PRYVX additionne celles des joueurs pour reconstituer celles de l'équipe. |
-| Aucune statistique | La carte affiche « Stats indisponibles » ; la courbe devient une estimation, signalée comme telle. |
+## Qualité
 
-## Performance
-
-Chargement progressif de l'application, mise en cache, transitions fluides : AXION est conçu
-pour rester rapide sur smartphone, même avec des centaines de matchs en direct.
+- **Tests automatisés** à chaque évolution, y compris des parcours complets dans le navigateur, sur ordinateur et sur smartphone.
+- **Mise à jour transparente** : une application restée ouverte passe d'elle-même à la nouvelle version après un déploiement.
+- **Performance** : chargement progressif, mise en cache et transitions fluides, pour rester rapide sur smartphone même avec des centaines de matchs en direct.
+- **Accessibilité** : navigation au clavier, contrastes soignés dans les deux thèmes.

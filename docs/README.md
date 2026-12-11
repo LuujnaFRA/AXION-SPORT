@@ -8,9 +8,18 @@ Commencez par le [README](../README.md) pour une vue d'ensemble.
 | Document | Contenu |
 |---|---|
 | [Fonctionnalités](fonctionnalites.md) | Tout ce que fait AXION, écran par écran |
-| [Captures d'écran](captures.md) | Les 12 écrans de l'application, sur mobile et grand écran |
-| [Plateformes](plateformes.md) | Site web, application installable (PWA), Android, langues |
-| [Offres et tarifs](offres.md) | Gratuit, démo, AXION Pro, essai, parrainage |
+| [Captures d'écran](captures.md) | 26 écrans de l'application, sur ordinateur et smartphone |
+| [Plateformes](plateformes.md) | Site web, application installable (PWA), Android, langues, thèmes |
+| [Évolutions](evolutions.md) | Les grandes étapes du produit |
+
+## Votre compte
+
+| Document | Contenu |
+|---|---|
+| [Compte et profil](compte-et-profil.md) | Avatar, bannières, écran d'ouverture, alertes et e-mails |
+| [Niveaux et badges](progression-et-badges.md) | Les quatre niveaux d'analyste, l'expérience et les huit badges |
+| [Parrainage](parrainage.md) | Matchs offerts et semaines d'AXION Pro pour vous et vos amis |
+| [Offres et abonnement](offres.md) | Gratuit, démo, AXION Pro, essai, pause, résiliation, factures |
 
 ## Utiliser
 
@@ -24,6 +33,5 @@ Commencez par le [README](../README.md) pour une vue d'ensemble.
 
 | Document | Contenu |
 |---|---|
-| [Technologie](technologie.md) | Ce qui fait tourner AXION, en version publique |
+| [Technologie](technologie.md) | Les choix techniques, en version publique |
 | [Confidentialité et sécurité](confidentialite-securite.md) | Données, paiements, cookies, sécurité du compte |
-| [Évolutions](evolutions.md) | Les grandes étapes du produit |
