@@ -12,19 +12,21 @@ Voici tout ce que l'application met à votre disposition pour y répondre.
 - [Les filtres](#les-filtres)
 - [Le Centre d'alertes](#le-centre-dalertes)
 - [Le partage en image](#le-partage-en-image)
-- [Guide, lexique et articles](#guide-lexique-et-articles)
+- [Le guide et l'aide intégrée](#le-guide-et-laide-intégrée)
+- [Lexique et articles](#lexique-et-articles)
 - [Les pages publiques](#les-pages-publiques)
 - [Le compte](#le-compte)
 
 ## Le Cockpit
 
-Le Cockpit ([axionsport.fr/terminal](https://axionsport.fr/terminal)) réunit **tous les matchs en
+Le Cockpit, ou liste des **Matchs en direct** ([axionsport.fr/terminal](https://axionsport.fr/terminal)), réunit **tous les matchs en
 direct** de plus de 1 500 compétitions : championnats, coupes continentales et équipes réserves.
 
 - Une carte par match : compétition, minute, score, indice de pression de chaque équipe et sa tendance.
 - Recherche instantanée par équipe ou par compétition.
-- Affichage en grille ou compact, filtre par compétition, thème clair ou sombre.
-- Mise à jour automatique, sans recharger la page : toutes les 15 secondes avec AXION Pro, 45 secondes en accès gratuit.
+- Tri, affichage en grille ou compact, zone du monde et championnat, thème clair ou sombre.
+- Un bouton « ? » ouvre le chapitre du guide utile : lire une carte, les filtres, rechercher et trier.
+- Actualisation automatique, sans recharger la page : toutes les 15 secondes avec AXION Pro, 45 secondes en accès gratuit.
 
 <img src="../assets/screenshots/desktop/02-cockpit.jpg" alt="Le Cockpit AXION : tous les matchs en direct sur un seul écran" width="800" />
 
@@ -51,7 +53,7 @@ Chaque équipe a sa courbe, **bleue à domicile, rouge à l'extérieur**, sur la
 - La courbe suit fidèlement chaque valeur, sans oscillation artificielle.
 - Les **buts et les cartons** sont placés à leur minute réelle, temps additionnel compris.
 - La mi-temps est matérialisée par une bande dédiée.
-- Entre deux mises à jour, la courbe glisse vers la nouvelle valeur, sans saut.
+- Entre deux actualisations, la courbe glisse vers la nouvelle valeur, sans saut.
 
 <img src="../assets/screenshots/desktop/05-faits-de-jeu.jpg" alt="Une carte de match : deux courbes de pression minute par minute et les faits de jeu" width="420" />
 
@@ -70,18 +72,21 @@ Quand une compétition ne fournit pas de statistiques, AXION ne les invente pas 
 
 ## Les filtres
 
-AXION propose huit filtres créés pour les situations de jeu qui comptent.
+Dix filtres, dont huit créés par AXION pour les situations de jeu qui comptent. L'accès gratuit
+utilise « Tous les matchs » ; AXION Pro ouvre les dix.
 
-| Filtre | Règle |
+| Filtre | Ce qu'il affiche |
 |---|---|
-| **PRYVX Pression** | En fin de match, une équipe menée prend nettement le dessus sur son adversaire. Le match sort du filtre dès que la situation change. |
-| **Populaire** | Les grandes affiches professionnelles, en un clic. |
-| **Forte pression** | Indice ≥ 75 pour au moins une équipe, quel que soit le score. |
-| **Match nul 70'+** | Égalité à partir de la 70e minute : la courbe montre qui pousse pour gagner. |
-| **Carton rouge** | Au moins un carton rouge dans le match. |
-| **Money Time (80'+)** | Les dix dernières minutes, temps additionnel et prolongations compris. |
-| **Mes favoris** | Les matchs marqués d'une étoile. |
-| **1re / 2e mi-temps** | Découpe le match par période. |
+| **Tous les matchs** | Tous les matchs en direct, sans condition. |
+| **Favoris** | Les matchs dont vous avez touché l'étoile. |
+| **PRYVX Pression** | En fin de match, une équipe menée, sans carton rouge, qui domine nettement son adversaire. Le match sort du filtre dès que la situation change. |
+| **Populaire** | Les compétitions professionnelles : grands championnats, 2es divisions, coupes nationales, coupes d'Europe et internationales. |
+| **1re mi-temps** | Les matchs entre la 1re et la 45e minute. |
+| **2e mi-temps** | Les matchs à partir de la 46e minute. |
+| **Carton rouge** | Au moins une expulsion dans le match. |
+| **Match nul 70'+** | Un score de parité à partir de la 70e minute : la courbe montre qui pousse pour gagner. |
+| **Forte pression (≥ 75 %)** | Une équipe atteint un indice PRYVX de 75 ou plus, quel que soit le score. |
+| **Money Time (80'+)** | Les matchs encore en cours à partir de la 80e minute. |
 
 Le filtre **PRYVX Pression** est le cœur d'AXION : il signale le moment où une équipe qui perd
 prend nettement l'ascendant, souvent avant que le score ne bouge… ou sans qu'il bouge.
@@ -96,7 +101,7 @@ Accessible depuis la cloche (AXION Pro). Pour chaque filtre, choisissez une **al
 <img src="../assets/screenshots/desktop/10-centre-alertes.jpg" alt="Le Centre d'alertes : notifications push, alertes sonores, volume et filtres surveillés" width="800" />
 
 - **Application ouverte** : chaque filtre surveillé sonne et notifie dès qu'un match y entre, une fois par match toutes les 15 minutes.
-- **Application fermée** : les notifications PRYVX Pression et celles de vos favoris (buts, cartons rouges, forte pression) arrivent sur chaque appareil activé.
+- **Application fermée** : les notifications des filtres choisis et celles de vos Favoris (but, but refusé, carton rouge, fin de match) arrivent sur chaque appareil activé.
 - **iPhone et iPad** : ajoutez AXION à l'écran d'accueil (iOS 16.4 ou plus récent) pour recevoir les notifications application fermée.
 
 ## Le partage en image
@@ -104,30 +109,42 @@ Accessible depuis la cloche (AXION Pro). Pour chaque filtre, choisissez une **al
 Le bouton de partage d'une carte génère une **image fidèle du match** ou du signal, avec ses
 courbes, prête à publier sur les réseaux sociaux ou à envoyer.
 
-## Guide, lexique et articles
+## Le guide et l'aide intégrée
 
-- **[Guide](https://axionsport.fr/guide)** : lire l'indice PRYVX, la courbe et le filtre PRYVX Pression, avec un simulateur sur trois matchs de démonstration.
+- **[Guide](https://axionsport.fr/guide)** en 9 chapitres : écrans annotés repère par repère, simulateur du filtre PRYVX Pression, récapitulatif, questions fréquentes, recherche et adresses directes par chapitre.
+- **Boutons « ? »** sur la liste des matchs, dans le Centre d'alertes et dans Mon compte : ils ouvrent le bon chapitre.
+- **[Vidéo de 40 secondes](https://axionsport.fr/tuto/)** sur un vrai match, sous-titrée en quatre langues.
+
+Détails : [Le guide et l'aide](guide-et-aide.md).
+
+## Lexique et articles
+
 - **[Lexique](https://axionsport.fr/lexique)** : les statistiques du football définies simplement, avec exemple (xG, xA, xGOT, PPDA, field tilt, pressing, bloc bas…).
 - **[Articles](https://axionsport.fr/articles)** : méthodes pour analyser un match, comprendre le momentum, comparer des équipes.
 
 ## Les pages publiques
 
-Mises à jour automatiquement, accessibles sans compte :
+Actualisées automatiquement, accessibles sans compte :
 
-- **[Matchs d'aujourd'hui](https://axionsport.fr/aujourdhui)** et **[de demain](https://axionsport.fr/demain)** : programme, avant-match et confrontations.
-- **[Résultats](https://axionsport.fr/resultats)** : chaque match terminé avec sa courbe de pression et un résumé chiffré.
+- **[Matchs d'aujourd'hui](https://axionsport.fr/aujourdhui)** et **[de demain](https://axionsport.fr/demain)** : le programme et les matchs en direct.
+- **Avant-match** : la forme des deux équipes et leurs confrontations récentes.
+- **Résumé de chaque match** : sa courbe de pression minute par minute, ses périodes et sa lecture en mots.
+- **[Résultats](https://axionsport.fr/resultats)** : tous les scores d'une journée, avec l'essentiel de la pression.
+- **Confrontations** : l'historique entre deux équipes.
 - **[Domination](https://axionsport.fr/domination)** : chaque lundi, le classement des matchs les plus dominés de la semaine.
 - **Pages clubs et compétitions**, par exemple [Real Madrid](https://axionsport.fr/club/real-madrid) ou [PSG](https://axionsport.fr/club/psg).
 - **[Widget à intégrer](https://axionsport.fr/integrer)** : la pression en direct sur un site ou un stream.
 
-Ces pages existent aussi en anglais.
+Ces pages existent en six langues : français, anglais, espagnol, portugais, allemand et italien.
+Détails : [Les pages des matchs](pages-des-matchs.md).
 
 ## Le compte
 
-- Connexion par **e-mail** ou **Google**, avec vérification de l'adresse.
+- Connexion par **e-mail** ou **Google** ; l'adresse e-mail se valide avec un **code à 6 chiffres**.
 - **Profil personnalisable** : avatar, bannière, écran d'ouverture, e-mails ([détails](compte-et-profil.md)).
 - **Niveaux et badges** : votre progression d'analyste ([détails](progression-et-badges.md)).
 - **Parrainage** : des matchs offerts pour vous et vos amis, et des semaines d'AXION Pro quand un filleul s'abonne ([conditions](parrainage.md)).
-- **Abonnement** : pause de 1 à 3 mois, résiliation en un clic, factures ([détails](offres.md)).
+- **Série de connexion** : de 1 match en plus à 3 jours jusqu'à un Pass Pro de 7 jours à 60 jours ([détails](compte-et-profil.md#la-série-de-connexion)).
+- **Abonnement** : pause d'intersaison de 1 semaine à 1 mois une fois par an, résiliation en un clic, factures ([détails](offres.md)).
 - **Sécurité** : appareils connectés, export et suppression des données ([détails](confidentialite-securite.md)).
-- Un seul compte sur le site, l'application installable et Android.
+- Un seul compte sur le site, l'application installable, Android et l'écran d'accueil de l'iPhone.

@@ -12,12 +12,14 @@ sont **purement visuels** : aucun droit, aucun accès et aucun abonnement n'en d
 
 ## Les niveaux
 
+<img src="../assets/icons/badges.svg" width="28" alt="" />
+
 | Niveau | À partir de |
 |---|---:|
-| 🥉 **Rookie** | 0 XP |
-| 🥈 **Analyste** | 300 XP |
-| 🥇 **Expert** | 1 500 XP |
-| 🏆 **Légende** | 6 000 XP |
+| **Rookie** | 0 XP |
+| **Analyste** | 300 XP |
+| **Expert** | 1 500 XP |
+| **Légende** | 6 000 XP |
 
 Une barre de progression indique l'expérience qui vous sépare du niveau suivant. Trois compteurs
 l'accompagnent : **matchs suivis**, **alertes reçues** et **jours actifs**.
@@ -43,14 +45,14 @@ Huit badges, du plus accessible au plus rare :
 
 | Badge | Comment l'obtenir |
 |---|---|
-| ⚽ **Premier match** | Suivre son premier match. |
-| 📺 **Multiplex** | Suivre 5 matchs le même jour. |
-| 🔥 **Une semaine** | Venir 7 jours d'affilée. |
-| 🌙 **Noctambule** | Suivre un match en direct entre minuit et 5 h. |
-| ↗️ **A vu la remontée** | Suivre en direct un match où une équipe menée de 2 buts revient au score. |
-| 5️⃣0️⃣ **50 matchs** | 50 matchs suivis au total. |
-| 🔔 **100 alertes** | 100 alertes reçues dans l'application. |
-| 🗓️ **Un mois** | Venir 30 jours d'affilée. |
+| **Premier match** | Suivre son premier match. |
+| **Multiplex** | Suivre 5 matchs le même jour. |
+| **Une semaine** | Venir 7 jours d'affilée. |
+| **Noctambule** | Suivre un match en direct entre minuit et 5 h. |
+| **A vu la remontée** | Suivre en direct un match où une équipe menée de 2 buts revient au score. |
+| **50 matchs** | 50 matchs suivis au total. |
+| **100 alertes** | 100 alertes reçues dans l'application. |
+| **Un mois** | Venir 30 jours d'affilée. |
 
 Chaque badge obtenu affiche sa date d'obtention. Un nouveau niveau ou un nouveau badge est
 célébré à l'écran au moment où vous le débloquez.
@@ -61,3 +63,6 @@ célébré à l'écran au moment où vous le débloquez.
 compte, pas à l'appareil.
 
 **Faut-il être abonné ?** Non : niveaux et badges sont disponibles dès le compte gratuit.
+
+**Et la série de connexion ?** Elle est distincte de l'expérience et rapporte de vrais avantages
+(matchs, filtre PRYVX Pression, Pass Pro) : voir [Compte et profil](compte-et-profil.md#la-série-de-connexion).

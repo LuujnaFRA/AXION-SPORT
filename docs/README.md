@@ -1,37 +1,40 @@
 # Documentation AXION
 
-La documentation publique d'AXION, le terminal d'analyse de la pression football en direct.
-Commencez par le [README](../README.md) pour une vue d'ensemble.
+La documentation publique d'AXION, l'application d'analyse de la pression football en direct.
+Commencez par le [README](../README.md) pour une vue d'ensemble, ou par la
+[vidéo de 40 secondes](https://axionsport.fr/tuto/).
 
 ## Découvrir
 
-| Document | Contenu |
-|---|---|
-| [Fonctionnalités](fonctionnalites.md) | Tout ce que fait AXION, écran par écran |
-| [Captures d'écran](captures.md) | 26 écrans de l'application, sur ordinateur et smartphone |
-| [Plateformes](plateformes.md) | Site web, application installable (PWA), Android, langues, thèmes |
-| [Évolutions](evolutions.md) | Les grandes étapes du produit |
-
-## Votre compte
-
-| Document | Contenu |
-|---|---|
-| [Compte et profil](compte-et-profil.md) | Avatar, bannières, écran d'ouverture, alertes et e-mails |
-| [Niveaux et badges](progression-et-badges.md) | Les quatre niveaux d'analyste, l'expérience et les huit badges |
-| [Parrainage](parrainage.md) | Matchs offerts et semaines d'AXION Pro pour vous et vos amis |
-| [Offres et abonnement](offres.md) | Gratuit, démo, AXION Pro, essai, pause, résiliation, factures |
+| | Document | Contenu |
+|:---:|---|---|
+| <img src="../assets/icons/cockpit.svg" width="24" alt="" /> | [Fonctionnalités](fonctionnalites.md) | Tout ce que fait AXION, écran par écran, et les 10 filtres |
+| <img src="../assets/icons/pages.svg" width="24" alt="" /> | [Les pages des matchs](pages-des-matchs.md) | Matchs du jour, avant-match, résumé, résultats, confrontations, domination, bandeau à intégrer |
+| <img src="../assets/icons/video.svg" width="24" alt="" /> | [Captures d'écran](captures.md) | 40 écrans de l'application, sur ordinateur et smartphone |
+| <img src="../assets/icons/mobile.svg" width="24" alt="" /> | [Plateformes](plateformes.md) | Site web, application installable, Android, iPhone, langues, thèmes |
+| <img src="../assets/icons/courbe.svg" width="24" alt="" /> | [Évolutions](evolutions.md) | Les grandes étapes du produit |
 
 ## Utiliser
 
-| Document | Contenu |
-|---|---|
-| [Guide d'utilisation](guide-utilisateur.md) | Lire la pression, utiliser le Cockpit, les filtres et les alertes |
-| [Questions fréquentes](faq.md) | Les réponses aux questions les plus courantes |
-| [Support](support.md) | Contacter l'équipe, délais, signaler un problème |
+| | Document | Contenu |
+|:---:|---|---|
+| <img src="../assets/icons/guide.svg" width="24" alt="" /> | [Guide d'utilisation](guide-utilisateur.md) | Le parcours rapide : compte, carte, courbe, filtres, alertes |
+| <img src="../assets/icons/aide.svg" width="24" alt="" /> | [Le guide et l'aide](guide-et-aide.md) | Le guide en 9 chapitres, le simulateur, les boutons « ? » et la vidéo |
+| <img src="../assets/icons/info.svg" width="24" alt="" /> | [Questions fréquentes](faq.md) | Les réponses aux questions les plus courantes |
+| <img src="../assets/icons/mail.svg" width="24" alt="" /> | [Support](support.md) | Contacter l'équipe, délais de réponse, signaler un problème |
+
+## Votre compte
+
+| | Document | Contenu |
+|:---:|---|---|
+| <img src="../assets/icons/compte.svg" width="24" alt="" /> | [Compte et profil](compte-et-profil.md) | Avatar, bannières, écran d'ouverture, e-mails, série de connexion |
+| <img src="../assets/icons/badges.svg" width="24" alt="" /> | [Niveaux et badges](progression-et-badges.md) | Les quatre niveaux d'analyste, l'expérience et les huit badges |
+| <img src="../assets/icons/parrainage.svg" width="24" alt="" /> | [Parrainage](parrainage.md) | Matchs offerts et semaines d'AXION Pro pour vous et vos amis |
+| <img src="../assets/icons/pause.svg" width="24" alt="" /> | [Offres et abonnement](offres.md) | Accès gratuit, AXION Pro, essai, pause d'intersaison, résiliation |
 
 ## Comprendre
 
-| Document | Contenu |
-|---|---|
-| [Technologie](technologie.md) | Les choix techniques, en version publique |
-| [Confidentialité et sécurité](confidentialite-securite.md) | Données, paiements, cookies, sécurité du compte |
+| | Document | Contenu |
+|:---:|---|---|
+| <img src="../assets/icons/pryvx.svg" width="24" alt="" /> | [Technologie](technologie.md) | Le moteur PRYVX en version publique, le temps réel, les agents IA |
+| <img src="../assets/icons/securite.svg" width="24" alt="" /> | [Confidentialité et sécurité](confidentialite-securite.md) | Données, paiements, cookies, sécurité du compte |

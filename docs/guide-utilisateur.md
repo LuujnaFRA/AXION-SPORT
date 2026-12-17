@@ -2,8 +2,9 @@
 
 [← Documentation](README.md)
 
-Ce guide vous accompagne de la première ouverture à la lecture d'un signal PRYVX Pression.
-Le guide interactif complet, avec simulateur, se trouve sur [axionsport.fr/guide](https://axionsport.fr/guide).
+Ce parcours rapide vous accompagne de la première ouverture à la lecture d'un signal PRYVX Pression.
+Le guide complet, en 9 chapitres avec écrans annotés et simulateur, se trouve sur
+[axionsport.fr/guide](https://axionsport.fr/guide) ; il est présenté dans [Le guide et l'aide](guide-et-aide.md).
 
 - [1. Découvrir AXION en 1 minute](#1-découvrir-axion-en-1-minute)
 - [2. Créer son compte](#2-créer-son-compte)
@@ -16,13 +17,16 @@ Le guide interactif complet, avec simulateur, se trouve sur [axionsport.fr/guide
 
 ## 1. Découvrir AXION en 1 minute
 
-Ouvrez [axionsport.fr](https://axionsport.fr) et lancez la **démo** : 32 matchs fictifs simulés,
-sans compte ni carte bancaire. Vous y voyez exactement le Cockpit, les courbes et les filtres.
+Regardez la [vidéo de 40 secondes](https://axionsport.fr/tuto/) : sur un vrai match, la pression
+de Paris monte avant le but. Vous y voyez la liste des matchs en direct, la courbe de pression et le
+filtre PRYVX Pression.
 
 ## 2. Créer son compte
 
-Cliquez sur **Connexion**, puis inscrivez-vous par e-mail ou avec Google. Après vérification de
-votre adresse, le compte gratuit donne accès à **3 vrais matchs en direct** avec leur courbe.
+Cliquez sur **Connexion**, puis inscrivez-vous par e-mail ou avec Google. Saisissez le **code à
+6 chiffres** reçu par e-mail : il se valide tout seul au dernier chiffre. Le compte gratuit donne
+alors accès à **3 vrais matchs en direct** avec leur courbe (jusqu'à 6 avec le parrainage), et
+l'essai de 3 jours ouvre AXION Pro.
 
 ## 3. Lire une carte de match
 
@@ -50,7 +54,7 @@ L'échelle est la même pour tous les matchs : un 80 en Ligue 1 se compare à un
 
 ## 5. Utiliser les filtres
 
-Les filtres se trouvent en haut du Cockpit (AXION Pro). Un clic affiche uniquement les matchs
+Les filtres se trouvent en haut de la liste des matchs (AXION Pro). Un clic affiche uniquement les matchs
 concernés ; le compteur indique combien de matchs y correspondent en ce moment.
 
 | Si vous cherchez… | Utilisez |
@@ -60,7 +64,11 @@ concernés ; le compteur indique combien de matchs y correspondent en ce moment.
 | Une fin de match indécise | **Match nul 70'+** |
 | Un match à dix contre onze | **Carton rouge** |
 | Les dernières minutes de tous les matchs | **Money Time (80'+)** |
-| Vos équipes | **Mes favoris** |
+| Les grandes affiches | **Populaire** |
+| Vos équipes | **Favoris** |
+
+Le bouton **« ? »**, à gauche de la barre de filtres, ouvre le chapitre du guide sur les filtres.
+Le guide contient aussi un **simulateur** pour tester la règle du filtre PRYVX Pression.
 
 ## 6. Lire un signal PRYVX Pression
 
@@ -75,15 +83,17 @@ Le signal décrit une domination mesurée. Ce n'est pas une prédiction : une é
 
 ## 7. Activer les alertes
 
-1. Ouvrez la **cloche** du Centre d'alertes.
-2. Pour chaque filtre, activez le **son**, la **notification**, ou les deux.
-3. Autorisez les notifications quand votre navigateur ou votre téléphone le demande.
+1. Ouvrez la **cloche** du Centre d'alertes (AXION Pro).
+2. Activez **Notifications push** et acceptez la demande de votre téléphone ou de votre navigateur.
+3. Pour chaque filtre, activez le **son**, la **notification**, ou les deux.
+4. Ajoutez vos matchs en **Favoris** : but, but refusé, carton rouge et fin de match vous sont signalés,
+   même application fermée.
 
 Sur iPhone, ajoutez d'abord AXION à l'écran d'accueil (voir [Plateformes](plateformes.md#iphone-et-ipad)).
 
 ## 8. Gérer son abonnement
 
-- **Sur le site** : espace client, résiliation ou réactivation en un clic.
+- **Sur le site** : onglet Abonnement de Mon compte : pause d'intersaison, résiliation en un clic, factures.
 - **Sur Android** : abonnement géré depuis Google Play › Paiements et abonnements.
 
-Les détails des offres sont dans [Offres et tarifs](offres.md).
+Les détails des offres sont dans [Offres et abonnement](offres.md).

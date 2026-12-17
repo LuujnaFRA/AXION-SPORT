@@ -3,11 +3,15 @@
 [← Documentation](README.md)
 
 Les écrans réels de l'application AXION, en **thème clair**, sur ordinateur et sur smartphone.
-Les matchs, les équipes et le compte visibles sont **fictifs** : ce sont des données de démonstration.
+Les **comptes** visibles sont **fictifs**. Les écrans de l'application connectée utilisent des
+matchs de démonstration ; les pages publiques montrent de vrais matchs, et les exemples du guide
+sont signalés comme fictifs. 40 captures : 29 sur ordinateur, 11 sur smartphone.
 
 ## Sommaire
 
 - [Sur ordinateur](#sur-ordinateur)
+- [Le guide et l'aide](#le-guide-et-laide)
+- [Les pages des matchs](#les-pages-des-matchs)
 - [Cartes de match](#cartes-de-match)
 - [Le compte](#le-compte)
 - [Sur smartphone](#sur-smartphone)
@@ -38,15 +42,9 @@ Les matchs, les équipes et le compte visibles sont **fictifs** : ce sont des do
 
 <sub>Son et notification, filtre par filtre.</sub>
 
-### Guide
+### Journal des nouveautés
 
-<img src="../assets/screenshots/desktop/11-guide.jpg" alt="Guide : Lire la pression pas à pas" width="900" />
-
-<sub>Lire la pression pas à pas.</sub>
-
-### Journal des mises à jour
-
-<img src="../assets/screenshots/desktop/12-journal-des-mises-a-jour.jpg" alt="Journal des mises à jour : Chaque nouveauté, datée" width="900" />
+<img src="../assets/screenshots/desktop/12-journal-des-mises-a-jour.jpg" alt="Journal des nouveautés : chaque évolution, datée" width="900" />
 
 <sub>Chaque nouveauté, datée.</sub>
 
@@ -86,6 +84,40 @@ Les matchs, les équipes et le compte visibles sont **fictifs** : ce sont des do
 
 <sub>Les ligues et les pays qui ont le plus de matchs en direct, par zone.</sub>
 
+## Le guide et l'aide
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/19-guide.jpg" alt="L'accueil du guide en 9 chapitres" /><br /><sub><b>Le guide</b> · 9 chapitres et leur durée de lecture</sub></td>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/20-guide-carte-annotee.jpg" alt="La carte d'un match annotée dans le guide" /><br /><sub><b>Écran annoté</b> · 10 repères expliqués</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/21-guide-simulateur.jpg" alt="Le simulateur du filtre PRYVX Pression" /><br /><sub><b>Simulateur</b> · la règle du filtre, condition par condition</sub></td>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/22-guide-compte.jpg" alt="Le chapitre du guide sur le compte et l'abonnement" /><br /><sub><b>Votre compte</b> · profil, sécurité, abonnement, parrainage</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/23-aide-contextuelle.jpg" alt="Le bouton « ? » de la liste des matchs et son menu" /><br /><sub><b>Bouton « ? »</b> · le bon chapitre sans quitter l'écran</sub></td>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/24-video-tuto.jpg" alt="La page de la vidéo AXION en 40 secondes" /><br /><sub><b>Vidéo de 40 secondes</b> · sur un vrai match</sub></td>
+</tr>
+</table>
+
+## Les pages des matchs
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/25-resume-de-match.jpg" alt="Le résumé d'un match avec sa courbe de pression" /><br /><sub><b>Résumé d'un match</b> · la pression minute par minute</sub></td>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/27-resultats-du-jour.jpg" alt="Les résultats du jour" /><br /><sub><b>Résultats du jour</b> · l'essentiel puis tous les scores</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/28-matchs-du-jour.jpg" alt="Les matchs du jour en direct" /><br /><sub><b>Matchs du jour</b> · programme et direct</sub></td>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/26-domination-de-la-semaine.jpg" alt="Les matchs les plus dominés de la semaine" /><br /><sub><b>Domination de la semaine</b> · chaque lundi</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/29-confrontations.jpg" alt="L'historique des confrontations entre deux équipes" /><br /><sub><b>Confrontations</b> · l'historique entre deux équipes</sub></td>
+<td width="50%" align="center" valign="top"><img src="../assets/screenshots/desktop/30-integrer-axion.jpg" alt="La page Intégrer AXION" /><br /><sub><b>Intégrer AXION</b> · un bandeau gratuit pour un site ou un stream</sub></td>
+</tr>
+</table>
+
 ## Cartes de match
 
 <table>
@@ -111,7 +143,7 @@ Les matchs, les équipes et le compte visibles sont **fictifs** : ce sont des do
 <table>
 <tr>
 <td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/01-accueil.jpg" alt="Accueil sur smartphone" /><br /><sub><b>Accueil</b></sub></td>
-<td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/02-cockpit.jpg" alt="Cockpit sur smartphone" /><br /><sub><b>Cockpit</b></sub></td>
+<td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/02-cockpit.jpg" alt="Matchs en direct sur smartphone" /><br /><sub><b>Matchs en direct</b></sub></td>
 <td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/03-statistiques.jpg" alt="Courbe et statistiques sur smartphone" /><br /><sub><b>Courbe et statistiques</b></sub></td>
 <td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/04-profil.jpg" alt="Profil sur smartphone" /><br /><sub><b>Profil</b></sub></td>
 </tr>
@@ -119,6 +151,12 @@ Les matchs, les équipes et le compte visibles sont **fictifs** : ce sont des do
 <td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/05-badges.jpg" alt="Niveau et badges sur smartphone" /><br /><sub><b>Niveau et badges</b></sub></td>
 <td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/06-parrainage.jpg" alt="Parrainage sur smartphone" /><br /><sub><b>Parrainage</b></sub></td>
 <td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/07-abonnement.jpg" alt="Abonnement sur smartphone" /><br /><sub><b>Abonnement</b></sub></td>
-<td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/08-guide.jpg" alt="Guide sur smartphone" /><br /><sub><b>Guide</b></sub></td>
+<td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/09-guide-carte.jpg" alt="Le guide sur smartphone : la carte annotée" /><br /><sub><b>Guide</b></sub></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/10-guide-simulateur.jpg" alt="Le simulateur sur smartphone" /><br /><sub><b>Simulateur</b></sub></td>
+<td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/11-resume-de-match.jpg" alt="Le résumé d'un match sur smartphone" /><br /><sub><b>Résumé d'un match</b></sub></td>
+<td width="25%" align="center" valign="top"><img src="../assets/screenshots/mobile/12-video-tuto.jpg" alt="La vidéo de 40 secondes sur smartphone" /><br /><sub><b>Vidéo de 40 secondes</b></sub></td>
+<td width="25%"></td>
 </tr>
 </table>

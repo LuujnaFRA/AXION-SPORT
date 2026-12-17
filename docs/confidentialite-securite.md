@@ -22,7 +22,7 @@ Un résumé des engagements d'AXION. Les textes qui font foi sont la
 
 ## Compte
 
-- Connexion par e-mail vérifié ou par Google.
+- Connexion par e-mail, validé par un code à 6 chiffres, ou par Google.
 - Sessions sécurisées et chiffrées, deux appareils connectés en même temps avec AXION Pro.
 - **Appareils connectés** : chaque appareil avec sa dernière activité, et déconnexion à distance en un clic.
 - **Mot de passe** : modification à tout moment, avec générateur de mot de passe fort.

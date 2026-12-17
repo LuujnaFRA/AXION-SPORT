@@ -6,6 +6,36 @@ résumées dans [docs/evolutions.md](docs/evolutions.md).
 
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## [3.0.0] - 2026-12-17
+
+### Ajouté
+
+- README traduit en espagnol et en portugais, en plus du français et de l'anglais.
+- [Les pages des matchs](docs/pages-des-matchs.md) : matchs du jour, avant-match, résumé, résultats,
+  confrontations, domination de la semaine et bandeau « Intégrer AXION », en six langues.
+- [Le guide et l'aide](docs/guide-et-aide.md) : le nouveau guide en 9 chapitres, les écrans annotés,
+  le simulateur, les boutons « ? » et la vidéo de 40 secondes.
+- 17 nouvelles captures (12 sur ordinateur, 5 sur smartphone) et une nouvelle image d'ouverture.
+- 34 icônes SVG aux couleurs d'AXION, à la place des émojis.
+- Série de connexion, comparatif accès gratuit et AXION Pro, les 10 filtres du cockpit, points
+  d'accès pour les agents IA (llms.txt, guide en Markdown, serveur MCP).
+
+### Modifié
+
+- README entièrement réécrit autour de la vidéo, des chiffres clés et du nouveau guide.
+- Pause d'abonnement : 1, 2 ou 3 semaines, ou 1 mois, une fois par période de 12 mois, jours payés
+  rendus (au lieu de « 1 à 3 mois »).
+- Délais du support : sous 24 h pour une demande standard, sous 12 h avec AXION Pro.
+- Langues : application en français, anglais, espagnol et portugais.
+- Parrainage : la semaine d'AXION Pro est acquise quand le filleul reste abonné 14 jours.
+- Technologie : principes publics du moteur PRYVX, niveaux de données, référencement et agents IA.
+- Capture de l'onglet Abonnement : le bloc de l'ancienne pause est retiré.
+
+### Retiré
+
+- Anciennes captures du guide, remplacées par celles du nouveau guide.
+- Mention d'une démo de 32 matchs fictifs.
+
 ## [2.0.0] - 2026-12-11
 
 ### Ajouté

@@ -9,9 +9,15 @@ AXION évolue en continu. L'historique complet et détaillé des versions est pu
 
 | Étape | Date | Nouveauté |
 |---|---|---|
+| Guide et aide | Décembre 2026 | Nouveau guide en 9 chapitres : écrans annotés, simulateur du filtre PRYVX Pression, récapitulatif, FAQ, recherche et adresses directes. Boutons « ? » dans la liste des matchs, le Centre d'alertes et Mon compte. |
+| Vidéo de présentation | Décembre 2026 | « AXION en 40 secondes » sur un vrai match, en paysage et en vertical, thèmes clair et sombre, sous-titrée en 4 langues. |
+| Pages des matchs | Décembre 2026 | Avant-match, résumé de chaque match avec sa courbe, résultats du jour, confrontations, domination de la semaine et bandeau « Intégrer AXION », en 6 langues. |
+| Langues | Décembre 2026 | Application et guide en espagnol et en portugais, en plus du français et de l'anglais. |
+| Série de connexion | Décembre 2026 | Récompenses à 3, 7, 14, 30 et 60 jours : match en plus, filtre PRYVX Pression 24 h, Pass Pro jusqu'à 7 jours. |
+| Agents IA | Décembre 2026 | llms.txt, guide en Markdown et serveur MCP public en lecture seule. |
 | Profil et progression | Décembre 2026 | Niveaux d'analyste et 8 badges, bannières de profil, écran d'ouverture, appareils connectés, e-mails des matchs du soir et du lundi. |
-| Abonnement | Décembre 2026 | Mise en pause de 1 à 3 mois, résiliation en un clic, factures dans le profil. |
-| Parrainage | Décembre 2026 | Une semaine d'AXION Pro offerte quand un filleul s'abonne, en plus des matchs gratuits. |
+| Abonnement | Décembre 2026 | Pause d'intersaison (1 semaine à 1 mois, une fois par an, jours payés rendus), résiliation en un clic, factures dans le profil. |
+| Parrainage | Décembre 2026 | Une semaine d'AXION Pro offerte quand un filleul reste abonné 14 jours, en plus des matchs gratuits. |
 | Accueil | Novembre 2026 | Guide d'accueil après l'inscription, essai gratuit de 3 jours, programme de parrainage. |
 | Android 1.0.3 | 2026 | Application Android officielle sur Google Play, essai gratuit de 3 jours, menu « Matchs en direct » plus clair. |
 | v5.2.0 | Octobre 2026 | Filtre « Populaire » : les grandes affiches professionnelles en un clic. |

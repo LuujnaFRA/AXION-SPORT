@@ -8,16 +8,16 @@ vous suivent d'un appareil à l'autre. AXION Pro permet deux appareils connecté
 
 | Plateforme | Accès | Installation |
 |---|---|---|
-| 🌐 Site web | [axionsport.fr](https://axionsport.fr) | Aucune |
-| 📲 Application installable (PWA) | [axionsport.fr](https://axionsport.fr) | En deux gestes, voir ci-dessous |
-| 🤖 Android | [Google Play](https://play.google.com/store/apps/details?id=fr.axionsport.app) | Depuis Google Play |
+| <img src="../assets/icons/web.svg" width="22" alt="" /> Site web | [axionsport.fr](https://axionsport.fr) | Aucune |
+| <img src="../assets/icons/installer.svg" width="22" alt="" /> Application installable (PWA) | [axionsport.fr](https://axionsport.fr) | En deux gestes, voir ci-dessous |
+| <img src="../assets/icons/android.svg" width="22" alt="" /> Android | [Google Play](https://play.google.com/store/apps/details?id=fr.axionsport.app) | Depuis Google Play |
 
 ## Site web
 
 Ouvrez [axionsport.fr](https://axionsport.fr) dans un navigateur récent (Chrome, Edge, Firefox,
-Safari). Sur grand écran, le Cockpit affiche les matchs en grille.
+Safari). Sur grand écran, la liste des matchs en direct s'affiche en grille.
 
-<img src="../assets/screenshots/desktop/02-cockpit.jpg" alt="Le Cockpit sur ordinateur, en grille" width="800" />
+<img src="../assets/screenshots/desktop/02-cockpit.jpg" alt="La liste des matchs en direct sur ordinateur, en grille" width="800" />
 
 ## Application installable (PWA)
 
@@ -50,8 +50,13 @@ n'est officiel.
 
 ## Langues
 
-L'application est disponible en **français** et en **anglais** : le drapeau, en haut de l'écran,
-change la langue à tout moment.
+| Où | Langues |
+|---|---|
+| L'application et le guide | Français, anglais, espagnol, portugais |
+| La vidéo de présentation ([/tuto](https://axionsport.fr/tuto/)) | Sous-titres en français, anglais, espagnol et portugais |
+| Les pages publiques des matchs | Français, anglais, espagnol, portugais, allemand, italien |
+
+Le sélecteur de langue, en haut de l'écran, change la langue à tout moment.
 
 ## Thème clair ou sombre
 
@@ -61,7 +66,7 @@ choix est mémorisé sur l'appareil.
 <table>
 <tr>
 <td width="33%" align="center"><img src="../assets/screenshots/mobile/01-accueil.jpg" alt="Accueil sur smartphone" /><br /><sub>Accueil</sub></td>
-<td width="33%" align="center"><img src="../assets/screenshots/mobile/02-cockpit.jpg" alt="Cockpit sur smartphone" /><br /><sub>Cockpit</sub></td>
-<td width="33%" align="center"><img src="../assets/screenshots/mobile/08-guide.jpg" alt="Guide sur smartphone" /><br /><sub>Guide</sub></td>
+<td width="33%" align="center"><img src="../assets/screenshots/mobile/02-cockpit.jpg" alt="Matchs en direct sur smartphone" /><br /><sub>Matchs en direct</sub></td>
+<td width="33%" align="center"><img src="../assets/screenshots/mobile/09-guide-carte.jpg" alt="Le guide sur smartphone" /><br /><sub>Guide</sub></td>
 </tr>
 </table>

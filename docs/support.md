@@ -2,18 +2,30 @@
 
 [← Documentation](README.md)
 
+## Trouver la réponse soi-même
+
+| | Où | Pour |
+|:---:|---|---|
+| <img src="../assets/icons/aide.svg" width="24" alt="" /> | Les boutons **« ? »** de l'application | Ouvrir le bon chapitre du guide depuis la liste des matchs, le Centre d'alertes ou Mon compte |
+| <img src="../assets/icons/guide.svg" width="24" alt="" /> | Le [guide](https://axionsport.fr/guide) | 9 chapitres, recherche intégrée, simulateur et questions fréquentes |
+| <img src="../assets/icons/video.svg" width="24" alt="" /> | La [vidéo de 40 secondes](https://axionsport.fr/tuto/) | Comprendre AXION sur un vrai match |
+
 ## Nous contacter
 
-| Canal | Pour | Adresse |
-|---|---|---|
-| ✉️ E-mail | Toute demande | [axion.momentum@gmail.com](mailto:axion.momentum@gmail.com) |
+| Canal | Adresse |
+|---|---|
+| Page Contact | [axionsport.fr/contact](https://axionsport.fr/contact) |
+| E-mail | [axion.momentum@gmail.com](mailto:axion.momentum@gmail.com) |
 
 ## Délais de réponse
 
-| Compte | Délai |
-|---|---|
-| Gratuit | 24 à 48 h ouvrées |
-| AXION Pro | Prioritaire, sous 12 h |
+La page Contact classe chaque demande par priorité. Délai maximal de réponse :
+
+| Priorité | Accès gratuit | AXION Pro |
+|---|:---:|:---:|
+| Standard | 24 h | 12 h |
+| Élevée | 12 h | 6 h |
+| Critique | 4 h | 2 h |
 
 ## Pour une réponse rapide
 
@@ -28,8 +40,9 @@ demandera jamais.
 
 ## Abonnement
 
-- Abonnement pris **sur le site** : gestion depuis l'espace client.
-- Abonnement pris **dans l'application Android** : gestion et remboursements selon les règles de Google Play.
+- Abonnement pris **sur le site** : gestion dans l'onglet **Abonnement** de Mon compte.
+- Abonnement pris **dans l'application Android** : gestion et remboursements selon les règles de
+  Google Play.
 
 ## Signaler une faille de sécurité
 

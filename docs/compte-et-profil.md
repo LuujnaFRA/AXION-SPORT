@@ -3,7 +3,8 @@
 [← Documentation](README.md)
 
 Votre profil AXION s'ouvre depuis le bouton **Mon Compte**, en haut à droite. Il compte quatre
-onglets : **Mon profil**, **Sécurité**, **Abonnement** et **Parrainage**.
+onglets : **Mon profil**, **Sécurité**, **Abonnement** et **Parrainage**. Le bouton **« ? »**, à côté
+de la croix de fermeture, ouvre le chapitre du guide consacré au compte.
 
 <div align="center">
 
@@ -20,6 +21,7 @@ onglets : **Mon profil**, **Sécurité**, **Abonnement** et **Parrainage**.
 - [Écran d'ouverture](#écran-douverture)
 - [Alertes et e-mails](#alertes-et-e-mails)
 - [Niveau d'analyste et badges](#niveau-danalyste-et-badges)
+- [La série de connexion](#la-série-de-connexion)
 - [Les autres onglets](#les-autres-onglets)
 
 ## L'en-tête du profil
@@ -32,9 +34,9 @@ votre total d'expérience.
 
 | Élément | Modifiable | Remarque |
 |---|:---:|---|
-| Pseudo (nom d'affichage) | ✅ | Affiché dans l'en-tête de l'application. |
-| Adresse e-mail du compte | — | Sert à la connexion, aux reçus et à la récupération du compte. Pour la changer, écrivez au support. |
-| Date d'inscription | — | « Membre depuis », affichée dans le profil. |
+| Pseudo (nom d'affichage) | <img src="../assets/icons/oui.svg" width="18" alt="Oui" /> | Affiché dans l'en-tête de l'application. |
+| Adresse e-mail du compte | <img src="../assets/icons/non.svg" width="18" alt="Non" /> | Sert à la connexion, aux reçus et à la récupération du compte. Pour la changer, écrivez au support. |
+| Date d'inscription | <img src="../assets/icons/non.svg" width="18" alt="Non" /> | « Membre depuis », affichée dans le profil. |
 
 ## Avatar
 
@@ -64,7 +66,7 @@ s'applique sur tous vos appareils. Sans choix, AXION rouvre la dernière page co
 | Réglage | Ce qu'il fait |
 |---|---|
 | **Notifications sur cet appareil** | Buts, cartons rouges, fin de match et alertes de pression de vos favoris. Le détail se règle depuis la cloche (Centre d'alertes). |
-| **Matchs du soir par e-mail** | Vers 17 h, la sélection des matchs de la soirée, quand il y en a. |
+| **Matchs du soir par e-mail** | Vers 17 h, les matchs suivis de la soirée, quand il y en a. |
 | **Récapitulatif du lundi** | Les temps forts de la semaine, chaque lundi soir. |
 
 Chaque e-mail se désactive d'un clic, depuis le profil.
@@ -73,6 +75,19 @@ Chaque e-mail se désactive d'un clic, depuis le profil.
 
 Votre progression (niveau, expérience, matchs suivis, alertes reçues, jours actifs) et vos huit
 badges sont présentés dans [Niveaux et badges](progression-et-badges.md).
+
+## La série de connexion
+
+Revenir sur AXION chaque jour fait grandir votre série. Les récompenses s'appliquent aussi en accès
+gratuit :
+
+| Jours d'affilée | Récompense |
+|:---:|---|
+| 3 | 1 match réel en plus tant que la série continue |
+| 7 | Filtre PRYVX Pression pendant 24 h |
+| 14 | Pass Pro 24 h |
+| 30 | Statut Gold et Pass Pro 3 jours |
+| 60 | Pass Pro 7 jours |
 
 ## Les autres onglets
 

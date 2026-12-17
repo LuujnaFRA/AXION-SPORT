@@ -2,8 +2,8 @@
 
 [← Documentation](README.md)
 
-Invitez vos amis sur AXION : vous y gagnez tous les deux. Votre lien et votre code se trouvent
-dans l'onglet **Parrainage** de votre profil.
+Invitez vos amis sur AXION : vous y gagnez tous les deux. Votre lien et votre code à 7 caractères
+se trouvent dans l'onglet **Parrainage** de Mon compte.
 
 <table>
 <tr>
@@ -15,11 +15,12 @@ dans l'onglet **Parrainage** de votre profil.
 | Quand… | Vous recevez | Votre ami reçoit |
 |---|---|---|
 | Un ami crée son compte avec votre lien ou votre code | **1 match gratuit de plus, à vie**, jusqu'à 6 matchs gratuits au total | **1 match offert** |
-| Un filleul s'abonne à AXION Pro | **1 semaine d'AXION Pro offerte**, au maximum 1 tous les 6 mois | — |
+| Un filleul s'abonne à AXION Pro et le reste 14 jours | **1 semaine d'AXION Pro offerte**, au maximum 1 tous les 6 mois | — |
 
 ## Comment ça marche
 
-1. **Partagez** votre lien ou votre code (messagerie, SMS, réseaux sociaux…).
+1. **Partagez** votre lien ou votre code (WhatsApp, SMS, réseaux sociaux). Votre lien peut aussi
+   accompagner l'image d'un match que vous partagez.
 2. **Votre ami crée son compte** avec ce lien, ou saisit le code à l'inscription.
 3. **Son adresse e-mail est validée** : vous recevez chacun votre match gratuit.
 4. **Il s'abonne à AXION Pro et garde son abonnement 14 jours** : vous recevez une semaine d'AXION Pro.
@@ -38,4 +39,5 @@ dans l'onglet **Parrainage** de votre profil.
 - Votre profil affiche en permanence : nombre de filleuls, matchs offerts, filleuls abonnés,
   semaines gagnées et date de la prochaine semaine possible.
 
-Règles complètes et à jour : [axionsport.fr](https://axionsport.fr), page Parrainage.
+Règles complètes et à jour : [axionsport.fr/parrainage](https://axionsport.fr/parrainage) et le chapitre
+[Votre compte](https://axionsport.fr/guide/compte) du guide.
