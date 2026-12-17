@@ -15,18 +15,41 @@ jobs:
   check:
     name: Vérifier les liens et les images
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: lycheeverse/lychee-action@v2
+      - uses: actions/checkout@v5
+
+      - name: Vérifier les liens
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
         with:
+          # Peu de requêtes à la fois et des relances espacées : le site est derrière un CDN
+          # qui freine les rafales venant des serveurs de GitHub.
           args: >-
             --no-progress
-            --max-retries 3
+            --max-concurrency 4
+            --timeout 30
+            --max-retries 4
+            --retry-wait-time 10
             --accept 200,206,429
+            --user-agent "Mozilla/5.0 (compatible; AXION-SPORT link check; +https://github.com/LuujnaFRA/AXION-SPORT)"
             --exclude "^mailto:"
             --exclude "play\.google\.com"
             --exclude "x\.com"
             --exclude "youtube\.com"
             --exclude "github\.com/LuujnaFRA/AXION-SPORT/(security|issues)"
             "./**/*.md"
-          fail: true
+          fail: false
+
+      # Chaque lien en échec devient une annotation, lisible sans se connecter à GitHub.
+      - name: Signaler les liens en échec
+        if: steps.lychee.outputs.exit_code != '0'
+        run: |
+          file=""
+          while IFS= read -r line; do
+            case "$line" in
+              "### Errors in "*) file="${line#\#\#\# Errors in }" ;;
+              "* ["*) echo "::error title=Lien en échec (${file})::${line#\* }" ;;
+            esac
+          done < lychee/out.md
+          exit 1
