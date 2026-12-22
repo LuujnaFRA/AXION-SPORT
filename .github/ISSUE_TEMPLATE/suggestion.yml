@@ -16,7 +16,8 @@ body:
       options:
         - Cockpit et cartes de match
         - Courbes et indice PRYVX
-        - Filtres et alertes
+        - Matrice des scores et probabilités
+        - Filtres, EV+ et alertes
         - Application Android ou installable
         - Guide, lexique, articles
         - Autre

@@ -7,7 +7,7 @@ sont **purement visuels** : aucun droit, aucun accès et aucun abonnement n'en d
 
 <table>
 <tr>
-<td width="38%" valign="top"><img src="../assets/screenshots/mobile/05-badges.jpg" alt="Niveau d'analyste Expert, compteurs et badges obtenus sur smartphone" /></td>
+<td width="38%" valign="top"><img src="../assets/captures/mobile/badges.webp" alt="Niveau d'analyste Expert, compteurs et badges obtenus sur smartphone" /></td>
 <td width="62%" valign="top">
 
 ## Les niveaux
@@ -65,4 +65,4 @@ compte, pas à l'appareil.
 **Faut-il être abonné ?** Non : niveaux et badges sont disponibles dès le compte gratuit.
 
 **Et la série de connexion ?** Elle est distincte de l'expérience et rapporte de vrais avantages
-(matchs, filtre PRYVX Pression, Pass Pro) : voir [Compte et profil](compte-et-profil.md#la-série-de-connexion).
+(matchs, filtre EV+, Pass Pro) : voir [Compte et profil](compte-et-profil.md#la-série-de-connexion).

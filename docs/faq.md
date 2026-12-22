@@ -4,6 +4,7 @@
 
 - [Le produit](#le-produit)
 - [Lire les données](#lire-les-données)
+- [Probabilités](#probabilités)
 - [Alertes](#alertes)
 - [Abonnement et paiement](#abonnement-et-paiement)
 - [Compte et appareils](#compte-et-appareils)
@@ -17,8 +18,8 @@ Un terminal d'analyse football en direct. Pour chaque match en cours, AXION mesu
 offensive de chaque équipe (indice PRYVX, de 0 à 100) et la trace en courbe minute par minute.
 
 ### AXION prédit-il le résultat des matchs ?
-Non. AXION décrit le jeu à partir des statistiques du match ; il ne prédit pas le résultat. Une
-équipe peut dominer sans marquer.
+Non. Pendant le match, AXION décrit le jeu à partir des statistiques officielles. Avant le match, il estime la
+probabilité de 36 scores à partir des derniers matchs. Dans les deux cas, aucun résultat n'est garanti.
 
 ### Quelles compétitions sont couvertes ?
 Plus de 1 500 : Ligue 1, Ligue des champions, Premier League, LaLiga, Serie A, Bundesliga, coupes
@@ -34,9 +35,10 @@ est financé uniquement par les abonnements AXION Pro.
 L'indice de pression offensive d'une équipe, donné chaque minute sur une échelle fixe de 0 à
 100, à partir des statistiques officielles du match. Le détail du calcul est propriétaire. Voir [Fonctionnalités](fonctionnalites.md#lindice-pryvx).
 
-### Comment fonctionne le filtre PRYVX Pression ?
-Il retient un match quand, en fin de rencontre, une équipe menée prend nettement le dessus sur son
-adversaire. Le match sort du filtre dès que la situation change.
+### Comment fonctionne le filtre EV+ ?
+Il retient un match dès la 70e minute quand une équipe menée de 1 à 3 buts, sans carton rouge, a au moins
+30 points PRYVX de plus que son adversaire. Le match sort du filtre dès qu'une condition tombe. Avant
+décembre 2026, ce filtre s'appelait « PRYVX Pression ».
 
 ### Pourquoi seulement l'équipe menée ?
 Parce que c'est la situation la plus lisible : en fin de match, l'équipe qui perd doit attaquer,
@@ -49,6 +51,22 @@ AXION n'invente pas de données.
 
 ### À quelle fréquence les données sont-elles actualisées ?
 Toutes les 15 secondes avec AXION Pro, toutes les 45 secondes en accès gratuit.
+
+## Probabilités
+
+### D'où viennent les 36 scores ?
+Des buts marqués et encaissés par les deux équipes lors de leurs 5 ou 10 derniers matchs officiels, croisés
+par un modèle de Poisson. Voir [Probabilités](probabilites.md).
+
+### Le match en cours change-t-il la matrice ?
+Non. L'estimation est figée avant le coup d'envoi. Pendant le match, regardez la courbe de pression.
+
+### Pourquoi lit-on « sur 3 matchs » à côté d'une moyenne ?
+Parce que cette statistique n'a été publiée que pour 3 des matchs étudiés. AXION l'écrit au lieu de
+compléter avec un match plus ancien.
+
+### Puis-je l'essayer sans abonnement ?
+Oui : les 32 matchs de démonstration contiennent un exemple complet, signalé comme fictif.
 
 ## Alertes
 
@@ -103,8 +121,8 @@ Les boutons « ? » de la liste des matchs, du Centre d'alertes et de Mon compte
 le bon chapitre du [guide](https://axionsport.fr/guide). Voir [Le guide et l'aide](guide-et-aide.md).
 
 ### En quelles langues AXION est-il disponible ?
-L'application et le guide en français, anglais, espagnol et portugais ; les pages des matchs aussi
-en allemand et en italien.
+L'application, le guide et les pages des matchs existent en français, anglais, espagnol, portugais,
+allemand et italien.
 
 ## Support
 

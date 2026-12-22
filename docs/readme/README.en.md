@@ -1,237 +1,198 @@
 <div align="center">
 
-<a href="https://axionsport.fr"><img src="../../assets/brand/axion-logo-256.png" alt="AXION logo" width="96" /></a>
+<a href="https://axionsport.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/en/ouverture-dark.webp" /><img src="../../assets/readme/en/ouverture-light.webp" alt="AXION: the Real Madrid – Manchester City card with its pressure curve, and the 36-score matrix for Paris Saint-Germain – Marseille" width="100%" /></picture></a>
 
 # AXION SPORT
 
-### Live match pressure. See the momentum shift before the score does.
+### The score tells you who leads. AXION shows you who dominates.
 
-AXION measures, minute by minute, which team is really pushing in more than 1,500 football
-competitions, and shows at a glance the trailing teams that are taking control.
+AXION analyses live football. Every minute, the app measures the pressure of both teams in more than
+1,500 competitions and, before the match, estimates the probability of 36 scores from their last 5 or 10 matches.
 
-[![Website](https://img.shields.io/badge/Website-axionsport.fr-0b0f17?style=for-the-badge)](https://axionsport.fr)
-[![Google Play](https://img.shields.io/badge/Android-Google%20Play-10b981?style=for-the-badge)](https://play.google.com/store/apps/details?id=fr.axionsport.app)
-[![Guide](https://img.shields.io/badge/Guide-9%20chapters-2563eb?style=for-the-badge)](https://axionsport.fr/guide)
-[![Video](https://img.shields.io/badge/Video-40%20seconds-ef4444?style=for-the-badge)](https://axionsport.fr/tuto/)
+[![Website](https://img.shields.io/badge/Website-axionsport.fr-1349e6?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr)
+[![Android](https://img.shields.io/badge/Android-Google%20Play-1349e6?style=for-the-badge&labelColor=0b0f17&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=fr.axionsport.app)
+[![Video](https://img.shields.io/badge/Video-2%20min%2022-d0121b?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr/tuto/)
+[![Guide](https://img.shields.io/badge/Guide-9%20chapters-334155?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr/guide)
 
-[Français](../../README.md) · **English** · [Español](README.es.md) · [Português](README.pt.md)
-
-<br />
-
-<a href="https://axionsport.fr"><img src="../../assets/hero/axion-hero.jpg" alt="AXION home page: live match pressure, with the Paris Saint Germain vs Lorient curve" width="900" /></a>
+[Français](../../README.md) · **English** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Italiano](README.it.md)
 
 </div>
 
----
+## The video tour
 
-## Contents
+<a href="https://axionsport.fr/tuto/"><img src="../../assets/readme/en/video.webp" alt="Animated preview: the pressure curve, the filters, EV+, the score matrix, then the app on desktop and phone" width="100%" /></a>
 
-- [AXION in 40 seconds](#axion-in-40-seconds)
-- [At a glance](#at-a-glance)
-- [What AXION does](#what-axion-does)
-- [Guided tour](#guided-tour)
-- [The 10 cockpit filters](#the-10-cockpit-filters)
-- [Free access or AXION Pro](#free-access-or-axion-pro)
-- [Public match pages](#public-match-pages)
-- [The guide and in-app help](#the-guide-and-in-app-help)
-- [Your account and perks](#your-account-and-perks)
-- [Platforms and languages](#platforms-and-languages)
-- [For developers and AI agents](#for-developers-and-ai-agents)
-- [Privacy and security](#privacy-and-security)
-- [Contact](#contact)
-
----
-
-## AXION in 40 seconds
-
-<div align="center">
-
-<a href="https://axionsport.fr/tuto/"><img src="../../assets/hero/axion-video-40s.jpg" alt="Play the AXION video: Paris Saint Germain vs Lorient, pressure builds before the 32nd-minute goal" width="760" /></a>
-
-<sub>A real match (Paris Saint Germain vs Lorient, Ligue 1, 28/11/2026): Paris's pressure rises before the 32nd-minute goal.
-<a href="https://axionsport.fr/tuto/">Watch the video</a>, subtitled in French, English, Spanish and Portuguese.</sub>
-
-</div>
+The full tour lasts 2 min 22, in French with English, Spanish and Portuguese subtitles. [Watch it on axionsport.fr](https://axionsport.fr/tuto/) or [open the MP4 file](../../assets/video/axion-visite-complete.mp4).
 
 ## At a glance
 
 | | | |
 |:---:|:---:|:---:|
-| <img src="../../assets/icons/competitions.svg" width="40" alt="" /><br />**1,500+**<br /><sub>competitions followed live</sub> | <img src="../../assets/icons/pryvx.svg" width="40" alt="" /><br />**0 to 100**<br /><sub>PRYVX pressure index, minute by minute</sub> | <img src="../../assets/icons/filtres.svg" width="40" alt="" /><br />**10 filters**<br /><sub>8 of them created by AXION</sub> |
-| <img src="../../assets/icons/temps.svg" width="40" alt="" /><br />**15 seconds**<br /><sub>between two refreshes with AXION Pro</sub> | <img src="../../assets/icons/langues.svg" width="40" alt="" /><br />**4 languages**<br /><sub>French, English, Spanish, Portuguese</sub> | <img src="../../assets/icons/guide.svg" width="40" alt="" /><br />**3 days**<br /><sub>free AXION Pro trial</sub> |
+| <img src="../../assets/icons/competitions.svg" width="40" alt="" /><br />**1,500+**<br /><sub>competitions followed live</sub> | <img src="../../assets/icons/pryvx.svg" width="40" alt="" /><br />**0 to 100**<br /><sub>PRYVX pressure index, every minute</sub> | <img src="../../assets/icons/matrice.svg" width="40" alt="" /><br />**36 scores**<br /><sub>estimated before kick-off, from 0-0 to 5-5</sub> |
+| <img src="../../assets/icons/filtres.svg" width="40" alt="" /><br />**10 filters**<br /><sub>8 of them created by AXION</sub> | <img src="../../assets/icons/temps.svg" width="40" alt="" /><br />**15 seconds**<br /><sub>between two refreshes with AXION Pro</sub> | <img src="../../assets/icons/langues.svg" width="40" alt="" /><br />**6 languages**<br /><sub>app, guide and match pages</sub> |
 
-## What AXION does
+## Pressure, minute by minute
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/en/pression-dark.webp" /><img src="../../assets/readme/en/pression-light.webp" alt="Three live matches, each with the pressure curve of both teams" width="100%" /></picture>
+
+- **One curve per team**, blue at home, red away, on a fixed scale from 0 to 100: an 80 in Ligue 1 compares with an 80 in the Premier League.
+- **Goals and cards at their exact minute**, stoppage time included. You can see what the curve was doing just before.
+- **Official statistics**: xG, shots on target, corners, offsides, share of passes. When a competition publishes none, the card says so; AXION makes nothing up.
+
+<sub>Screenshots of the real app with sample matches: the scores shown are fictional.</sub>
+
+## 36 scores estimated before kick-off
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/en/probabilites-dark.webp" /><img src="../../assets/readme/en/probabilites-light.webp" alt="The matrix of 36 scores, the three most likely scores and both teams' averages" width="100%" /></picture>
+
+AXION takes each team's **last 5 or 10 competitive matches**, never the match in progress, and works out:
+
+- the probability of every score, from 0-0 to 5-5;
+- the **three most likely scores**;
+- the share of each outcome: home, draw, away;
+- both teams' averages: goals, xG, shots, possession, corners.
+
+It is a statistical estimate, never a promise of a result. [How it is calculated](../probabilites.md) (in French)
+
+## EV+: trailing, yet on top
+
+A match enters the EV+ filter when all four conditions are met, and leaves it as soon as one of them fails:
 
 | | |
-|:---:|---|
-| <img src="../../assets/icons/cockpit.svg" width="32" alt="" /> | **The live match list**: every match in progress in a grid, with instant search, sorting, world regions, leagues, Favorites and game-situation filters. |
-| <img src="../../assets/icons/courbe.svg" width="32" alt="" /> | **The pressure curve**: each team's pressure, minute by minute, with goals and red cards placed on the curve. |
-| <img src="../../assets/icons/pryvx.svg" width="32" alt="" /> | **The PRYVX index**: a 0 to 100 index computed every minute from the live match statistics, with its trend over the last minutes. |
-| <img src="../../assets/icons/filtres.svg" width="32" alt="" /> | **The PRYVX Pressure filter**: late in the match, the trailing teams that clearly dominate their opponent, in one click. A measured fact, never a prediction. |
-| <img src="../../assets/icons/alertes.svg" width="32" alt="" /> | **The Alert center**: a sound, a notification or both, filter by filter, plus goals, red cards and full-time for your Favorites, even with the app closed. |
-| <img src="../../assets/icons/pages.svg" width="32" alt="" /> | **Public pages**: today's matches, previews, match summaries, results, head-to-heads and the week's dominance ranking, free and in six languages. |
-| <img src="../../assets/icons/aide.svg" width="32" alt="" /> | **Guide and built-in help**: a 9-chapter guide with annotated screens, a simulator and FAQ, and "?" buttons that open the right chapter. |
-| <img src="../../assets/icons/serie.svg" width="32" alt="" /> | **Account, streak and referrals**: analyst levels, badges, a rewarded login streak, referrals, subscription pause and match image sharing. |
+|---|---|
+| **Minute** | 70th or later |
+| **Score** | team trailing by 1 to 3 goals |
+| **Players** | no red card for the trailing team |
+| **Pressure** | at least 30 PRYVX points ahead of the opponent |
 
-## Guided tour
+The [simulator in the guide](https://axionsport.fr/guide/filtres) applies exactly this rule: set the minute, the score and the pressure, and it gives the verdict.
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top"><img src="../../assets/screenshots/desktop/02-cockpit.jpg" alt="The live match list, in a grid" /><br /><sub><b>The live match list</b></sub></td>
-<td width="50%" align="center" valign="top"><img src="../../assets/screenshots/desktop/03-filtre-pryvx.jpg" alt="The PRYVX Pressure filter" /><br /><sub><b>The PRYVX Pressure filter</b></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top"><img src="../../assets/screenshots/desktop/20-guide-carte-annotee.jpg" alt="The guide: an annotated match card" /><br /><sub><b>A match card, explained marker by marker</b></sub></td>
-<td align="center" valign="top"><img src="../../assets/screenshots/desktop/25-resume-de-match.jpg" alt="A public match summary with its minute-by-minute pressure curve" /><br /><sub><b>Every match summary, free to read</b></sub></td>
-</tr>
-</table>
-
-Screenshots show the real app in light mode (interface in French). Accounts shown are fictitious;
-public pages show real matches. [All 40 screenshots](../captures.md).
-
-## The 10 cockpit filters
+<details>
+<summary><b>The 10 filters</b></summary>
 
 | Filter | What it shows |
 |---|---|
-| **All Matches** | Every live match. The only filter in free access. |
+| **All matches** | Every live match. The only filter in the free version. |
 | **Favorites** | The matches you starred. |
-| **PRYVX Pressure** | Late in the match, a trailing team with no red card that clearly dominates its opponent. [Exact rule](https://axionsport.fr/guide/filtres) |
-| **Popular** | Professional competitions: top leagues, second divisions, national cups, European and international competitions. |
-| **1st half** | Matches between the 1st and 45th minute. |
-| **2nd half** | Matches from the 46th minute. |
-| **Red card** | At least one sending-off in the match. |
-| **Draw 70'+** | A level score from the 70th minute. |
-| **High Pressure (≥ 75%)** | One team reaches a PRYVX index of 75 or more. |
-| **Money Time (80'+)** | Matches still in progress from the 80th minute. |
+| **EV+** | A trailing team that clearly dominates, from the 70th minute. |
+| **Popular** | Professional competitions: leagues, national cups, European and international cups. |
+| **1st half** | From the 1st to the 45th minute. |
+| **2nd half** | From the 46th minute. |
+| **Red card** | At least one sending-off. |
+| **Draw 70'+** | Level score from the 70th minute. |
+| **High pressure ≥ 75%** | A team reaches an index of 75 or more. |
+| **Money Time 80'+** | Matches still in play at the 80th minute. |
 
-## Free access or AXION Pro
+</details>
 
-| | Free access | AXION Pro |
-|---|:---:|:---:|
-| Live matches unlocked | 3 in progress<br /><sub>up to 6 with referrals</sub> | <img src="../../assets/icons/oui.svg" width="20" alt="Yes" /><br /><sub>every match</sub> |
-| List refresh | Every 45 seconds | Every 15 seconds |
-| PRYVX Pressure signal and filter | <sub>24 h offered at a 7-day streak</sub> | <img src="../../assets/icons/oui.svg" width="20" alt="Yes" /> |
-| The 10 cockpit filters | <sub>"All Matches" only</sub> | <img src="../../assets/icons/oui.svg" width="20" alt="Yes" /> |
-| Alert center (sounds and notifications) | <img src="../../assets/icons/non.svg" width="20" alt="No" /> | <img src="../../assets/icons/oui.svg" width="20" alt="Yes" /> |
-| Notifications with the app closed | One per day at most | Favorites and chosen filters |
-| Devices connected at the same time | 1 | 2 |
-| Previews, summaries and results pages | <img src="../../assets/icons/oui.svg" width="20" alt="Yes" /> | <img src="../../assets/icons/oui.svg" width="20" alt="Yes" /> |
-| Support reply (standard request) | Within 24 h | Within 12 h |
+## Every detail of the match
 
-| AXION Pro plan | Price | Per month |
-|---|---:|---:|
-| Monthly | €16.99 / month | €16.99 |
-| 6 months | €79.99 every 6 months | €13.33 |
-| Yearly | €129.99 / year | €10.83 |
+<picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/en/detail-dark.webp" /><img src="../../assets/readme/en/detail-light.webp" alt="Statistics and match events for Bayern Munich – Borussia Dortmund" width="100%" /></picture>
 
-**3-day free trial** for a first subscription, with no charge during the trial. Cancel in one click,
-with no fee and no reason needed.
+Possession, xG, shots, dangerous attacks, corners, fouls and cards, for the whole match or by half. Goals, cards and substitutions, in order.
 
-## Public match pages
+## Desktop, tablet and phone
 
-No account needed:
+<table>
+<tr>
+<td width="76%" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/en/ordinateur-dark.webp" /><img src="../../assets/readme/en/ordinateur-light.webp" alt="The live match list on desktop" width="100%" /></picture></td>
+<td width="24%" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/en/telephone-dark.webp" /><img src="../../assets/readme/en/telephone-light.webp" alt="The same list on a phone" width="100%" /></picture></td>
+</tr>
+</table>
 
-| Page | Address | Content |
+| | | |
+|:---:|---|---|
+| <img src="../../assets/icons/web.svg" width="28" alt="" /> | **Browser** | [axionsport.fr](https://axionsport.fr), nothing to install |
+| <img src="../../assets/icons/android.svg" width="28" alt="" /> | **Android** | [Google Play](https://play.google.com/store/apps/details?id=fr.axionsport.app) |
+| <img src="../../assets/icons/mobile.svg" width="28" alt="" /> | **iPhone and iPad** | in Safari: Share, then “Add to Home Screen” |
+
+One account everywhere, in French, English, Spanish, Portuguese, German and Italian, in light or dark theme.
+
+## Pages open to everyone
+
+No account needed, updated every day, in six languages:
+
+| | |
+|---|---|
+| **[Today's matches](https://axionsport.fr/en/today)** | fixtures, live matches and scores |
+| **[Results](https://axionsport.fr/en/results)** | every score of the day, with the key pressure figures |
+| **[Dominance](https://axionsport.fr/en/dominance)** | every Monday, the most one-sided matches of the week |
+| **[Embed AXION](https://axionsport.fr/integrer/)** | a free banner for a website or a stream |
+
+Every match also has its preview, its summary with the full curve and the head-to-head history.
+
+## Free or AXION Pro
+
+| | Free | AXION Pro |
 |---|---|---|
-| **Today's matches** | [/en/today](https://axionsport.fr/en/today) | Schedule, live matches and scores |
-| **Preview** | `/avant-match/…` | Team form and recent head-to-heads, before kick-off |
-| **Match summary** | `/match/…` | The minute-by-minute pressure curve, halves, averages and a written reading of the match |
-| **Daily results** | [/resultats](https://axionsport.fr/resultats) | Every score of a day, with the pressure highlights |
-| **Head-to-head** | `/confrontation/…` | The history between two teams |
-| **Dominance of the week** | [/domination](https://axionsport.fr/domination) | Every Monday, the most dominated matches of the past 7 days |
-| **Embed AXION** | [/integrer](https://axionsport.fr/integrer/) | A free banner for a website or a stream |
+| **Live matches open** | 3, up to 6 with referrals | all |
+| **Score matrix and probabilities** | sample on 32 demo matches | every match |
+| **EV+ signal and filter** | 24 h offered after a 7-day streak | yes |
+| **Filters** | “All matches” | all 10 |
+| **Alert center** | no | sounds and notifications per filter |
+| **Refresh** | 45 seconds | 15 seconds |
+| **Devices at the same time** | 1 | 2 |
+| **Support reply** | within 24 h | within 12 h |
 
-Match pages exist in **six languages**: French, English, Spanish, Portuguese, German and Italian.
+| Plan | Price | Per month |
+|---|---:|---:|
+| Monthly | €16.99 | €16.99 |
+| 6 months | €79.99 | €13.33 |
+| Yearly | €129.99 | €10.83 |
 
-## The guide and in-app help
-
-The [AXION guide](https://axionsport.fr/guide) is brand new: 9 chapters, annotated screens, a
-PRYVX Pressure filter simulator, a recap and an FAQ, with built-in search and read tracking.
-
-| | Chapter | Direct link |
-|:---:|---|---|
-| 1 | Get started in 2 minutes | [/guide/demarrer](https://axionsport.fr/guide/demarrer) |
-| 2 | The live match list | [/guide/matchs](https://axionsport.fr/guide/matchs) |
-| 3 | Reading a match card | [/guide/carte](https://axionsport.fr/guide/carte) |
-| 4 | Filters and the PRYVX Pressure filter | [/guide/filtres](https://axionsport.fr/guide/filtres) |
-| 5 | Alerts, notifications and emails | [/guide/alertes](https://axionsport.fr/guide/alertes) |
-| 6 | Before, during and after the match: the public pages | [/guide/resumes](https://axionsport.fr/guide/resumes) |
-| 7 | Your account, your subscription and your perks | [/guide/compte](https://axionsport.fr/guide/compte) |
-| 8 | Understanding the PRYVX engine | [/guide/pryvx](https://axionsport.fr/guide/pryvx) |
-| 9 | Help and frequently asked questions | [/guide/faq](https://axionsport.fr/guide/faq) |
-
-**"?" help buttons**: on the match list, in the Alert center and in My Account, a "?" button opens
-the right guide chapter directly.
-
-## Your account and perks
-
-**Analyst levels**: Rookie (0 XP), Analyst (300 XP), Expert (1,500 XP), Legend (6,000 XP), and
-**8 badges** to unlock.
-
-**Login streak**: coming back every day earns real perks, even in free access.
-
-| Days in a row | Reward |
-|:---:|---|
-| 3 | 1 extra real match while the streak lasts |
-| 7 | PRYVX Pressure filter for 24 h |
-| 14 | Pro Pass 24 h |
-| 30 | Gold status + 3-day Pro Pass |
-| 60 | 7-day Pro Pass |
-
-**Referrals**: every friend who signs up with your link gives you both 1 extra free match for life
-(up to 6). A referral subscribed for 14 days earns you one week of AXION Pro, at most once every
-6 months.
-
-**Off-season pause**: 1, 2 or 3 weeks, or 1 month, once per 12 months. The paid days are given
-back.
-
-## Platforms and languages
-
-| | Platform | How |
-|:---:|---|---|
-| <img src="../../assets/icons/web.svg" width="28" alt="" /> | **Browser** | Directly on [axionsport.fr](https://axionsport.fr), on desktop, tablet and phone |
-| <img src="../../assets/icons/android.svg" width="28" alt="" /> | **Android** | Official app on [Google Play](https://play.google.com/store/apps/details?id=fr.axionsport.app) |
-| <img src="../../assets/icons/mobile.svg" width="28" alt="" /> | **iPhone and iPad** | Add the site to your Home Screen from Safari |
-| <img src="../../assets/icons/langues.svg" width="28" alt="" /> | **Languages** | App in French, English, Spanish and Portuguese; match pages in six languages |
-
-One account everywhere: Favorites, alerts, settings and progress follow you. Light and dark themes.
+**3-day trial** for a first subscription, with no charge during the trial. Cancel in one click, free of charge. VAT not applicable, art. 293 B of the French tax code.
 
 ## For developers and AI agents
 
-Public, read-only endpoints, no account needed:
+AXION publishes a read-only **MCP server**, with no account and no key:
 
-| Resource | Address | Use |
-|---|---|---|
-| For AI assistants | [/llms.txt](https://axionsport.fr/llms.txt) · [/llms-full.txt](https://axionsport.fr/llms-full.txt) | The site and its pages, as plain text |
-| Guide in Markdown | [/guide.md](https://axionsport.fr/guide.md) | The full guide, machine-readable |
-| MCP server | [/.well-known/mcp/server-card.json](https://axionsport.fr/.well-known/mcp/server-card.json) | 4 tools: today's schedule, finished-match search, match pressure, site info |
-| Embeddable banner | [/integrer](https://axionsport.fr/integrer/) | A free iframe for a website or a stream |
+```json
+{
+  "mcpServers": {
+    "axion-sport": { "type": "http", "url": "https://axionsport.fr/mcp" }
+  }
+}
+```
 
-The app's source code, the PRYVX engine and its calculations remain proprietary.
+Four tools: today's fixtures with scores, finished match search, pressure summary of a match, site information.
 
-## Privacy and security
+| | |
+|---|---|
+| Introduction for assistants | [/llms.txt](https://axionsport.fr/llms.txt) · [/llms-full.txt](https://axionsport.fr/llms-full.txt) |
+| Guide in Markdown | [/guide.md](https://axionsport.fr/guide.md) |
+| Server card | [/.well-known/mcp/server-card.json](https://axionsport.fr/.well-known/mcp/server-card.json) |
+| Banner to embed | [/integrer](https://axionsport.fr/integrer/) |
 
-No advertising cookies. Audience measurement only with your consent. Payments processed by Stripe
-or Google Play: your card details never go through AXION. Data export and account deletion in one
-click.
+The app's source code and the PRYVX calculation remain proprietary.
 
-Detailed documentation (in French): [docs](../README.md).
+## New on 21 and 22 December 2026
+
+- **Score matrix and probabilities**: 36 scores, the three most likely ones and both teams' averages.
+- **Strictly 5 or 10 matches**: competitive matches only, friendlies excluded; when a statistic is missing, the number of measured matches is shown next to the figure.
+- **EV+**: the filter for trailing teams on top has a shorter name and a public rule.
+- **Home video**: the full tour in 2 min 22, in the real app.
+- **Six languages** in the app, the guide and the match pages.
+- **Home page and journey**: a more direct home page, a simpler checkout, and “?” help where questions come up.
+
+[Release notes](https://axionsport.fr/patch)
+
+## Documentation
+
+The detailed documentation is in French.
+
+| Discover | Use | Your account | Understand |
+|---|---|---|---|
+| [Features](../fonctionnalites.md) | [User guide](../guide-utilisateur.md) | [Account and profile](../compte-et-profil.md) | [Technology](../technologie.md) |
+| [Probabilities](../probabilites.md) | [Guide and help](../guide-et-aide.md) | [Levels and badges](../progression-et-badges.md) | [Privacy and security](../confidentialite-securite.md) |
+| [Screenshots](../captures.md) | [FAQ](../faq.md) | [Referrals](../parrainage.md) | [Platforms](../plateformes.md) |
+| [Match pages](../pages-des-matchs.md) | [Support](../support.md) | [Plans](../offres.md) | [Milestones](../evolutions.md) |
 
 ## Contact
 
-[axion.momentum@gmail.com](mailto:axion.momentum@gmail.com) or the [Contact](https://axionsport.fr/contact)
-page. Reply within 24 h for a standard request, within 12 h with AXION Pro.
+[axionsport.fr/contact](https://axionsport.fr/contact) or [axion.momentum@gmail.com](mailto:axion.momentum@gmail.com). Please report a security issue [privately](../../SECURITY.md).
 
 ---
 
-<div align="center">
+<sub>AXION measures what happens on the pitch and estimates probabilities from matches already played. No result is guaranteed.</sub>
 
-<sub>AXION measures what happens on the pitch: it is a live football analysis tool, not a prediction
-service. Statistics come from live matches; when a competition doesn't provide enough, the match
-card says so.</sub>
-
-<sub>© 2026 LUUJNARTS, Irigny, France · SIRET 108 406 885 00013 · AXION, AXION SPORT and PRYVX are
-distinctive signs of LUUJNARTS. This repository presents the service; it does not contain the app's
-source code. [License](../../LICENSE)</sub>
-
-</div>
+<sub>© 2026 LUUJNARTS, Irigny, France · SIRET 108 406 885 00013. AXION, AXION SPORT and PRYVX are distinctive signs of LUUJNARTS. Club names and crests belong to their owners. This repository presents the service and does not contain its source code. [License](../../LICENSE)</sub>

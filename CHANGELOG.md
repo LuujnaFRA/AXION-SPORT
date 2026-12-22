@@ -6,6 +6,31 @@ résumées dans [docs/evolutions.md](docs/evolutions.md).
 
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## [4.0.0] - 2026-12-22
+
+### Ajouté
+
+- README en allemand et en italien : la présentation existe maintenant dans les six langues d'AXION.
+- Images d'ouverture et illustrations composées à partir de l'application réelle, dans chaque langue, qui
+  suivent le thème clair ou sombre de GitHub.
+- La vidéo d'accueil : aperçu animé dans chaque langue et visite complète de 2 min 22 en MP4.
+- [Probabilités](docs/probabilites.md) : la matrice des 36 scores, les matchs pris en compte, le calcul et ses limites.
+- Exemple de configuration du serveur MCP public pour les assistants IA.
+- Visuels du Play Store et 43 captures neuves, sur ordinateur et téléphone, en clair et en sombre.
+
+### Modifié
+
+- README réécrit : une idée par section, illustrée, du direct aux probabilités.
+- « PRYVX Pression » devient **EV+**, avec sa règle publique (70e minute, 1 à 3 buts de retard, aucun carton
+  rouge, 30 points d'avance).
+- Application et guide présentés en six langues.
+- Offres : matrice des scores dans le comparatif, mention de TVA corrigée.
+- Images au format WebP, rangées par écran dans `assets/captures/`.
+
+### Retiré
+
+- Anciennes captures et ancienne vidéo de 40 secondes.
+
 ## [3.0.0] - 2026-12-17
 
 ### Ajouté

@@ -2,28 +2,28 @@
 
 [← Documentation](README.md)
 
-AXION s'explique lui-même : un guide complet, une vidéo de 40 secondes et des boutons d'aide placés
-là où les questions se posent.
+AXION s'explique lui-même : un guide complet, deux vidéos et des boutons d'aide placés là où les
+questions se posent.
 
 ## Sommaire
 
 - [Le guide en 9 chapitres](#le-guide-en-9-chapitres)
 - [Des écrans annotés](#des-écrans-annotés)
-- [Le simulateur du filtre PRYVX Pression](#le-simulateur-du-filtre-pryvx-pression)
+- [Le simulateur du filtre EV+](#le-simulateur-du-filtre-ev)
 - [Les boutons d'aide](#les-boutons-daide)
-- [La vidéo de 40 secondes](#la-vidéo-de-40-secondes)
+- [Les vidéos](#les-vidéos)
 - [Rechercher, reprendre, partager](#rechercher-reprendre-partager)
 
 ## Le guide en 9 chapitres
 
-<img src="../assets/screenshots/desktop/19-guide.jpg" alt="L'accueil du guide : 9 chapitres, durée de lecture et parcours" width="900" />
+<img src="../assets/captures/guide/accueil.webp" alt="L'accueil du guide : 9 chapitres, durée de lecture et parcours" width="100%" />
 
 | | Chapitre | Ce qu'on y apprend | Adresse |
 |:---:|---|---|---|
 | 1 | Démarrer en 2 minutes | Créer son compte, valider le code reçu par e-mail, ouvrir l'essai, installer AXION | [/guide/demarrer](https://axionsport.fr/guide/demarrer) |
 | 2 | La liste des matchs en direct | Rechercher, trier, choisir une zone ou un championnat, ranger en Favoris | [/guide/matchs](https://axionsport.fr/guide/matchs) |
-| 3 | Lire la carte d'un match | Les 10 repères de la carte, la courbe et sa lecture | [/guide/carte](https://axionsport.fr/guide/carte) |
-| 4 | Les filtres et le filtre PRYVX Pression | Les 10 filtres, la règle exacte et le simulateur | [/guide/filtres](https://axionsport.fr/guide/filtres) |
+| 3 | Lire la carte d'un match | Les 10 repères de la carte, la courbe et la matrice des scores | [/guide/carte](https://axionsport.fr/guide/carte) |
+| 4 | Les filtres et le filtre EV+ | Les 10 filtres, la règle exacte et le simulateur | [/guide/filtres](https://axionsport.fr/guide/filtres) |
 | 5 | Alertes, notifications et e-mails | Le Centre d'alertes, les notifications application fermée, les e-mails | [/guide/alertes](https://axionsport.fr/guide/alertes) |
 | 6 | Avant, pendant et après le match | Les pages publiques : avant-match, résumé, résultats, domination | [/guide/resumes](https://axionsport.fr/guide/resumes) |
 | 7 | Votre compte, votre abonnement et vos avantages | Profil, sécurité, abonnement, pause, parrainage, série | [/guide/compte](https://axionsport.fr/guide/compte) |
@@ -37,49 +37,57 @@ bon chapitre. Les exemples chiffrés du guide sont signalés comme **fictifs**.
 
 <table>
 <tr>
-<td width="68%" valign="top"><img src="../assets/screenshots/desktop/20-guide-carte-annotee.jpg" alt="La carte d'un match annotée : 10 repères numérotés et leur explication" /></td>
-<td width="32%" valign="top"><img src="../assets/screenshots/mobile/09-guide-carte.jpg" alt="La carte annotée sur smartphone" /></td>
+<td width="68%" valign="top"><img src="../assets/captures/guide/carte-annotee.webp" alt="La carte d'un match annotée : 10 repères numérotés et leur explication" /></td>
+<td width="32%" valign="top"><img src="../assets/captures/mobile/guide.webp" alt="La carte annotée sur smartphone" /></td>
 </tr>
 </table>
 
 Les écrans de l'application sont reproduits dans le guide et numérotés : chaque numéro renvoie à une
 explication. Sur ordinateur, l'écran reste visible pendant que l'on lit la légende.
 
-## Le simulateur du filtre PRYVX Pression
+La matrice des scores est expliquée de la même façon, avec un exemple :
 
-<table>
-<tr>
-<td width="68%" valign="top"><img src="../assets/screenshots/desktop/21-guide-simulateur.jpg" alt="Le simulateur : minute, score, indice des deux équipes, cartons rouges et verdict" /></td>
-<td width="32%" valign="top"><img src="../assets/screenshots/mobile/10-guide-simulateur.jpg" alt="Le simulateur sur smartphone" /></td>
-</tr>
-</table>
+<img src="../assets/captures/guide/probabilite.webp" alt="Le chapitre sur la matrice des scores, annoté" width="100%" />
+
+## Le simulateur du filtre EV+
+
+<img src="../assets/captures/guide/filtres.webp" alt="Le simulateur : minute, score, indice des deux équipes, cartons rouges et verdict" width="100%" />
 
 Réglez la minute, le score, l'indice PRYVX des deux équipes et les cartons rouges : le verdict
 s'affiche aussitôt, condition par condition, avec la même règle que le cockpit.
 
 ## Les boutons d'aide
 
-<img src="../assets/screenshots/desktop/23-aide-contextuelle.jpg" alt="Le bouton « ? » de la liste des matchs ouvre un menu vers les chapitres utiles du guide" width="900" />
-
 | Écran | Le bouton ouvre |
 |---|---|
-| **Liste des matchs** | Un menu : lire la carte d'un match, les filtres et PRYVX Pression, rechercher, trier et afficher, ou tout le guide |
+| **Liste des matchs** | Un menu : lire la carte d'un match, les filtres et EV+, rechercher, trier et afficher, ou tout le guide |
 | **Centre d'alertes** | Le chapitre Alertes, notifications et e-mails |
 | **Mon compte** | Le chapitre Votre compte, votre abonnement et vos avantages |
 
 Le guide s'ouvre directement au bon chapitre ; la fenêtre d'origine se referme d'elle-même.
 
-## La vidéo de 40 secondes
+## Les vidéos
 
-<a href="https://axionsport.fr/tuto/"><img src="../assets/screenshots/desktop/24-video-tuto.jpg" alt="La page de la vidéo de présentation, avec ses chapitres" width="900" /></a>
+<a href="https://axionsport.fr/tuto/"><img src="../assets/readme/fr/video.webp" alt="Aperçu animé de la vidéo de présentation" width="100%" /></a>
 
-[axionsport.fr/tuto](https://axionsport.fr/tuto/) : un vrai match (Paris Saint Germain – Lorient,
-Ligue 1, 28/11/2026) montre la pression de Paris monter avant le but de la 32e minute, puis la liste
-des matchs en direct, la courbe de pression, le filtre PRYVX Pression et l'offre AXION Pro.
+**La visite complète, 2 min 22**, sur [axionsport.fr/tuto](https://axionsport.fr/tuto/) ou [en MP4](../assets/video/axion-visite-complete.mp4).
+
+| Moment | Sujet |
+|---|---|
+| 0:00 | Arsenal – Manchester City : menés 1–2, ils poussent |
+| 0:15 | Le momentum du match |
+| 0:26 | Les filtres |
+| 0:37 | EV+ : menée au score, mais elle domine |
+| 0:48 | La matrice des scores |
+| 1:05 | Favoris, alertes et partage |
+| 1:27 | Profil, niveaux, série et parrainage |
+| 1:47 | Ordinateur et téléphone, gratuit et Pro |
+| 2:03 | Ce que montrent les archives |
+
+**AXION, pas à pas, 1 min 10** : une seconde vidéo, dans le guide, pour les premiers gestes.
 
 - Format paysage et format vertical, thème clair et thème sombre.
 - Sous-titres en français, anglais, espagnol et portugais, et transcription complète.
-- Chapitres horodatés.
 
 ## Rechercher, reprendre, partager
 

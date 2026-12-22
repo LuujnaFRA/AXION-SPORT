@@ -3,12 +3,13 @@
 [← Documentation](README.md)
 
 AXION répond à une question : **quelle équipe domine vraiment ce match, en ce moment ?**
-Voici tout ce que l'application met à votre disposition pour y répondre.
+Et avant le match, à une autre : **quels scores sont les plus probables ?**
 
 - [Le Cockpit](#le-cockpit)
 - [L'indice PRYVX](#lindice-pryvx)
 - [Les courbes de pression](#les-courbes-de-pression)
 - [La carte d'un match](#la-carte-dun-match)
+- [Les probabilités](#les-probabilités)
 - [Les filtres](#les-filtres)
 - [Le Centre d'alertes](#le-centre-dalertes)
 - [Le partage en image](#le-partage-en-image)
@@ -28,7 +29,7 @@ direct** de plus de 1 500 compétitions : championnats, coupes continentales et 
 - Un bouton « ? » ouvre le chapitre du guide utile : lire une carte, les filtres, rechercher et trier.
 - Actualisation automatique, sans recharger la page : toutes les 15 secondes avec AXION Pro, 45 secondes en accès gratuit.
 
-<img src="../assets/screenshots/desktop/02-cockpit.jpg" alt="Le Cockpit AXION : tous les matchs en direct sur un seul écran" width="800" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/fr/ordinateur-dark.webp" /><img src="../assets/readme/fr/ordinateur-light.webp" alt="La liste des matchs en direct sur un seul écran" width="100%" /></picture>
 
 ## L'indice PRYVX
 
@@ -42,7 +43,7 @@ de pression offensive sur une échelle fixe :
 | 75 et plus | Forte pression : tirs, corners et occasions s'enchaînent |
 | 100 | Pression maximale, atteinte seulement par une domination répétée |
 
-- **Ce qui est mesuré** : la menace offensive réellement produite par chaque équipe, à partir des statistiques officielles du match. Le détail du calcul est propriétaire.
+- **Ce qui est mesuré** : la menace offensive de chaque équipe, à partir des statistiques officielles du match : xG (ou valeur du tir selon la zone), tirs cadrés, corners, hors-jeu et part des passes. Le détail du calcul est propriétaire.
 - **Une échelle fixe** : deux matchs différents se comparent directement.
 - **Chaque équipe indépendamment** : les deux indices peuvent être bas (match fermé) ou élevés (match ouvert).
 
@@ -55,7 +56,7 @@ Chaque équipe a sa courbe, **bleue à domicile, rouge à l'extérieur**, sur la
 - La mi-temps est matérialisée par une bande dédiée.
 - Entre deux actualisations, la courbe glisse vers la nouvelle valeur, sans saut.
 
-<img src="../assets/screenshots/desktop/05-faits-de-jeu.jpg" alt="Une carte de match : deux courbes de pression minute par minute et les faits de jeu" width="420" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/fr/pression-dark.webp" /><img src="../assets/readme/fr/pression-light.webp" alt="Trois cartes de match avec leur courbe de pression" width="100%" /></picture>
 
 ## La carte d'un match
 
@@ -63,12 +64,24 @@ Chaque carte se déplie pour approfondir :
 
 - **Statistiques** : possession, expected goals, tirs, tirs cadrés, attaques dangereuses, corners, fautes et cartons, sur le match complet ou par mi-temps.
 - **Faits de jeu** : buts, cartons et remplacements, dans l'ordre chronologique.
+- **Probabilité** : la matrice des 36 scores estimés avant le match ([détails](probabilites.md)).
 - **Détail du signal** : comparaison de la pression des deux équipes et pic de momentum des 5 dernières minutes.
 - **Confrontations** : historique des rencontres entre les deux équipes.
 - **Favori** : l'étoile ajoute le match à vos favoris, synchronisés sur tous vos appareils.
 
 Quand une compétition ne fournit pas de statistiques, AXION ne les invente pas : la carte affiche
 « Stats indisponibles » et la courbe devient une estimation, signalée comme telle.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/fr/detail-dark.webp" /><img src="../assets/readme/fr/detail-light.webp" alt="Statistiques et faits de jeu d'un match" width="100%" /></picture>
+
+## Les probabilités
+
+Choisissez les **5 ou 10 derniers matchs officiels** de chaque équipe : AXION estime 36 scores, de 0-0 à
+5-5, met en avant les trois plus probables et compare les moyennes des deux équipes. L'estimation est figée
+avant le coup d'envoi. Réservé à AXION Pro, avec un exemple sur les matchs de démonstration.
+[Tout comprendre](probabilites.md)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/fr/probabilites-dark.webp" /><img src="../assets/readme/fr/probabilites-light.webp" alt="La matrice des scores et les moyennes des deux équipes" width="100%" /></picture>
 
 ## Les filtres
 
@@ -79,7 +92,7 @@ utilise « Tous les matchs » ; AXION Pro ouvre les dix.
 |---|---|
 | **Tous les matchs** | Tous les matchs en direct, sans condition. |
 | **Favoris** | Les matchs dont vous avez touché l'étoile. |
-| **PRYVX Pression** | En fin de match, une équipe menée, sans carton rouge, qui domine nettement son adversaire. Le match sort du filtre dès que la situation change. |
+| **EV+** | Dès la 70e minute : une équipe menée de 1 à 3 buts, sans carton rouge, avec au moins 30 points PRYVX d'avance. Le match sort du filtre dès qu'une condition tombe. |
 | **Populaire** | Les compétitions professionnelles : grands championnats, 2es divisions, coupes nationales, coupes d'Europe et internationales. |
 | **1re mi-temps** | Les matchs entre la 1re et la 45e minute. |
 | **2e mi-temps** | Les matchs à partir de la 46e minute. |
@@ -88,17 +101,17 @@ utilise « Tous les matchs » ; AXION Pro ouvre les dix.
 | **Forte pression (≥ 75 %)** | Une équipe atteint un indice PRYVX de 75 ou plus, quel que soit le score. |
 | **Money Time (80'+)** | Les matchs encore en cours à partir de la 80e minute. |
 
-Le filtre **PRYVX Pression** est le cœur d'AXION : il signale le moment où une équipe qui perd
+Le filtre **EV+** est le cœur d'AXION : il signale le moment où une équipe qui perd
 prend nettement l'ascendant, souvent avant que le score ne bouge… ou sans qu'il bouge.
 
-<img src="../assets/screenshots/desktop/03-filtre-pryvx.jpg" alt="Le Cockpit filtré par PRYVX Pression" width="800" />
+<img src="../assets/captures/direct/filtre-ev.webp" alt="La liste des matchs filtrée par EV+" width="100%" />
 
 ## Le Centre d'alertes
 
 Accessible depuis la cloche (AXION Pro). Pour chaque filtre, choisissez une **alerte sonore**, une
 **notification**, ou les deux. Le volume et le son de fin de match se règlent à part.
 
-<img src="../assets/screenshots/desktop/10-centre-alertes.jpg" alt="Le Centre d'alertes : notifications push, alertes sonores, volume et filtres surveillés" width="800" />
+<img src="../assets/captures/direct/centre-alertes.webp" alt="Le Centre d'alertes : notifications, sons, volume et filtres surveillés" width="380" />
 
 - **Application ouverte** : chaque filtre surveillé sonne et notifie dès qu'un match y entre, une fois par match toutes les 15 minutes.
 - **Application fermée** : les notifications des filtres choisis et celles de vos Favoris (but, but refusé, carton rouge, fin de match) arrivent sur chaque appareil activé.
@@ -111,9 +124,9 @@ courbes, prête à publier sur les réseaux sociaux ou à envoyer.
 
 ## Le guide et l'aide intégrée
 
-- **[Guide](https://axionsport.fr/guide)** en 9 chapitres : écrans annotés repère par repère, simulateur du filtre PRYVX Pression, récapitulatif, questions fréquentes, recherche et adresses directes par chapitre.
+- **[Guide](https://axionsport.fr/guide)** en 9 chapitres : écrans annotés repère par repère, simulateur du filtre EV+, récapitulatif, questions fréquentes, recherche et adresses directes par chapitre.
 - **Boutons « ? »** sur la liste des matchs, dans le Centre d'alertes et dans Mon compte : ils ouvrent le bon chapitre.
-- **[Vidéo de 40 secondes](https://axionsport.fr/tuto/)** sur un vrai match, sous-titrée en quatre langues.
+- **[Vidéo de présentation](https://axionsport.fr/tuto/)** : la visite complète en 2 min 22, sous-titrée en quatre langues.
 
 Détails : [Le guide et l'aide](guide-et-aide.md).
 

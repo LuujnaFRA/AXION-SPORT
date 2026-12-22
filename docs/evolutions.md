@@ -9,11 +9,15 @@ AXION évolue en continu. L'historique complet et détaillé des versions est pu
 
 | Étape | Date | Nouveauté |
 |---|---|---|
-| Guide et aide | Décembre 2026 | Nouveau guide en 9 chapitres : écrans annotés, simulateur du filtre PRYVX Pression, récapitulatif, FAQ, recherche et adresses directes. Boutons « ? » dans la liste des matchs, le Centre d'alertes et Mon compte. |
-| Vidéo de présentation | Décembre 2026 | « AXION en 40 secondes » sur un vrai match, en paysage et en vertical, thèmes clair et sombre, sous-titrée en 4 langues. |
+| Matrice des scores | 21 et 22 décembre 2026 | 36 scores estimés avant le match, les trois plus probables et les moyennes des deux équipes, strictement sur 5 ou 10 matchs officiels. [Détails](probabilites.md) |
+| EV+ | Décembre 2026 | Le filtre « PRYVX Pression » devient EV+, avec une règle publique et un simulateur. |
+| Vidéos | 22 décembre 2026 | La visite complète en 2 min 22, et « AXION, pas à pas » dans le guide. |
+| Six langues | Décembre 2026 | L'application et le guide aussi en allemand et en italien. |
+| Accueil et paiement | 22 décembre 2026 | Une page d'accueil plus directe, des offres plus claires, un paiement en moins d'étapes. |
+| Guide et aide | Décembre 2026 | Nouveau guide en 9 chapitres : écrans annotés, simulateur du filtre EV+, récapitulatif, FAQ, recherche et adresses directes. Boutons « ? » dans la liste des matchs, le Centre d'alertes et Mon compte. |
 | Pages des matchs | Décembre 2026 | Avant-match, résumé de chaque match avec sa courbe, résultats du jour, confrontations, domination de la semaine et bandeau « Intégrer AXION », en 6 langues. |
 | Langues | Décembre 2026 | Application et guide en espagnol et en portugais, en plus du français et de l'anglais. |
-| Série de connexion | Décembre 2026 | Récompenses à 3, 7, 14, 30 et 60 jours : match en plus, filtre PRYVX Pression 24 h, Pass Pro jusqu'à 7 jours. |
+| Série de connexion | Décembre 2026 | Récompenses à 3, 7, 14, 30 et 60 jours : match en plus, filtre EV+ 24 h, Pass Pro jusqu'à 7 jours. |
 | Agents IA | Décembre 2026 | llms.txt, guide en Markdown et serveur MCP public en lecture seule. |
 | Profil et progression | Décembre 2026 | Niveaux d'analyste et 8 badges, bannières de profil, écran d'ouverture, appareils connectés, e-mails des matchs du soir et du lundi. |
 | Abonnement | Décembre 2026 | Pause d'intersaison (1 semaine à 1 mois, une fois par an, jours payés rendus), résiliation en un clic, factures dans le profil. |

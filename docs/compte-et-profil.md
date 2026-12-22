@@ -6,11 +6,9 @@ Votre profil AXION s'ouvre depuis le bouton **Mon Compte**, en haut à droite. I
 onglets : **Mon profil**, **Sécurité**, **Abonnement** et **Parrainage**. Le bouton **« ? »**, à côté
 de la croix de fermeture, ouvre le chapitre du guide consacré au compte.
 
-<div align="center">
+<img src="../assets/captures/compte/profil.webp" alt="L'onglet Mon profil : identité, niveau d'analyste, badges, avatar, bannière, écran d'ouverture et e-mails" width="460" />
 
-<img src="../assets/screenshots/desktop/06-profil.jpg" alt="L'onglet Mon profil : identité, niveau d'analyste, badges, avatar, bannière, écran d'ouverture, parrainage, alertes et e-mails" width="460" />
-
-</div>
+<sub>Compte fictif.</sub>
 
 ## Sommaire
 
@@ -68,6 +66,7 @@ s'applique sur tous vos appareils. Sans choix, AXION rouvre la dernière page co
 | **Notifications sur cet appareil** | Buts, cartons rouges, fin de match et alertes de pression de vos favoris. Le détail se règle depuis la cloche (Centre d'alertes). |
 | **Matchs du soir par e-mail** | Vers 17 h, les matchs suivis de la soirée, quand il y en a. |
 | **Récapitulatif du lundi** | Les temps forts de la semaine, chaque lundi soir. |
+| **Rappels utiles** | Fin de série le soir même, et un résumé des matchs marquants après quelques jours d'absence (3 au plus). |
 
 Chaque e-mail se désactive d'un clic, depuis le profil.
 
@@ -84,7 +83,7 @@ gratuit :
 | Jours d'affilée | Récompense |
 |:---:|---|
 | 3 | 1 match réel en plus tant que la série continue |
-| 7 | Filtre PRYVX Pression pendant 24 h |
+| 7 | Filtre EV+ pendant 24 h |
 | 14 | Pass Pro 24 h |
 | 30 | Statut Gold et Pass Pro 3 jours |
 | 60 | Pass Pro 7 jours |
@@ -99,8 +98,8 @@ gratuit :
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><img src="../assets/screenshots/desktop/09-securite.jpg" alt="Onglet Sécurité" /><br /><sub><b>Sécurité</b></sub></td>
-<td width="33%" align="center" valign="top"><img src="../assets/screenshots/desktop/07-abonnement.jpg" alt="Onglet Abonnement" /><br /><sub><b>Abonnement</b></sub></td>
-<td width="33%" align="center" valign="top"><img src="../assets/screenshots/desktop/08-parrainage.jpg" alt="Onglet Parrainage" /><br /><sub><b>Parrainage</b></sub></td>
+<td width="33%" align="center" valign="top"><img src="../assets/captures/compte/securite.webp" alt="Onglet Sécurité" /><br /><sub><b>Sécurité</b></sub></td>
+<td width="33%" align="center" valign="top"><img src="../assets/captures/compte/abonnement.webp" alt="Onglet Abonnement" /><br /><sub><b>Abonnement</b></sub></td>
+<td width="33%" align="center" valign="top"><img src="../assets/captures/compte/parrainage.webp" alt="Onglet Parrainage" /><br /><sub><b>Parrainage</b></sub></td>
 </tr>
 </table>

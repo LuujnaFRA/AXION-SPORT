@@ -8,7 +8,7 @@
 |:---:|---|---|
 | <img src="../assets/icons/aide.svg" width="24" alt="" /> | Les boutons **« ? »** de l'application | Ouvrir le bon chapitre du guide depuis la liste des matchs, le Centre d'alertes ou Mon compte |
 | <img src="../assets/icons/guide.svg" width="24" alt="" /> | Le [guide](https://axionsport.fr/guide) | 9 chapitres, recherche intégrée, simulateur et questions fréquentes |
-| <img src="../assets/icons/video.svg" width="24" alt="" /> | La [vidéo de 40 secondes](https://axionsport.fr/tuto/) | Comprendre AXION sur un vrai match |
+| <img src="../assets/icons/video.svg" width="24" alt="" /> | La [vidéo de présentation](https://axionsport.fr/tuto/) | La visite complète, en 2 min 22 |
 
 ## Nous contacter
 

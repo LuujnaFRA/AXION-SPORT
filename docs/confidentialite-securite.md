@@ -9,6 +9,7 @@ Un résumé des engagements d'AXION. Les textes qui font foi sont la
 ## Vos données
 
 - AXION ne collecte que ce qui est nécessaire au service : compte, abonnement, préférences (favoris, alertes).
+- **Aucune revente de données**.
 - **Aucun cookie publicitaire**, aucun traceur de reciblage, aucun profilage marketing.
 - La mesure d'audience n'est activée qu'avec votre accord, redemandé tous les 6 mois.
 - Vous pouvez exercer vos droits (accès, rectification, suppression) à tout moment, conformément au RGPD.
@@ -28,11 +29,7 @@ Un résumé des engagements d'AXION. Les textes qui font foi sont la
 - **Mot de passe** : modification à tout moment, avec générateur de mot de passe fort.
 - Protection contre les connexions détournées lors de la connexion Google.
 
-<div align="center">
-
-<img src="../assets/screenshots/desktop/09-securite.jpg" alt="Onglet Sécurité : mot de passe, appareil actuel, appareils connectés avec déconnexion à distance, export des données et suppression du compte" width="440" />
-
-</div>
+<img src="../assets/captures/compte/securite.webp" alt="Onglet Sécurité : mot de passe, appareil actuel, appareils connectés avec déconnexion à distance, export des données et suppression du compte" width="440" />
 
 ## Bonnes pratiques
 

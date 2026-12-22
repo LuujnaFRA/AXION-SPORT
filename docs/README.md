@@ -2,15 +2,16 @@
 
 La documentation publique d'AXION, l'application d'analyse de la pression football en direct.
 Commencez par le [README](../README.md) pour une vue d'ensemble, ou par la
-[vidéo de 40 secondes](https://axionsport.fr/tuto/).
+[vidéo de présentation](https://axionsport.fr/tuto/) (2 min 22).
 
 ## Découvrir
 
 | | Document | Contenu |
 |:---:|---|---|
 | <img src="../assets/icons/cockpit.svg" width="24" alt="" /> | [Fonctionnalités](fonctionnalites.md) | Tout ce que fait AXION, écran par écran, et les 10 filtres |
+| <img src="../assets/icons/matrice.svg" width="24" alt="" /> | [Probabilités](probabilites.md) | La matrice des 36 scores : ce qui est calculé, à partir de quels matchs, et ses limites |
 | <img src="../assets/icons/pages.svg" width="24" alt="" /> | [Les pages des matchs](pages-des-matchs.md) | Matchs du jour, avant-match, résumé, résultats, confrontations, domination, bandeau à intégrer |
-| <img src="../assets/icons/video.svg" width="24" alt="" /> | [Captures d'écran](captures.md) | 40 écrans de l'application, sur ordinateur et smartphone |
+| <img src="../assets/icons/video.svg" width="24" alt="" /> | [Captures d'écran](captures.md) | L'application réelle en images, sur ordinateur et téléphone, en clair et en sombre |
 | <img src="../assets/icons/mobile.svg" width="24" alt="" /> | [Plateformes](plateformes.md) | Site web, application installable, Android, iPhone, langues, thèmes |
 | <img src="../assets/icons/courbe.svg" width="24" alt="" /> | [Évolutions](evolutions.md) | Les grandes étapes du produit |
 

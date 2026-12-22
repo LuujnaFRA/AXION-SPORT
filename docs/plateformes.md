@@ -17,7 +17,7 @@ vous suivent d'un appareil à l'autre. AXION Pro permet deux appareils connecté
 Ouvrez [axionsport.fr](https://axionsport.fr) dans un navigateur récent (Chrome, Edge, Firefox,
 Safari). Sur grand écran, la liste des matchs en direct s'affiche en grille.
 
-<img src="../assets/screenshots/desktop/02-cockpit.jpg" alt="La liste des matchs en direct sur ordinateur, en grille" width="800" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/readme/fr/ordinateur-dark.webp" /><img src="../assets/readme/fr/ordinateur-light.webp" alt="La liste des matchs en direct sur ordinateur, en grille" width="100%" /></picture>
 
 ## Application installable (PWA)
 
@@ -42,8 +42,7 @@ Cliquez sur l'icône d'installation dans la barre d'adresse, ou acceptez la bann
 
 <a href="https://play.google.com/store/apps/details?id=fr.axionsport.app"><img alt="Télécharger AXION sur Google Play" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Google%20Play-000000?style=for-the-badge&logo=googleplay&logoColor=white" height="40" /></a>
 
-L'application officielle **AXION : Foot en direct & stats** est publiée sur Google Play par
-l'éditeur d'AXION. L'abonnement AXION Pro pris dans l'application est géré par Google Play.
+L'application officielle AXION est publiée sur Google Play par l'éditeur d'AXION. L'abonnement AXION Pro pris dans l'application est géré par Google Play.
 
 Téléchargez AXION uniquement depuis Google Play ou depuis axionsport.fr : aucun autre canal
 n'est officiel.
@@ -52,7 +51,7 @@ n'est officiel.
 
 | Où | Langues |
 |---|---|
-| L'application et le guide | Français, anglais, espagnol, portugais |
+| L'application et le guide | Français, anglais, espagnol, portugais, allemand, italien |
 | La vidéo de présentation ([/tuto](https://axionsport.fr/tuto/)) | Sous-titres en français, anglais, espagnol et portugais |
 | Les pages publiques des matchs | Français, anglais, espagnol, portugais, allemand, italien |
 
@@ -65,8 +64,9 @@ choix est mémorisé sur l'appareil.
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="../assets/screenshots/mobile/01-accueil.jpg" alt="Accueil sur smartphone" /><br /><sub>Accueil</sub></td>
-<td width="33%" align="center"><img src="../assets/screenshots/mobile/02-cockpit.jpg" alt="Matchs en direct sur smartphone" /><br /><sub>Matchs en direct</sub></td>
-<td width="33%" align="center"><img src="../assets/screenshots/mobile/09-guide-carte.jpg" alt="Le guide sur smartphone" /><br /><sub>Guide</sub></td>
+<td width="25%" align="center"><img src="../assets/captures/mobile/matchs-en-direct.webp" alt="Matchs en direct sur téléphone, thème clair" width="100%" /><br /><sub>Direct, clair</sub></td>
+<td width="25%" align="center"><img src="../assets/captures/mobile/matchs-en-direct-sombre.webp" alt="Matchs en direct sur téléphone, thème sombre" width="100%" /><br /><sub>Direct, sombre</sub></td>
+<td width="25%" align="center"><img src="../assets/captures/mobile/probabilite.webp" alt="Matrice des scores sur téléphone, thème clair" width="100%" /><br /><sub>Probabilité, clair</sub></td>
+<td width="25%" align="center"><img src="../assets/captures/mobile/probabilite-sombre.webp" alt="Matrice des scores sur téléphone, thème sombre" width="100%" /><br /><sub>Probabilité, sombre</sub></td>
 </tr>
 </table>

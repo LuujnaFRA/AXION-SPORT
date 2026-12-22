@@ -7,7 +7,7 @@ se trouvent dans l'onglet **Parrainage** de Mon compte.
 
 <table>
 <tr>
-<td width="45%" valign="top"><img src="../assets/screenshots/desktop/08-parrainage.jpg" alt="Onglet Parrainage : lien, code, filleuls, matchs offerts, semaines d'AXION Pro gagnées" /></td>
+<td width="45%" valign="top"><img src="../assets/captures/compte/parrainage.webp" alt="Onglet Parrainage : lien, code, filleuls, matchs offerts, semaines d'AXION Pro gagnées" /></td>
 <td width="55%" valign="top">
 
 ## Ce que vous gagnez

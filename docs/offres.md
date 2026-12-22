@@ -2,8 +2,8 @@
 
 [← Documentation](README.md)
 
-AXION s'utilise gratuitement avec un compte. **AXION Pro** ouvre tous les matchs, les 10 filtres et
-le Centre d'alertes. Les textes qui font foi sont les [CGV](https://axionsport.fr/cgv).
+AXION s'utilise gratuitement avec un compte. **AXION Pro** ouvre tous les matchs, la matrice des
+scores, les 10 filtres et le Centre d'alertes. Les textes qui font foi sont les [CGV](https://axionsport.fr/cgv).
 
 ## Sommaire
 
@@ -21,7 +21,8 @@ le Centre d'alertes. Les textes qui font foi sont les [CGV](https://axionsport.f
 |---|:---:|:---:|
 | Matchs en direct ouverts | 3 en cours<br /><sub>jusqu'à 6 avec le parrainage</sub> | <img src="../assets/icons/oui.svg" width="20" alt="Oui" /><br /><sub>tous les matchs</sub> |
 | Actualisation de la liste | Toutes les 45 secondes | Toutes les 15 secondes |
-| Signal et filtre PRYVX Pression | <sub>24 h offertes à 7 jours de série</sub> | <img src="../assets/icons/oui.svg" width="20" alt="Oui" /> |
+| Matrice des scores et probabilités | <sub>exemple sur 32 matchs de démonstration</sub> | <img src="../assets/icons/oui.svg" width="20" alt="Oui" /><br /><sub>tous les matchs</sub> |
+| Signal et filtre EV+ | <sub>24 h offertes à 7 jours de série</sub> | <img src="../assets/icons/oui.svg" width="20" alt="Oui" /> |
 | Les 10 filtres du cockpit | <sub>« Tous les matchs » seulement</sub> | <img src="../assets/icons/oui.svg" width="20" alt="Oui" /> |
 | Centre d'alertes (sons et notifications) | <img src="../assets/icons/non.svg" width="20" alt="Non" /> | <img src="../assets/icons/oui.svg" width="20" alt="Oui" /> |
 | Notifications application fermée | Une par jour au plus | Favoris et filtres choisis |
@@ -44,12 +45,14 @@ matchs de démonstration sont visibles.
 | 6 mois | 79,99 € tous les 6 mois | 13,33 € |
 | Annuelle | 129,99 € / an | 10,83 € |
 
-Prix TTC. Abonnement sans engagement au-delà de la période choisie, renouvelé automatiquement.
+TVA non applicable, art. 293 B du CGI. Abonnement sans engagement au-delà de la période choisie, renouvelé automatiquement.
 
 | Où s'abonner | Paiement | Gestion |
 |---|---|---|
 | Sur [axionsport.fr](https://axionsport.fr) | Carte bancaire, via **Stripe** | Onglet **Abonnement** de Mon compte |
 | Dans l'application Android | **Google Play** | Google Play, et l'onglet Abonnement pour la pause |
+
+<img src="../assets/captures/direct/offres.webp" alt="La page des offres : version gratuite et AXION Pro" width="100%" />
 
 ## L'essai gratuit
 
@@ -68,11 +71,7 @@ L'onglet **Abonnement** de Mon compte rassemble :
 - la résiliation en un clic ;
 - vos factures payées.
 
-<div align="center">
-
-<img src="../assets/screenshots/desktop/07-abonnement.jpg" alt="L'onglet Abonnement : formule annuelle, échéance, moyen de paiement, résiliation et factures" width="420" />
-
-</div>
+<img src="../assets/captures/compte/abonnement.webp" alt="L'onglet Abonnement : formule, échéance, moyen de paiement, pause, résiliation et factures" width="420" />
 
 ## La pause d'intersaison
 
