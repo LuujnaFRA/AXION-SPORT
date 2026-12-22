@@ -70,7 +70,7 @@ Le guide s'ouvre directement au bon chapitre ; la fenêtre d'origine se referme 
 
 <a href="https://axionsport.fr/tuto/"><img src="../assets/readme/fr/video.webp" alt="Aperçu animé de la vidéo de présentation" width="100%" /></a>
 
-**La visite complète, 2 min 22**, sur [axionsport.fr/tuto](https://axionsport.fr/tuto/) ou [en MP4](../assets/video/axion-visite-complete.mp4).
+**La visite complète, 2 min 22**, sur [axionsport.fr/tuto](https://axionsport.fr/tuto/) ou [à télécharger en MP4](https://github.com/LuujnaFRA/AXION-SPORT/raw/main/assets/video/axion-visite-complete.mp4).
 
 | Moment | Sujet |
 |---|---|

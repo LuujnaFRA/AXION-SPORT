@@ -22,7 +22,7 @@ AXION analyses live football. Every minute, the app measures the pressure of bot
 
 <a href="https://axionsport.fr/tuto/"><img src="../../assets/readme/en/video.webp" alt="Animated preview: the pressure curve, the filters, EV+, the score matrix, then the app on desktop and phone" width="100%" /></a>
 
-The full tour lasts 2 min 22, in French with English, Spanish and Portuguese subtitles. [Watch it on axionsport.fr](https://axionsport.fr/tuto/) or [open the MP4 file](../../assets/video/axion-visite-complete.mp4).
+The full tour lasts 2 min 22, in French with English, Spanish and Portuguese subtitles. [Watch it on axionsport.fr](https://axionsport.fr/tuto/) or [download the MP4](https://github.com/LuujnaFRA/AXION-SPORT/raw/main/assets/video/axion-visite-complete.mp4).
 
 ## At a glance
 

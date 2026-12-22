@@ -22,7 +22,7 @@ AXION analiza el fútbol en directo. La aplicación mide cada minuto la presión
 
 <a href="https://axionsport.fr/tuto/"><img src="../../assets/readme/es/video.webp" alt="Vista previa animada: la curva de presión, los filtros, EV+, la matriz de marcadores y la aplicación en ordenador y móvil" width="100%" /></a>
 
-La visita completa dura 2 min 22, en francés con subtítulos en español, inglés y portugués. [Verla en axionsport.fr](https://axionsport.fr/tuto/) o [abrir el archivo MP4](../../assets/video/axion-visite-complete.mp4).
+La visita completa dura 2 min 22, en francés con subtítulos en español, inglés y portugués. [Verla en axionsport.fr](https://axionsport.fr/tuto/) o [descargar el MP4](https://github.com/LuujnaFRA/AXION-SPORT/raw/main/assets/video/axion-visite-complete.mp4).
 
 ## En breve
 

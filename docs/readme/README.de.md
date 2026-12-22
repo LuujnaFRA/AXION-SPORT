@@ -22,7 +22,7 @@ AXION analysiert Fußball live. Die App misst jede Minute den Druck beider Teams
 
 <a href="https://axionsport.fr/tuto/"><img src="../../assets/readme/de/video.webp" alt="Animierte Vorschau: Druckkurve, Filter, EV+, Ergebnismatrix und die App auf Computer und Handy" width="100%" /></a>
 
-Der vollständige Rundgang dauert 2 Min 22, auf Französisch mit Untertiteln auf Englisch, Spanisch und Portugiesisch. [Auf axionsport.fr ansehen](https://axionsport.fr/tuto/) oder [die MP4-Datei öffnen](../../assets/video/axion-visite-complete.mp4).
+Der vollständige Rundgang dauert 2 Min 22, auf Französisch mit Untertiteln auf Englisch, Spanisch und Portugiesisch. [Auf axionsport.fr ansehen](https://axionsport.fr/tuto/) oder [die MP4-Datei herunterladen](https://github.com/LuujnaFRA/AXION-SPORT/raw/main/assets/video/axion-visite-complete.mp4).
 
 ## Kurz gesagt
 

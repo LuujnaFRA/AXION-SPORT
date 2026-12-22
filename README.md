@@ -7,7 +7,7 @@
 ### Le score dit qui mène. AXION montre qui domine.
 
 AXION analyse le football en direct. L'application mesure chaque minute la pression des deux équipes dans plus de
-1 500 compétitions et estime, avant le match, la probabilité de 36 scores à partir de leurs 5 ou 10 derniers matchs.
+1 500 compétitions et estime, avant le match, la probabilité de 36 scores à partir de leurs 5 ou 10 derniers matchs.
 
 [![Site](https://img.shields.io/badge/Site-axionsport.fr-1349e6?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr)
 [![Android](https://img.shields.io/badge/Android-Google%20Play-1349e6?style=for-the-badge&labelColor=0b0f17&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=fr.axionsport.app)
@@ -22,13 +22,13 @@ AXION analyse le football en direct. L'application mesure chaque minute la press
 
 <a href="https://axionsport.fr/tuto/"><img src="assets/readme/fr/video.webp" alt="Aperçu animé : la courbe de pression, les filtres, EV+, la matrice des scores, puis l'application sur ordinateur et téléphone" width="100%" /></a>
 
-La visite complète dure 2 min 22. [La regarder sur axionsport.fr](https://axionsport.fr/tuto/) (sous-titres en français, anglais, espagnol et portugais) ou [ouvrir le fichier MP4](assets/video/axion-visite-complete.mp4).
+La visite complète dure 2 min 22. [La regarder sur axionsport.fr](https://axionsport.fr/tuto/) (sous-titres en français, anglais, espagnol et portugais) ou [télécharger le MP4](https://github.com/LuujnaFRA/AXION-SPORT/raw/main/assets/video/axion-visite-complete.mp4).
 
 ## En bref
 
 | | | |
 |:---:|:---:|:---:|
-| <img src="assets/icons/competitions.svg" width="40" alt="" /><br />**1 500+**<br /><sub>compétitions suivies en direct</sub> | <img src="assets/icons/pryvx.svg" width="40" alt="" /><br />**0 à 100**<br /><sub>indice de pression PRYVX, chaque minute</sub> | <img src="assets/icons/matrice.svg" width="40" alt="" /><br />**36 scores**<br /><sub>estimés avant le match, de 0-0 à 5-5</sub> |
+| <img src="assets/icons/competitions.svg" width="40" alt="" /><br />**1 500+**<br /><sub>compétitions suivies en direct</sub> | <img src="assets/icons/pryvx.svg" width="40" alt="" /><br />**0 à 100**<br /><sub>indice de pression PRYVX, chaque minute</sub> | <img src="assets/icons/matrice.svg" width="40" alt="" /><br />**36 scores**<br /><sub>estimés avant le match, de 0-0 à 5-5</sub> |
 | <img src="assets/icons/filtres.svg" width="40" alt="" /><br />**10 filtres**<br /><sub>dont 8 créés par AXION</sub> | <img src="assets/icons/temps.svg" width="40" alt="" /><br />**15 secondes**<br /><sub>entre deux actualisations avec AXION Pro</sub> | <img src="assets/icons/langues.svg" width="40" alt="" /><br />**6 langues**<br /><sub>application, guide et pages des matchs</sub> |
 
 ## La pression, minute par minute
