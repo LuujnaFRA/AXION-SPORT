@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Merci de citer AXION SPORT si vous utilisez ses données publiques. / Please cite AXION SPORT when using its public data."
+title: "AXION SPORT : pression des matchs de football, minute par minute"
+type: software
+authors:
+  - name: "LUUJNARTS"
+    website: "https://axionsport.fr"
+url: "https://axionsport.fr"
+repository-code: "https://github.com/LuujnaFRA/AXION-SPORT"
+version: 5.0.0
+date-released: "2026-12-23"
+keywords:
+  - football
+  - soccer analytics
+  - live match pressure
+  - momentum

@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://axionsport.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/fr/ouverture-dark.webp" /><img src="assets/readme/fr/ouverture-light.webp" alt="AXION : la carte de Real Madrid – Manchester City avec sa courbe de pression, et la matrice des 36 scores de Paris Saint-Germain – Marseille" width="100%" /></picture></a>
+<a href="https://axionsport.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/fr/banniere-dark.svg" /><img src="assets/readme/fr/banniere-light.svg" alt="AXION SPORT. Le score dit qui mène. AXION montre qui domine." width="100%" /></picture></a>
 
 # AXION SPORT
 
@@ -14,9 +14,19 @@ AXION analyse le football en direct. L'application mesure chaque minute la press
 [![Vidéo](https://img.shields.io/badge/Vid%C3%A9o-2%20min%2022-d0121b?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr/tuto/)
 [![Guide](https://img.shields.io/badge/Guide-9%20chapitres-334155?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr/guide)
 
+**[Matchs du jour](https://axionsport.fr/aujourdhui)** · **[La commande](#pour-les-développeurs-et-les-agents-ia)** · **[Documentation](#documentation)** · **[Développeurs](docs/developpeurs.md)** · **[Nouveautés](#nouveau-du-21-au-23-décembre-2026)**
+
 **Français** · [English](docs/readme/README.en.md) · [Español](docs/readme/README.es.md) · [Português](docs/readme/README.pt.md) · [Deutsch](docs/readme/README.de.md) · [Italiano](docs/readme/README.it.md)
 
 </div>
+
+## Le site, en direct
+
+Ces deux images viennent d'axionsport.fr et changent toutes seules : le programme et les scores du jour, puis les matchs les plus dominés de la dernière semaine.
+
+| | |
+|:---:|:---:|
+| <a href="https://axionsport.fr/aujourdhui"><picture><source media="(prefers-color-scheme: dark)" srcset="https://axionsport.fr/carte/fr/jour/aujourdhui.svg?theme=dark" /><img src="https://axionsport.fr/carte/fr/jour/aujourdhui.svg" alt="Les matchs du jour, avec leurs horaires et leurs scores" width="100%" /></picture></a> | <a href="https://axionsport.fr/domination"><picture><source media="(prefers-color-scheme: dark)" srcset="https://axionsport.fr/carte/fr/domination/derniere.svg?theme=dark" /><img src="https://axionsport.fr/carte/fr/domination/derniere.svg" alt="Les matchs les plus dominés de la dernière semaine" width="100%" /></picture></a> |
 
 ## La visite en vidéo
 
@@ -144,7 +154,24 @@ Chaque match a aussi son avant-match, son résumé avec la courbe complète et l
 
 ## Pour les développeurs et les agents IA
 
-AXION publie un **serveur MCP** en lecture seule, sans compte ni clé :
+Tout est en lecture seule, sans compte ni clé. Avec Node 18 ou plus récent :
+
+```bash
+npx github:LuujnaFRA/AXION-SPORT aujourdhui
+npx github:LuujnaFRA/AXION-SPORT pression https://axionsport.fr/match/lyon-marseille-1552854
+```
+
+| | | |
+|:---:|---|---|
+| <img src="assets/icons/courbe.svg" width="28" alt="" /> | **[Terminal](docs/developpeurs.md#la-commande)** | les matchs du jour, les scores et la pression, en une commande |
+| <img src="assets/icons/stats.svg" width="28" alt="" /> | **[JavaScript et TypeScript](docs/developpeurs.md#le-client-javascript)** | un client sans dépendance, pour Node et le navigateur |
+| <img src="assets/icons/agents.svg" width="28" alt="" /> | **[Assistants IA](docs/developpeurs.md#le-serveur-mcp)** | un serveur MCP public, en lecture seule |
+| <img src="assets/icons/partage.svg" width="28" alt="" /> | **[Cartes à partager](docs/developpeurs.md#les-cartes-à-partager)** | une image par match, équipe, compétition ou journée |
+| <img src="assets/icons/video.svg" width="28" alt="" /> | **[Bandeau](docs/developpeurs.md#le-bandeau-en-direct)** | la pression en direct sur un site ou dans OBS |
+
+Des exemples prêts à lancer existent en [Node](examples/node), [Python](examples/python), [curl](examples/curl), [PowerShell](examples/powershell) et [HTML](examples/html).
+
+Pour brancher un assistant (Claude, Cursor, VS Code) :
 
 ```json
 {
@@ -165,8 +192,10 @@ Quatre outils : programme du jour avec les scores, recherche de matchs terminé
 
 Le code de l'application et le calcul du moteur PRYVX restent propriétaires. [Technologie](docs/technologie.md)
 
-## Nouveau, 21 et 22 décembre 2026
+## Nouveau, du 21 au 23 décembre 2026
 
+- **Une image pour chaque page** : match, avant-match, équipe, compétition, confrontation et journée ont leur carte, à télécharger ou à coller sur un site.
+- **Bannières et logos animés** dans le profil, réservés à AXION Pro. Les badges restent gratuits.
 - **Matrice des scores et probabilités** : 36 scores, les trois plus probables et les moyennes des deux équipes.
 - **5 ou 10 matchs, strictement** : matchs officiels seulement, amicaux exclus ; quand une statistique manque, le nombre de matchs mesurés est écrit à côté du chiffre.
 - **EV+** : le filtre des équipes menées qui dominent a un nom plus court et une règle publique.
@@ -185,9 +214,13 @@ Le code de l'application et le calcul du moteur PRYVX restent propriétaires. [T
 | [Captures d'écran](docs/captures.md) | [Questions fréquentes](docs/faq.md) | [Parrainage](docs/parrainage.md) | [Plateformes](docs/plateformes.md) |
 | [Pages des matchs](docs/pages-des-matchs.md) | [Support](docs/support.md) | [Offres et abonnement](docs/offres.md) | [Évolutions](docs/evolutions.md) |
 
+**Aller plus loin** : [Développeurs](docs/developpeurs.md) · [Architecture](docs/architecture.md) · [Lexique](docs/lexique.md) · [Kit de presse](docs/presse.md) · [Contribuer](CONTRIBUTING.md) · [Journal du dépôt](CHANGELOG.md)
+
 ## Contact
 
 [axionsport.fr/contact](https://axionsport.fr/contact) ou [axion.momentum@gmail.com](mailto:axion.momentum@gmail.com). Une faille de sécurité se signale [en privé](SECURITY.md).
+
+<a href="https://axionsport.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/fr/ouverture-dark.webp" /><img src="assets/readme/fr/ouverture-light.webp" alt="AXION : la carte de Real Madrid – Manchester City avec sa courbe de pression, et la matrice des 36 scores de Paris Saint-Germain – Marseille" width="100%" /></picture></a>
 
 ---
 

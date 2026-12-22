@@ -9,6 +9,8 @@ AXION évolue en continu. L'historique complet et détaillé des versions est pu
 
 | Étape | Date | Nouveauté |
 |---|---|---|
+| Cartes à partager | 23 décembre 2026 | Chaque page publique a son image, à télécharger ou à coller sur un site ou un forum. [Détails](developpeurs.md#les-cartes-à-partager) |
+| Profil Pro | 22 décembre 2026 | Bannières et logos animés avec AXION Pro ; huit badges gratuits et leur vitrine. |
 | Matrice des scores | 21 et 22 décembre 2026 | 36 scores estimés avant le match, les trois plus probables et les moyennes des deux équipes, strictement sur 5 ou 10 matchs officiels. [Détails](probabilites.md) |
 | EV+ | Décembre 2026 | Le filtre « PRYVX Pression » devient EV+, avec une règle publique et un simulateur. |
 | Vidéos | 22 décembre 2026 | La visite complète en 2 min 22, et « AXION, pas à pas » dans le guide. |

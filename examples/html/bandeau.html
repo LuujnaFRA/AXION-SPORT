@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemples AXION SPORT : bandeau en direct et cartes</title>
+<style>
+  body { margin: 0 auto; max-width: 760px; padding: 32px 20px; font: 16px/1.6 system-ui, sans-serif; }
+  iframe { width: 100%; max-width: 560px; height: 330px; border: 0; }
+  img { width: 100%; height: auto; border-radius: 14px; }
+</style>
+</head>
+<body>
+<h1>Bandeau de pression en direct</h1>
+<p>Le match le plus intense du moment. Ajoutez <code>?equipe=Marseille</code> pour suivre une équipe, <code>&amp;theme=clair</code> pour un fond clair.</p>
+<iframe src="https://axionsport.fr/embed/?theme=sombre" title="Pression en direct, AXION" loading="lazy"></iframe>
+
+<h2>Les matchs du jour</h2>
+<a href="https://axionsport.fr/aujourdhui">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://axionsport.fr/carte/fr/jour/aujourdhui.svg?theme=dark">
+    <img src="https://axionsport.fr/carte/fr/jour/aujourdhui.svg" alt="Matchs du jour, AXION SPORT" width="1200" height="630">
+  </picture>
+</a>
+
+<h2>La courbe d'un match</h2>
+<a href="https://axionsport.fr/match/lyon-marseille-1552854">
+  <img src="https://axionsport.fr/carte/fr/match/lyon-marseille-1552854.svg" alt="Lyon 1-2 Marseille : pression minute par minute" width="1200" height="630">
+</a>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "axion-sport": { "type": "http", "url": "https://axionsport.fr/mcp" }
+  }
+}

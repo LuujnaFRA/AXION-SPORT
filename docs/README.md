@@ -38,4 +38,14 @@ Commencez par le [README](../README.md) pour une vue d'ensemble, ou par la
 | | Document | Contenu |
 |:---:|---|---|
 | <img src="../assets/icons/pryvx.svg" width="24" alt="" /> | [Technologie](technologie.md) | Le moteur PRYVX en version publique, le temps réel, les agents IA |
+| <img src="../assets/icons/donnees.svg" width="24" alt="" /> | [Architecture](architecture.md) ([English](architecture.en.md)) | Les schémas : de la statistique à la courbe, la vie d'un match, les cartes |
+| <img src="../assets/icons/info.svg" width="24" alt="" /> | [Lexique](lexique.md) | Les mots d'AXION et du football mesuré |
 | <img src="../assets/icons/securite.svg" width="24" alt="" /> | [Confidentialité et sécurité](confidentialite-securite.md) | Données, paiements, cookies, sécurité du compte |
+
+## Construire et partager
+
+| | Document | Contenu |
+|:---:|---|---|
+| <img src="../assets/icons/agents.svg" width="24" alt="" /> | [Développeurs](developpeurs.md) ([English](developers.md)) | La commande, le client JavaScript, le serveur MCP, les cartes et le bandeau |
+| <img src="../assets/icons/partage.svg" width="24" alt="" /> | [Kit de presse](presse.md) | Textes, logo, couleurs et images pour parler d'AXION SPORT |
+| <img src="../assets/icons/courbe.svg" width="24" alt="" /> | [Exemples](../examples) | Node, Python, curl, PowerShell, HTML et réglages MCP |

@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://axionsport.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/it/ouverture-dark.webp" /><img src="../../assets/readme/it/ouverture-light.webp" alt="AXION: la scheda di Real Madrid – Manchester City con la curva di pressione e la matrice dei 36 punteggi di Paris Saint-Germain – Marsiglia" width="100%" /></picture></a>
+<a href="https://axionsport.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/it/banniere-dark.svg" /><img src="../../assets/readme/it/banniere-light.svg" alt="AXION SPORT. Il punteggio dice chi è in vantaggio. AXION mostra chi domina." width="100%" /></picture></a>
 
 # AXION SPORT
 
@@ -14,9 +14,19 @@ AXION analizza il calcio in diretta. L'applicazione misura ogni minuto la pressi
 [![Video](https://img.shields.io/badge/Video-2%20min%2022-d0121b?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr/tuto/)
 [![Guida](https://img.shields.io/badge/Guida-9%20capitoli-334155?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr/guide)
 
+**[Partite di oggi](https://axionsport.fr/it/oggi)** · **[Il comando](#per-sviluppatori-e-agenti-ia)** · **[Documentazione](#documentazione)** · **[Sviluppatori](../developers.md)** · **[Novità](#novità-dal-21-al-23-dicembre-2026)**
+
 [Français](../../README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Italiano**
 
 </div>
+
+## Il sito, in diretta
+
+Queste due immagini arrivano da axionsport.fr e cambiano da sole: il programma e i punteggi del giorno, poi le partite più dominate dell'ultima settimana.
+
+| | |
+|:---:|:---:|
+| <a href="https://axionsport.fr/it/oggi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://axionsport.fr/carte/it/jour/aujourdhui.svg?theme=dark" /><img src="https://axionsport.fr/carte/it/jour/aujourdhui.svg" alt="Le partite di oggi, con orari e punteggi" width="100%" /></picture></a> | <a href="https://axionsport.fr/it/dominio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://axionsport.fr/carte/it/domination/derniere.svg?theme=dark" /><img src="https://axionsport.fr/carte/it/domination/derniere.svg" alt="Le partite più dominate dell'ultima settimana" width="100%" /></picture></a> |
 
 ## La visita in video
 
@@ -144,7 +154,24 @@ Ogni partita ha anche la sua anteprima, il riepilogo con la curva completa e lo 
 
 ## Per sviluppatori e agenti IA
 
-AXION pubblica un **server MCP** in sola lettura, senza account né chiave:
+Tutto è in sola lettura, senza account né chiave. Con Node 18 o successivo:
+
+```bash
+npx github:LuujnaFRA/AXION-SPORT today
+npx github:LuujnaFRA/AXION-SPORT pressure https://axionsport.fr/match/lyon-marseille-1552854
+```
+
+| | | |
+|:---:|---|---|
+| <img src="../../assets/icons/courbe.svg" width="28" alt="" /> | **[Terminale](../developers.md#the-command)** | le partite del giorno, i punteggi e la pressione, con un comando |
+| <img src="../../assets/icons/stats.svg" width="28" alt="" /> | **[JavaScript e TypeScript](../developers.md#the-javascript-client)** | un client senza dipendenze, per Node e il browser |
+| <img src="../../assets/icons/agents.svg" width="28" alt="" /> | **[Assistenti IA](../developers.md#the-mcp-server)** | un server MCP pubblico, in sola lettura |
+| <img src="../../assets/icons/partage.svg" width="28" alt="" /> | **[Schede da condividere](../developers.md#shareable-cards)** | un'immagine per partita, squadra, competizione o giornata |
+| <img src="../../assets/icons/video.svg" width="28" alt="" /> | **[Banner](../developers.md#the-live-banner)** | la pressione in diretta su un sito o in OBS |
+
+Esempi pronti da eseguire: [Node](../../examples/node), [Python](../../examples/python), [curl](../../examples/curl), [PowerShell](../../examples/powershell) e [HTML](../../examples/html).
+
+Per collegare un assistente (Claude, Cursor, VS Code):
 
 ```json
 {
@@ -165,8 +192,10 @@ Quattro strumenti: programma del giorno con i punteggi, ricerca delle partite co
 
 Il codice dell'applicazione e il calcolo di PRYVX restano proprietari.
 
-## Novità del 21 e 22 dicembre 2026
+## Novità dal 21 al 23 dicembre 2026
 
+- **Un'immagine per ogni pagina**: partite, anteprime, squadre, competizioni, scontri diretti e giornate hanno la loro scheda, da scaricare o incollare su un sito.
+- **Banner e loghi animati** nel profilo, riservati ad AXION Pro. I distintivi restano gratuiti.
 - **Matrice dei punteggi e probabilità**: 36 punteggi, i tre più probabili e le medie delle due squadre.
 - **Rigorosamente 5 o 10 partite**: solo partite ufficiali, amichevoli escluse; quando manca una statistica, il numero di partite misurate è scritto accanto al valore.
 - **EV+**: il filtro delle squadre in svantaggio che dominano ha un nome più corto e una regola pubblica.
@@ -187,9 +216,13 @@ La documentazione dettagliata è in francese.
 | [Schermate](../captures.md) | [Domande frequenti](../faq.md) | [Inviti](../parrainage.md) | [Piattaforme](../plateformes.md) |
 | [Pagine delle partite](../pages-des-matchs.md) | [Supporto](../support.md) | [Offerte](../offres.md) | [Evoluzione](../evolutions.md) |
 
+**Per approfondire** (in inglese o francese): [Sviluppatori](../developers.md) · [Architettura](../architecture.en.md) · [Kit stampa](../presse.md) · [Contribuire](../../CONTRIBUTING.md)
+
 ## Contatti
 
 [axionsport.fr/contact](https://axionsport.fr/contact) o [axion.momentum@gmail.com](mailto:axion.momentum@gmail.com). Una falla di sicurezza va segnalata [in privato](../../SECURITY.md).
+
+<a href="https://axionsport.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/readme/it/ouverture-dark.webp" /><img src="../../assets/readme/it/ouverture-light.webp" alt="AXION: la scheda di Real Madrid – Manchester City con la curva di pressione e la matrice dei 36 punteggi di Paris Saint-Germain – Marsiglia" width="100%" /></picture></a>
 
 ---
 

@@ -30,5 +30,8 @@ propre compte.
 
 ## Périmètre de ce dépôt
 
-Ce dépôt ne contient que la documentation publique d'AXION : aucun code, aucune configuration
-et aucun secret de l'application n'y sont publiés.
+Ce dépôt contient la documentation publique d'AXION et des outils en lecture seule, sans clé (la
+commande, le client JavaScript et les exemples). Aucun code, aucune configuration et aucun secret
+de l'application n'y sont publiés. Un défaut de sécurité dans ces outils se signale de la même façon.
+
+*English: please report vulnerabilities privately, by e-mail or through a GitHub private advisory, never in a public issue.*

@@ -98,6 +98,9 @@ Les pages sans assez de contenu réel ne sont pas proposées aux moteurs de rech
 | `get_match_pressure` | Résumé de pression d'un match terminé |
 | `get_site_info` | Ce que mesure AXION, ses pages et ses offres |
 
+La commande, le client JavaScript, les cartes à partager et le bandeau sont décrits dans
+[Développeurs](developpeurs.md), les schémas dans [Architecture](architecture.md).
+
 Merci de citer « Source : AXION, axionsport.fr » et de donner le lien de la page.
 
 ## Qualité

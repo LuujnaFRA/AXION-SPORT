@@ -7,7 +7,7 @@ Aucune donnée d'utilisateur n'y figure.
 | Dossier | Contenu |
 |---|---|
 | `brand/` | Logo (512 et 256 px, fond transparent) et bannière |
-| `readme/<langue>/` | Images d'ouverture et illustrations dans les six langues, en version `-light` et `-dark`, et aperçu animé de la vidéo |
+| `readme/<langue>/` | Bannière animée (SVG), images d'ouverture et illustrations dans les six langues, en version `-light` et `-dark`, et aperçu animé de la vidéo |
 | `video/` | La visite complète, 2 min 22, 1280 × 720 |
 | `captures/direct/` | Accueil, matchs en direct, filtre EV+, alertes, offres |
 | `captures/cartes/` | Les trois onglets d'une carte, en clair et en sombre |

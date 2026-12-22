@@ -6,6 +6,28 @@ résumées dans [docs/evolutions.md](docs/evolutions.md).
 
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## [5.0.0] - 2026-12-23
+
+### Ajouté
+
+- **La commande** : `npx github:LuujnaFRA/AXION-SPORT aujourdhui` affiche les matchs du jour, les scores et la pression
+  dans un terminal, en français ou en anglais.
+- **Le client JavaScript** : un fichier sans dépendance, avec ses types TypeScript.
+- **Les exemples** : Node, TypeScript, Python, curl, PowerShell, page HTML et réglages MCP pour Claude, Cursor et VS Code.
+- **Des images en direct** dans la page d'accueil : les matchs du jour et la domination de la semaine viennent
+  d'axionsport.fr et changent toutes seules.
+- Une bannière animée, dans les six langues, qui suit le thème clair ou sombre.
+- [Développeurs](docs/developpeurs.md) et [Architecture](docs/architecture.md), en français et en anglais ;
+  [Lexique](docs/lexique.md) ; [Kit de presse](docs/presse.md).
+- Contribution, code de conduite, aide, citation, notes pour les agents de code, modèles d'issue et de demande.
+- Contrôles automatiques de la commande sur Linux, Windows et macOS, et publication des versions à partir d'un tag.
+
+### Modifié
+
+- Page d'accueil réorganisée dans les six langues : accès rapides, le site en direct, outils pour les développeurs.
+- Licence : le code de la commande, du client et des exemples peut être réutilisé pour interroger les services publics
+  d'AXION, avec mention de la source.
+
 ## [4.0.0] - 2026-12-22
 
 ### Ajouté

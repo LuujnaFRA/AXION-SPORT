@@ -1,0 +1,43 @@
+name: Commande et exemples
+description: Signaler un défaut dans la commande, le client JavaScript, une carte ou un exemple
+title: "[Outils] "
+labels:
+  - outils
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pour un problème de compte ou d'abonnement, utilisez plutôt le [support](https://axionsport.fr/contact).
+        N'indiquez aucune donnée personnelle.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Outil
+      options:
+        - Commande
+        - Client JavaScript
+        - Serveur MCP
+        - Carte à partager
+        - Bandeau en direct
+        - Exemple
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Ce que vous avez lancé
+      description: La commande, le code ou l'adresse exacte.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Ce qui s'est passé, et ce que vous attendiez
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Système et version
+      placeholder: "Windows 11, Node 22"

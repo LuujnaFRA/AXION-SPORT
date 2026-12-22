@@ -1,0 +1,23 @@
+{
+  "name": "axion-sport",
+  "version": "5.0.0",
+  "description": "Matchs du jour, scores et pression minute par minute : la commande et le client JavaScript d'AXION SPORT. Live football pressure from your terminal.",
+  "private": true,
+  "type": "module",
+  "homepage": "https://axionsport.fr",
+  "repository": { "type": "git", "url": "git+https://github.com/LuujnaFRA/AXION-SPORT.git" },
+  "bugs": { "url": "https://github.com/LuujnaFRA/AXION-SPORT/issues" },
+  "author": "LUUJNARTS (https://axionsport.fr)",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["football", "soccer", "live-scores", "football-analytics", "momentum", "mcp", "mcp-server", "cli"],
+  "bin": { "axion-sport": "cli/axion.mjs" },
+  "exports": { ".": { "types": "./sdk/axion.d.ts", "default": "./sdk/axion.mjs" } },
+  "types": "./sdk/axion.d.ts",
+  "files": ["cli", "sdk"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test tests/axion.test.mjs",
+    "test:direct": "node tests/direct.mjs",
+    "demo": "node cli/axion.mjs aujourdhui --limite=8"
+  }
+}
