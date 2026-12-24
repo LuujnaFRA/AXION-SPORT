@@ -14,7 +14,7 @@ O AXION analisa o futebol ao vivo. O aplicativo mede a cada minuto a pressão da
 [![Vídeo](https://img.shields.io/badge/V%C3%ADdeo-2%20min%2022-d0121b?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr/tuto/)
 [![Guia](https://img.shields.io/badge/Guia-9%20cap%C3%ADtulos-334155?style=for-the-badge&labelColor=0b0f17)](https://axionsport.fr/guide)
 
-**[Jogos de hoje](https://axionsport.fr/pt/hoje)** · **[O comando](#para-desenvolvedores-e-agentes-de-ia)** · **[Documentação](#documentação)** · **[Desenvolvedores](../developers.md)** · **[Novidades](#novidades-de-21-a-23-de-dezembro-de-2026)**
+**[Jogos de hoje](https://axionsport.fr/pt/hoje)** · **[Documentação](#documentação)** · **[Novidades](#novidades-de-21-a-23-de-dezembro-de-2026)**
 
 [Français](../../README.md) · [English](README.en.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Italiano](README.it.md)
 
@@ -22,11 +22,11 @@ O AXION analisa o futebol ao vivo. O aplicativo mede a cada minuto a pressão da
 
 ## O site, ao vivo
 
-Estas duas imagens vêm de axionsport.fr e mudam sozinhas: a programação e os placares do dia, e os jogos mais dominados da última semana.
+Estas capturas mostram a programação e os placares do dia, e os jogos mais dominados da última semana.
 
 | | |
 |:---:|:---:|
-| <a href="https://axionsport.fr/pt/hoje"><picture><source media="(prefers-color-scheme: dark)" srcset="https://axionsport.fr/carte/pt/jour/aujourdhui.svg?theme=dark" /><img src="https://axionsport.fr/carte/pt/jour/aujourdhui.svg" alt="Os jogos de hoje, com horários e placares" width="100%" /></picture></a> | <a href="https://axionsport.fr/pt/dominio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://axionsport.fr/carte/pt/domination/derniere.svg?theme=dark" /><img src="https://axionsport.fr/carte/pt/domination/derniere.svg" alt="Os jogos mais dominados da última semana" width="100%" /></picture></a> |
+| <a href="https://axionsport.fr/pt/hoje"><img src="../../assets/captures/pages/matchs-du-jour.webp" alt="Os jogos de hoje, com horários e placares" width="100%" /></a> | <a href="https://axionsport.fr/pt/dominio"><img src="../../assets/captures/pages/domination.webp" alt="Os jogos mais dominados da última semana" width="100%" /></a> |
 
 ## A visita em vídeo
 
@@ -127,7 +127,6 @@ Sem conta, atualizadas todos os dias, em seis idiomas:
 | **[Jogos de hoje](https://axionsport.fr/pt/hoje)** | programação, ao vivo e placares |
 | **[Resultados](https://axionsport.fr/pt/resultados)** | todos os placares do dia, com o essencial da pressão |
 | **[Domínio](https://axionsport.fr/pt/dominio)** | toda segunda-feira, os jogos mais dominados da semana |
-| **[Incorporar o AXION](https://axionsport.fr/integrer/)** | um banner gratuito para um site ou uma stream |
 
 Cada jogo também tem a sua prévia, o seu resumo com a curva completa e o histórico de confrontos.
 
@@ -152,49 +151,8 @@ Cada jogo também tem a sua prévia, o seu resumo com a curva completa e o hist�
 
 **3 dias de teste** para uma primeira assinatura, sem cobrança durante o teste. Cancelamento em um clique, sem custo. IVA não aplicável, art. 293 B do código fiscal francês.
 
-## Para desenvolvedores e agentes de IA
-
-Tudo é somente leitura, sem conta nem chave. Com Node 18 ou mais recente:
-
-```bash
-npx github:LuujnaFRA/AXION-SPORT today
-npx github:LuujnaFRA/AXION-SPORT pressure https://axionsport.fr/match/lyon-marseille-1552854
-```
-
-| | | |
-|:---:|---|---|
-| <img src="../../assets/icons/courbe.svg" width="28" alt="" /> | **[Terminal](../developers.md#the-command)** | os jogos do dia, os placares e a pressão, com um comando |
-| <img src="../../assets/icons/stats.svg" width="28" alt="" /> | **[JavaScript e TypeScript](../developers.md#the-javascript-client)** | um cliente sem dependências, para Node e o navegador |
-| <img src="../../assets/icons/agents.svg" width="28" alt="" /> | **[Assistentes de IA](../developers.md#the-mcp-server)** | um servidor MCP público, somente leitura |
-| <img src="../../assets/icons/partage.svg" width="28" alt="" /> | **[Cartões para compartilhar](../developers.md#shareable-cards)** | uma imagem por jogo, equipe, competição ou rodada |
-| <img src="../../assets/icons/video.svg" width="28" alt="" /> | **[Banner](../developers.md#the-live-banner)** | a pressão ao vivo em um site ou no OBS |
-
-Exemplos prontos para executar: [Node](../../examples/node), [Python](../../examples/python), [curl](../../examples/curl), [PowerShell](../../examples/powershell) e [HTML](../../examples/html).
-
-Para conectar um assistente (Claude, Cursor, VS Code):
-
-```json
-{
-  "mcpServers": {
-    "axion-sport": { "type": "http", "url": "https://axionsport.fr/mcp" }
-  }
-}
-```
-
-Quatro ferramentas: programação do dia com os placares, busca de jogos encerrados, resumo da pressão de um jogo, informações do site.
-
-| | |
-|---|---|
-| Apresentação para assistentes | [/llms.txt](https://axionsport.fr/llms.txt) · [/llms-full.txt](https://axionsport.fr/llms-full.txt) |
-| Guia em Markdown | [/guide.md](https://axionsport.fr/guide.md) |
-| Ficha do servidor | [/.well-known/mcp/server-card.json](https://axionsport.fr/.well-known/mcp/server-card.json) |
-| Banner para incorporar | [/integrer](https://axionsport.fr/integrer/) |
-
-O código do aplicativo e o cálculo do PRYVX continuam proprietários.
-
 ## Novidades de 21 a 23 de dezembro de 2026
 
-- **Uma imagem para cada página**: jogos, prévias, equipes, competições, confrontos e rodadas têm o seu cartão, para baixar ou colar em um site.
 - **Banners e logos animados** no perfil, reservados ao AXION Pro. Os emblemas continuam gratuitos.
 - **Matriz de placares e probabilidades**: 36 placares, os três mais prováveis e as médias das duas equipes.
 - **Estritamente 5 ou 10 jogos**: só jogos oficiais, sem amistosos; quando falta uma estatística, o número de jogos medidos aparece ao lado do valor.
@@ -216,7 +174,7 @@ A documentação detalhada está em francês.
 | [Capturas de tela](../captures.md) | [Perguntas frequentes](../faq.md) | [Convites](../parrainage.md) | [Plataformas](../plateformes.md) |
 | [Páginas dos jogos](../pages-des-matchs.md) | [Suporte](../support.md) | [Planos](../offres.md) | [Evolução](../evolutions.md) |
 
-**Para ir além** (em inglês ou francês): [Desenvolvedores](../developers.md) · [Arquitetura](../architecture.en.md) · [Kit de imprensa](../presse.md) · [Contribuir](../../CONTRIBUTING.md)
+**Para ir além** (em inglês ou francês): [Arquitetura](../architecture.en.md) · [Kit de imprensa](../presse.md) · [Contribuir](../../CONTRIBUTING.md)
 
 ## Contato
 

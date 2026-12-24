@@ -19,11 +19,10 @@ flowchart LR
     subgraph S3["Publication"]
         E["Application<br/>web · PWA · Android"]
         F["Pages publiques<br/>6 langues"]
-        G["Services ouverts<br/>MCP · cartes · bandeau"]
     end
     A --> C --> E
     B --> D --> E
-    C --> F --> G
+    C --> F
 ```
 
 ## La vie d'un match
@@ -62,25 +61,14 @@ sequenceDiagram
     S-->>U: notification si une alerte se déclenche
 ```
 
-## Une carte à partager
-
-```mermaid
-flowchart LR
-    P["Adresse<br/>/carte/fr/match/…"] --> Q{"Déjà<br/>dessinée ?"}
-    Q -- oui --> R["Image servie<br/>depuis la copie"]
-    Q -- non --> T["Données publiques<br/>du match"] --> V["Dessin SVG<br/>ou JPEG"] --> R
-```
-
-Le SVG contient ses polices, ses écussons et son animation : il ne charge rien d'extérieur et respecte le réglage « réduire les animations ».
-
 ## Les principes
 
 | Principe | En pratique |
 |---|---|
 | Ne rien inventer | Une statistique absente est affichée comme absente |
 | Mesurer, pas promettre | La pression décrit le jeu ; la matrice estime. Aucun résultat n'est garanti |
-| Même donnée partout | Application, pages, cartes et serveur MCP lisent le même relevé |
+| Même donnée partout | Application et pages publiques lisent le même relevé |
 | Léger | Pages publiques lisibles sans script, images à la bonne taille |
-| Vie privée | Aucune donnée de compte dans les services ouverts |
+| Vie privée | Aucune donnée de compte dans les pages publiques |
 
-À lire aussi : [Technologie](technologie.md) · [Développeurs](developpeurs.md) · [Confidentialité et sécurité](confidentialite-securite.md)
+À lire aussi : [Technologie](technologie.md) · [Confidentialité et sécurité](confidentialite-securite.md)

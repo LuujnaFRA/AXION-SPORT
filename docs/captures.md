@@ -138,7 +138,6 @@ publiques montrent de **vrais matchs**.
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><img src="../assets/captures/pages/nouveautes.webp" alt="Notes de version" width="100%" /><br /><sub>Notes de version</sub></td>
-<td width="50%" align="center" valign="top"><img src="../assets/captures/pages/integrer.webp" alt="Intégrer AXION" width="100%" /><br /><sub>Intégrer AXION</sub></td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top"><img src="../assets/captures/pages/video.webp" alt="Vidéo de présentation" width="100%" /><br /><sub>Vidéo de présentation</sub></td>
