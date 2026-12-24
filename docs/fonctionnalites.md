@@ -146,7 +146,6 @@ Actualisées automatiquement, accessibles sans compte :
 - **Confrontations** : l'historique entre deux équipes.
 - **[Domination](https://axionsport.fr/domination)** : chaque lundi, le classement des matchs les plus dominés de la semaine.
 - **Pages clubs et compétitions**, par exemple [Real Madrid](https://axionsport.fr/club/real-madrid) ou [PSG](https://axionsport.fr/club/psg).
-- **[Widget à intégrer](https://axionsport.fr/integrer)** : la pression en direct sur un site ou un stream.
 
 Ces pages existent en six langues : français, anglais, espagnol, portugais, allemand et italien.
 Détails : [Les pages des matchs](pages-des-matchs.md).

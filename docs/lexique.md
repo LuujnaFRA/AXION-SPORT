@@ -35,6 +35,4 @@ Les mots d'AXION et du football mesuré, en une phrase chacun. Les définitions 
 
 | Terme | Définition |
 |---|---|
-| **MCP** | Le protocole qui permet à un assistant IA d'interroger un service comme AXION. |
 | **PWA** | Une application web installable depuis le navigateur, sans magasin d'applications. |
-| **Carte à partager** | L'image d'une page publique, créée à la demande. Voir [Développeurs](developpeurs.md#les-cartes-à-partager). |

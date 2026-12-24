@@ -15,7 +15,6 @@ assez de contenu réel, elle n'est pas proposée aux moteurs de recherche.
 - [Résultats du jour](#résultats-du-jour)
 - [Confrontations](#confrontations)
 - [Domination de la semaine](#domination-de-la-semaine)
-- [Intégrer AXION](#intégrer-axion)
 - [Six langues](#six-langues)
 
 ## Le parcours d'un match
@@ -83,21 +82,6 @@ rencontres entre les deux équipes, et les questions fréquentes sur leur histor
 `/domination/AAAA-wNN` ([la dernière semaine](https://axionsport.fr/domination)) : chaque lundi, AXION
 classe les matchs de la semaine écoulée où une équipe a le plus dominé le jeu, à partir de la
 pression mesurée minute par minute. Le classement est figé : ses chiffres ne changent plus.
-
-## Intégrer AXION
-
-<img src="../assets/captures/pages/integrer.webp" alt="La page Intégrer AXION : choix du match, thème, langue et code à copier" width="100%" />
-
-[/integrer](https://axionsport.fr/integrer/) : un bandeau **gratuit** qui montre quelle équipe pousse,
-minute par minute, à poser sur un site ou une scène de stream (source navigateur).
-
-| Réglage | Choix |
-|---|---|
-| Match | Automatique (le match le plus intense du moment), une équipe, ou un match précis |
-| Thème | Sombre, clair ou transparent |
-| Langue | Français ou anglais |
-
-Le code à copier est un simple `iframe`. Le bandeau se met à jour tout seul.
 
 ## Six langues
 

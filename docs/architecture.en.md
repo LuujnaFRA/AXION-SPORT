@@ -19,11 +19,10 @@ flowchart LR
     subgraph S3["Publish"]
         E["Application<br/>web · PWA · Android"]
         F["Public pages<br/>6 languages"]
-        G["Open services<br/>MCP · cards · banner"]
     end
     A --> C --> E
     B --> D --> E
-    C --> F --> G
+    C --> F
 ```
 
 ## The life of a match
@@ -62,25 +61,14 @@ sequenceDiagram
     S-->>U: notification when an alert fires
 ```
 
-## A shareable card
-
-```mermaid
-flowchart LR
-    P["Address<br/>/carte/en/match/…"] --> Q{"Already<br/>drawn?"}
-    Q -- yes --> R["Image served<br/>from the copy"]
-    Q -- no --> T["Public data<br/>of the match"] --> V["SVG or JPEG<br/>drawing"] --> R
-```
-
-The SVG carries its fonts, crests and animation: it loads nothing external and respects the “reduce motion” setting.
-
 ## Principles
 
 | Principle | In practice |
 |---|---|
 | Never make things up | A missing statistic is shown as missing |
 | Measure, never promise | Pressure describes play; the matrix estimates. No result is guaranteed |
-| Same data everywhere | App, pages, cards and MCP server read the same record |
+| Same data everywhere | App and public pages read the same record |
 | Lightweight | Public pages readable without scripts, images at the right size |
-| Privacy | No account data in the open services |
+| Privacy | No account data in public pages |
 
-See also : [Technology](technologie.md) · [Developers](developers.md) · [Privacy and security](confidentialite-securite.md)
+See also : [Technology](technologie.md) · [Privacy and security](confidentialite-securite.md)

@@ -10,23 +10,16 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
 ### Ajouté
 
-- **La commande** : `npx github:LuujnaFRA/AXION-SPORT aujourdhui` affiche les matchs du jour, les scores et la pression
-  dans un terminal, en français ou en anglais.
-- **Le client JavaScript** : un fichier sans dépendance, avec ses types TypeScript.
-- **Les exemples** : Node, TypeScript, Python, curl, PowerShell, page HTML et réglages MCP pour Claude, Cursor et VS Code.
 - **Des images en direct** dans la page d'accueil : les matchs du jour et la domination de la semaine viennent
   d'axionsport.fr et changent toutes seules.
 - Une bannière animée, dans les six langues, qui suit le thème clair ou sombre.
-- [Développeurs](docs/developpeurs.md) et [Architecture](docs/architecture.md), en français et en anglais ;
-  [Lexique](docs/lexique.md) ; [Kit de presse](docs/presse.md).
+- [Architecture](docs/architecture.md), en français et en anglais ; [Lexique](docs/lexique.md) ;
+  [Kit de presse](docs/presse.md).
 - Contribution, code de conduite, aide, citation, notes pour les agents de code, modèles d'issue et de demande.
-- Contrôles automatiques de la commande sur Linux, Windows et macOS, et publication des versions à partir d'un tag.
 
 ### Modifié
 
-- Page d'accueil réorganisée dans les six langues : accès rapides, le site en direct, outils pour les développeurs.
-- Licence : le code de la commande, du client et des exemples peut être réutilisé pour interroger les services publics
-  d'AXION, avec mention de la source.
+- Page d'accueil réorganisée dans les six langues : accès rapides et le site en direct.
 
 ## [4.0.0] - 2026-12-22
 
@@ -37,7 +30,6 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
   suivent le thème clair ou sombre de GitHub.
 - La vidéo d'accueil : aperçu animé dans chaque langue et visite complète de 2 min 22 en MP4.
 - [Probabilités](docs/probabilites.md) : la matrice des 36 scores, les matchs pris en compte, le calcul et ses limites.
-- Exemple de configuration du serveur MCP public pour les assistants IA.
 - Visuels du Play Store et 43 captures neuves, sur ordinateur et téléphone, en clair et en sombre.
 
 ### Modifié
@@ -59,13 +51,12 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
 - README traduit en espagnol et en portugais, en plus du français et de l'anglais.
 - [Les pages des matchs](docs/pages-des-matchs.md) : matchs du jour, avant-match, résumé, résultats,
-  confrontations, domination de la semaine et bandeau « Intégrer AXION », en six langues.
+  confrontations et domination de la semaine, en six langues.
 - [Le guide et l'aide](docs/guide-et-aide.md) : le nouveau guide en 9 chapitres, les écrans annotés,
   le simulateur, les boutons « ? » et la vidéo de 40 secondes.
 - 17 nouvelles captures (12 sur ordinateur, 5 sur smartphone) et une nouvelle image d'ouverture.
 - 34 icônes SVG aux couleurs d'AXION, à la place des émojis.
-- Série de connexion, comparatif accès gratuit et AXION Pro, les 10 filtres du cockpit, points
-  d'accès pour les agents IA (llms.txt, guide en Markdown, serveur MCP).
+- Série de connexion, comparatif accès gratuit et AXION Pro, les 10 filtres du cockpit.
 
 ### Modifié
 
@@ -75,7 +66,7 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 - Délais du support : sous 24 h pour une demande standard, sous 12 h avec AXION Pro.
 - Langues : application en français, anglais, espagnol et portugais.
 - Parrainage : la semaine d'AXION Pro est acquise quand le filleul reste abonné 14 jours.
-- Technologie : principes publics du moteur PRYVX, niveaux de données, référencement et agents IA.
+- Technologie : principes publics du moteur PRYVX et niveaux de données.
 - Capture de l'onglet Abonnement : le bloc de l'ancienne pause est retiré.
 
 ### Retiré

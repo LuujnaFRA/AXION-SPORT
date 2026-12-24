@@ -60,7 +60,6 @@ Polices · Fonts : **Space Grotesk** (titres), **Inter** (textes), **Space Mono*
 | Captures de l'application · App screenshots | [captures.md](captures.md) |
 | Visuels Google Play | [assets/play-store](../assets/play-store) |
 | Vidéo de présentation · Presentation video | [axionsport.fr/tuto](https://axionsport.fr/tuto/) · [MP4](https://github.com/LuujnaFRA/AXION-SPORT/raw/main/assets/video/axion-visite-complete.mp4) |
-| Carte d'un match, à la demande · Match card on demand | [Développeurs](developpeurs.md#les-cartes-à-partager) · [Developers](developers.md#shareable-cards) |
 
 Les images du kit peuvent illustrer un article sur AXION SPORT, avec la mention « AXION SPORT » et un lien vers
 axionsport.fr. Pour tout autre usage, écrivez-nous. *Press kit images may illustrate an article about AXION SPORT, credited
