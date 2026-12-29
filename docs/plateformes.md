@@ -1,0 +1,74 @@
+# Plateformes
+
+[← Documentation](README.md)
+
+<img src="../assets/visuels/fr/bande-appareils.svg" alt="Web, Android, iPhone, 6 langues" width="100%" />
+
+AXION fonctionne partout, avec **un seul compte** : vos favoris, vos alertes et votre abonnement
+vous suivent d'un appareil à l'autre. AXION Pro permet deux appareils connectés en même temps
+(par exemple un ordinateur et un smartphone).
+
+| Plateforme | Accès | Installation |
+|---|---|---|
+| <img src="../assets/icons/web.svg" width="22" alt="" /> Site web | [axionsport.fr](https://axionsport.fr) | Aucune |
+| <img src="../assets/icons/installer.svg" width="22" alt="" /> Application installable | [axionsport.fr](https://axionsport.fr) | En deux gestes, voir ci-dessous |
+| <img src="../assets/icons/android.svg" width="22" alt="" /> Android | [Google Play](https://play.google.com/store/apps/details?id=fr.axionsport.app) | Depuis Google Play |
+
+## Site web
+
+Ouvrez [axionsport.fr](https://axionsport.fr) dans un navigateur récent (Chrome, Edge, Firefox,
+Safari). Sur grand écran, la liste des matchs en direct s'affiche en grille.
+
+<img src="../assets/pages/direct.webp" alt="Les matchs en direct sur ordinateur" width="100%" />
+
+## Application installable
+
+L'application installable s'ouvre en plein écran depuis une icône, comme une application native,
+et reçoit les notifications.
+
+### Android (Chrome)
+
+Ouvrez [axionsport.fr](https://axionsport.fr), puis le menu **⋮ › Installer l'application**. Vous
+pouvez aussi installer directement l'[application Android](#android).
+
+### iPhone et iPad
+
+Ouvrez [axionsport.fr](https://axionsport.fr) dans **Safari**, puis **Partager › Sur l'écran
+d'accueil**. Les notifications application fermée nécessitent iOS 16.4 ou plus récent.
+
+### Ordinateur (Chrome, Edge)
+
+Cliquez sur l'icône d'installation dans la barre d'adresse, ou acceptez la bannière proposée par AXION.
+
+## Android
+
+<a href="https://play.google.com/store/apps/details?id=fr.axionsport.app"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/visuels/fr/bouton-google-play-sombre.svg" /><img height="50" alt="AXION SPORT sur Google Play" src="../assets/visuels/fr/bouton-google-play-clair.svg" /></picture></a>
+
+L'application officielle AXION est publiée sur Google Play par l'éditeur d'AXION. L'abonnement AXION Pro pris dans l'application est géré par Google Play.
+
+Téléchargez AXION uniquement depuis Google Play ou depuis axionsport.fr : aucun autre canal
+n'est officiel.
+
+## Langues
+
+| Où | Langues |
+|---|---|
+| L'application et le guide | Français, anglais, espagnol, portugais, allemand, italien |
+| La vidéo de présentation ([page vidéo](https://axionsport.fr/tuto/)) | Sous-titres en français, anglais, espagnol et portugais |
+| Les pages publiques des matchs | Français, anglais, espagnol, portugais, allemand, italien |
+
+Le sélecteur de langue, en haut de l'écran, change la langue à tout moment.
+
+## Thème clair ou sombre
+
+Le bouton soleil / lune de l'en-tête bascule entre le **thème clair** et le **thème sombre**. Le
+choix est mémorisé sur l'appareil.
+
+<table>
+<tr>
+<td width="25%"><img src="../assets/telephone/01-affiche.webp" alt="L’affiche du jour" width="100%" /></td>
+<td width="25%"><img src="../assets/telephone/03-pression.webp" alt="La pression en direct" width="100%" /></td>
+<td width="25%"><img src="../assets/telephone/04-matrice-des-scores.webp" alt="La matrice des scores" width="100%" /></td>
+<td width="25%"><img src="../assets/telephone/08-calendrier.webp" alt="Le calendrier" width="100%" /></td>
+</tr>
+</table>
