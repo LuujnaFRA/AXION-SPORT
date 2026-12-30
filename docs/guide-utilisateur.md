@@ -18,8 +18,8 @@ Le guide complet, en 9 chapitres avec écrans annotés et simulateur, se trouve 
 
 ## 1. Découvrir AXION en 1 minute
 
-Regardez la [vidéo de présentation](https://axionsport.fr/tuto/) (1 min 06) : les meilleures probabilités,
-la flamme au-dessus de 85 %, les 5 ou 10 derniers matchs, la matrice des scores et vos sélections. Le programme et les résultats sont accessibles sans compte.
+Regardez la [vidéo de présentation](https://axionsport.fr/tuto/) (32 secondes) : les compétitions,
+la pression minute par minute, plus de 80 probabilités et la matrice des 36 scores. Le programme et les résultats sont accessibles sans compte.
 
 ## 2. Créer son compte
 

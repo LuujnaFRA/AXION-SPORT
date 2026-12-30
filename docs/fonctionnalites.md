@@ -119,7 +119,7 @@ courbes, prête à publier sur les réseaux sociaux ou à envoyer.
 
 - **[Guide](https://axionsport.fr/guide)** en 9 chapitres : écrans annotés repère par repère, simulateur du filtre EV+, récapitulatif, questions fréquentes, recherche et adresses directes par chapitre.
 - **Boutons « ? »** sur la liste des matchs, dans le Centre d'alertes et dans Mon compte : ils ouvrent le bon chapitre.
-- **[Vidéo de présentation](https://axionsport.fr/tuto/)** : les probabilités expliquées en 1 min 06, sous-titrées en quatre langues.
+- **[Vidéo de présentation](https://axionsport.fr/tuto/)** : AXION SPORT en 32 secondes, sous-titré en six langues.
 
 Détails : [Le guide et l'aide](guide-et-aide.md).
 

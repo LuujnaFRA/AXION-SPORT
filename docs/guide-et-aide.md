@@ -62,9 +62,9 @@ Le guide s'ouvre directement au bon chapitre ; la fenêtre d'origine se referme 
 | Vidéo | Durée | Où la voir |
 |---|---|---|
 | **Tout AXION en 9 chapitres** | 3 min 24 | [Le guide](https://axionsport.fr/guide) |
-| **Les probabilités AXION** | 1 min 06 | [La page vidéo](https://axionsport.fr/tuto/) |
+| **AXION SPORT, tout le football dans un seul écran** | 32 s | [La page vidéo](https://axionsport.fr/tuto/) |
 
-La page vidéo propose des sous-titres en français, anglais, espagnol et portugais, et la transcription complète.
+La page vidéo propose des sous-titres dans les six langues et la description de chaque scène.
 
 ## Rechercher, reprendre, partager
 

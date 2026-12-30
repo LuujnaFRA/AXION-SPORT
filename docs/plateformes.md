@@ -54,7 +54,7 @@ n'est officiel.
 | Où | Langues |
 |---|---|
 | L'application et le guide | Français, anglais, espagnol, portugais, allemand, italien |
-| La vidéo de présentation ([page vidéo](https://axionsport.fr/tuto/)) | Sous-titres en français, anglais, espagnol et portugais |
+| La vidéo de présentation ([page vidéo](https://axionsport.fr/tuto/)) | Sous-titres dans les six langues |
 | Les pages publiques des matchs | Français, anglais, espagnol, portugais, allemand, italien |
 
 Le sélecteur de langue, en haut de l'écran, change la langue à tout moment.
