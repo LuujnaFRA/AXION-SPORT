@@ -2,7 +2,7 @@
 
 [← Documentation](README.md)
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/bande-appareils-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/bande-appareils.avif" /><img width="1920" height="320" alt="Web, Android, iPhone, 6 langues" src="../assets/visuels/fr/bande-appareils.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/bande-appareils-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/bande-appareils.avif" /><img width="100%" alt="Web, Android, iPhone, 6 langues" src="../assets/visuels/fr/bande-appareils.webp" /></picture>
 
 AXION fonctionne partout, avec **un seul compte** : vos favoris, vos alertes et votre abonnement
 vous suivent d'un appareil à l'autre. AXION Pro permet deux appareils connectés en même temps

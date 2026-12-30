@@ -30,7 +30,7 @@ l’essai de trois jours est réservé aux abonnements éligibles sur Google Pla
 
 ## 3. Lire une carte de match
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/03-pression-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/03-pression.avif" /><img width="1920" height="1080" alt="La carte d’un match et sa courbe de pression" src="../assets/visuels/fr/03-pression.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/03-pression-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/03-pression.avif" /><img width="100%" alt="La carte d’un match et sa courbe de pression" src="../assets/visuels/fr/03-pression.webp" /></picture>
 
 De haut en bas :
 
@@ -81,7 +81,7 @@ Le signal décrit une domination mesurée. Ce n'est pas une prédiction : une é
 
 ## 7. Lire la matrice des scores
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice.avif" /><img width="1920" height="1080" alt="La matrice des scores" src="../assets/visuels/fr/04-matrice.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice.avif" /><img width="100%" alt="La matrice des scores" src="../assets/visuels/fr/04-matrice.webp" /></picture>
 
 1. Ouvrez une carte et touchez **Probabilité**.
 2. Choisissez **5 matchs** pour la forme du moment, **10 matchs** pour une tendance plus stable.

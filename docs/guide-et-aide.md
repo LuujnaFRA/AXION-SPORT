@@ -40,7 +40,7 @@ explication. Sur ordinateur, l'écran reste visible pendant que l'on lit la lég
 
 La matrice des scores est expliquée de la même façon, avec un exemple :
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice.avif" /><img width="1920" height="1080" alt="La matrice des scores" src="../assets/visuels/fr/04-matrice.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice.avif" /><img width="100%" alt="La matrice des scores" src="../assets/visuels/fr/04-matrice.webp" /></picture>
 
 ## Le simulateur du filtre EV+
 

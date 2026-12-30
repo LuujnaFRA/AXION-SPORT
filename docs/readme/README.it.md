@@ -2,7 +2,7 @@
 
 [Français](../../README.md)　·　[English](README.en.md)　·　[Español](README.es.md)　·　**Italiano**　·　[Português](README.pt.md)　·　[Deutsch](README.de.md)
 
-<a href="https://axionsport.fr/it/oggi"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/00-banniere-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/00-banniere.avif" /><img width="1920" height="936" alt="AXION SPORT · La partita, oltre il risultato" src="../../assets/visuels/it/00-banniere.webp" /></picture></a>
+<a href="https://axionsport.fr/it/oggi"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/00-banniere-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/00-banniere.avif" /><img width="100%" alt="AXION SPORT · La partita, oltre il risultato" src="../../assets/visuels/it/00-banniere.webp" /></picture></a>
 
 <br />
 
@@ -14,13 +14,13 @@
 
 78° minuto: il punteggio è fermo da mezz’ora, eppure la partita ha cambiato padrone. **AXION SPORT** ti mostra quale squadra prende il sopravvento, minuto per minuto, e ti prepara a ogni sfida prima del fischio d’inizio.
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-chiffres-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-chiffres.avif" /><img width="1920" height="310" alt="1.500+ competizioni seguite · 80+ probabilità a partita · 36 punteggi in una griglia · 6 lingue" src="../../assets/visuels/it/bande-chiffres.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-chiffres-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-chiffres.avif" /><img width="100%" alt="1.500+ competizioni seguite · 80+ probabilità a partita · 36 punteggi in una griglia · 6 lingue" src="../../assets/visuels/it/bande-chiffres.webp" /></picture>
 
 [La partita del giorno](#la-partita-del-giorno) · [Le probabilità](#le-probabilità) · [La pressione in diretta](#la-pressione-in-diretta) · [La griglia dei punteggi](#la-griglia-dei-punteggi) · [La classifica del giorno](#la-classifica-del-giorno) · [Le tue selezioni](#le-tue-selezioni) · [Le statistiche](#le-statistiche) · [Il calendario](#il-calendario) · [Otto filtri per tenere solo l’essenziale](#otto-filtri-per-tenere-solo-lessenziale) · [Gratis o Pro](#gratis-o-pro) · [Domande frequenti](#domande-frequenti)
 
 ## La partita del giorno
 
-<a href="https://axionsport.fr/calendrier"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/01-affiche-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/01-affiche.avif" /><img width="1920" height="1080" alt="La grande partita inizia qui" src="../../assets/visuels/it/01-affiche.webp" /></picture></a>
+<a href="https://axionsport.fr/calendrier"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/01-affiche-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/01-affiche.avif" /><img width="100%" alt="La grande partita inizia qui" src="../../assets/visuels/it/01-affiche.webp" /></picture></a>
 
 La sfida più bella del giorno ti aspetta in cima al calendario, con il conto alla rovescia. Un tocco apre il pre-partita completo.
 
@@ -28,11 +28,11 @@ La sfida più bella del giorno ti aspetta in cima al calendario, con il conto al
 
 ## La tua serata di calcio
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-parcours-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-parcours.avif" /><img width="1920" height="370" alt="Scegli la sfida del giorno · Prepara il pre-partita · Segui la pressione in diretta · Rivivi la svolta della partita" src="../../assets/visuels/it/bande-parcours.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-parcours-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-parcours.avif" /><img width="100%" alt="Scegli la sfida del giorno · Prepara il pre-partita · Segui la pressione in diretta · Rivivi la svolta della partita" src="../../assets/visuels/it/bande-parcours.webp" /></picture>
 
 ## Le probabilità
 
-<a href="https://axionsport.fr/articles/probabilites-match-football-matrice-des-scores"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/02-probabilites-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/02-probabilites.avif" /><img width="1920" height="1080" alt="Oltre 80 probabilità a partita" src="../../assets/visuels/it/02-probabilites.webp" /></picture></a>
+<a href="https://axionsport.fr/articles/probabilites-match-football-matrice-des-scores"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/02-probabilites-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/02-probabilites.avif" /><img width="100%" alt="Oltre 80 probabilità a partita" src="../../assets/visuels/it/02-probabilites.webp" /></picture></a>
 
 Gol, tempi, squadre che segnano: ogni scenario ha la sua percentuale, calcolata sulle **ultime 5 o 10 partite ufficiali** delle due squadre. La fiamma segnala le più solide, sopra l’85%.
 
@@ -40,7 +40,7 @@ Gol, tempi, squadre che segnano: ogni scenario ha la sua percentuale, calcolata 
 
 ## La pressione in diretta
 
-<a href="https://axionsport.fr/terminal"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/03-pression-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/03-pression.avif" /><img width="1920" height="1080" alt="La pressione, minuto per minuto" src="../../assets/visuels/it/03-pression.webp" /></picture></a>
+<a href="https://axionsport.fr/terminal"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/03-pression-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/03-pression.avif" /><img width="100%" alt="La pressione, minuto per minuto" src="../../assets/visuels/it/03-pression.webp" /></picture></a>
 
 Blu in casa, rosso in trasferta. L’indice **PRYVX** valuta la pressione offensiva di ogni squadra da 0 a 100. Vedi il momento esatto in cui la partita gira, anche quando il punteggio non cambia.
 
@@ -48,7 +48,7 @@ Blu in casa, rosso in trasferta. L’indice **PRYVX** valuta la pressione offens
 
 ## La griglia dei punteggi
 
-<a href="https://axionsport.fr/articles/probabilites-match-football-matrice-des-scores"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/04-matrice-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/04-matrice.avif" /><img width="1920" height="1080" alt="36 punteggi a colpo d’occhio" src="../../assets/visuels/it/04-matrice.webp" /></picture></a>
+<a href="https://axionsport.fr/articles/probabilites-match-football-matrice-des-scores"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/04-matrice-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/04-matrice.avif" /><img width="100%" alt="36 punteggi a colpo d’occhio" src="../../assets/visuels/it/04-matrice.webp" /></picture></a>
 
 Dallo 0–0 al 5–5, una sola griglia riunisce tutti i punteggi. Più la casella è accesa, più il punteggio è probabile. I primi tre sono in evidenza sotto la griglia.
 
@@ -56,7 +56,7 @@ Dallo 0–0 al 5–5, una sola griglia riunisce tutti i punteggi. Più la casell
 
 ## La classifica del giorno
 
-<a href="https://axionsport.fr/calendrier?vue=probabilites"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/05-top-du-jour-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/05-top-du-jour.avif" /><img width="1920" height="1080" alt="Il meglio del giorno, già ordinato" src="../../assets/visuels/it/05-top-du-jour.webp" /></picture></a>
+<a href="https://axionsport.fr/calendrier?vue=probabilites"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/05-top-du-jour-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/05-top-du-jour.avif" /><img width="100%" alt="Il meglio del giorno, già ordinato" src="../../assets/visuels/it/05-top-du-jour.webp" /></picture></a>
 
 Tutte le partite della giornata, dalla probabilità più alta alla più bassa. Vai dritto a ciò che conta, senza aprire le partite una a una.
 
@@ -64,7 +64,7 @@ Tutte le partite della giornata, dalla probabilità più alta alla più bassa. V
 
 ## Le tue selezioni
 
-<a href="https://axionsport.fr/calendrier?vue=probabilites"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/06-selections-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/06-selections.avif" /><img width="1920" height="1080" alt="Salva le tue selezioni" src="../../assets/visuels/it/06-selections.webp" /></picture></a>
+<a href="https://axionsport.fr/calendrier?vue=probabilites"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/06-selections-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/06-selections.avif" /><img width="100%" alt="Salva le tue selezioni" src="../../assets/visuels/it/06-selections.webp" /></picture></a>
 
 Tocca la stella: la probabilità viene salvata con la percentuale originale. La ritrovi fino a **30 giorni dopo la partita** per confrontarla con ciò che è successo davvero.
 
@@ -72,7 +72,7 @@ Tocca la stella: la probabilità viene salvata con la percentuale originale. La 
 
 ## Le statistiche
 
-<a href="https://axionsport.fr/guide/carte"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/07-statistiques-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/07-statistiques.avif" /><img width="1920" height="1080" alt="xG, tiri, corner in diretta" src="../../assets/visuels/it/07-statistiques.webp" /></picture></a>
+<a href="https://axionsport.fr/guide/carte"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/07-statistiques-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/07-statistiques.avif" /><img width="100%" alt="xG, tiri, corner in diretta" src="../../assets/visuels/it/07-statistiques.webp" /></picture></a>
 
 Possesso, xG, tiri in porta, corner, falli, cartellini: i numeri delle due squadre a confronto, accanto alla curva. Un gol dopo un assedio e un gol contro l’andamento del gioco non si leggono più allo stesso modo.
 
@@ -80,7 +80,7 @@ Possesso, xG, tiri in porta, corner, falli, cartellini: i numeri delle due squad
 
 ## Il calendario
 
-<a href="https://axionsport.fr/calendrier"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/08-calendrier-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/08-calendrier.avif" /><img width="1920" height="1080" alt="Tutte le partite, giorno per giorno" src="../../assets/visuels/it/08-calendrier.webp" /></picture></a>
+<a href="https://axionsport.fr/calendrier"><picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/08-calendrier-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/08-calendrier.avif" /><img width="100%" alt="Tutte le partite, giorno per giorno" src="../../assets/visuels/it/08-calendrier.webp" /></picture></a>
 
 Trenta giorni di calcio davanti a te, per competizione, paese o orario. Cerca la tua squadra, aggiungila ai preferiti e non perdere più un calcio d’inizio.
 
@@ -121,7 +121,7 @@ Ogni filtro può diventare un avviso, con il suono che preferisci.
 
 ## Sempre con te
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-appareils-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-appareils.avif" /><img width="1920" height="320" alt="Sempre con te" src="../../assets/visuels/it/bande-appareils.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-appareils-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../../assets/visuels/it/bande-appareils.avif" /><img width="100%" alt="Sempre con te" src="../../assets/visuels/it/bande-appareils.webp" /></picture>
 
 Un solo account sul **web**, su **Android** e nella schermata Home del tuo **iPhone**. Preferiti, avvisi e badge ti seguono, con tema chiaro o scuro, in italiano, francese, inglese, spagnolo, portoghese e tedesco.
 

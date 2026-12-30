@@ -18,7 +18,7 @@ reprennent les vraies données du match : aucune statistique n'y est inventée.
 
 ## Le parcours d'un match
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/bande-parcours-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/bande-parcours.avif" /><img width="1920" height="370" alt="Choisissez, préparez, suivez, revivez" src="../assets/visuels/fr/bande-parcours.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/bande-parcours-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/bande-parcours.avif" /><img width="100%" alt="Choisissez, préparez, suivez, revivez" src="../assets/visuels/fr/bande-parcours.webp" /></picture>
 
 ## Matchs du jour
 

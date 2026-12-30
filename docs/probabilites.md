@@ -5,9 +5,9 @@
 Le troisième bouton de chaque carte, **Probabilité**, ouvre la matrice des scores : 36 scores estimés
 avant le coup d'envoi, à partir des vrais derniers matchs des deux équipes.
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/02-probabilites-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/02-probabilites.avif" /><img width="1920" height="1080" alt="Les meilleures probabilités du match" src="../assets/visuels/fr/02-probabilites.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/02-probabilites-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/02-probabilites.avif" /><img width="100%" alt="Les meilleures probabilités du match" src="../assets/visuels/fr/02-probabilites.webp" /></picture>
 
-<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice.avif" /><img width="1920" height="1080" alt="La matrice des 36 scores et les trois scores en tête" src="../assets/visuels/fr/04-matrice.webp" /></picture>
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice.avif" /><img width="100%" alt="La matrice des 36 scores et les trois scores en tête" src="../assets/visuels/fr/04-matrice.webp" /></picture>
 
 <sub>Matchs d’exemple.</sub>
 
