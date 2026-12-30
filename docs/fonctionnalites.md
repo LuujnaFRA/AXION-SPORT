@@ -56,7 +56,7 @@ Chaque équipe a sa courbe, **bleue à domicile, rouge à l'extérieur**, sur la
 - La mi-temps est matérialisée par une bande dédiée.
 - Entre deux actualisations, la courbe glisse vers la nouvelle valeur, sans saut.
 
-<img src="../assets/visuels/fr/03-pression.svg" alt="Deux cartes de match avec leur courbe de pression" width="100%" />
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/03-pression-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/03-pression.avif" /><img width="1920" height="1080" alt="Deux cartes de match avec leur courbe de pression" src="../assets/visuels/fr/03-pression.webp" /></picture>
 
 ## La carte d'un match
 
@@ -72,7 +72,7 @@ Chaque carte se déplie pour approfondir :
 Quand une compétition ne fournit pas de statistiques, AXION ne les invente pas : la carte affiche
 « Stats indisponibles » et la courbe devient une estimation, signalée comme telle.
 
-<img src="../assets/visuels/fr/07-statistiques.svg" alt="xG, tirs et corners des deux équipes" width="100%" />
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/07-statistiques-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/07-statistiques.avif" /><img width="1920" height="1080" alt="xG, tirs et corners des deux équipes" src="../assets/visuels/fr/07-statistiques.webp" /></picture>
 
 ## Les probabilités
 
@@ -81,7 +81,7 @@ Choisissez les **5 ou 10 derniers matchs officiels** de chaque équipe : AXION e
 avant le coup d'envoi. Réservé à AXION Pro.
 [Tout comprendre](probabilites.md)
 
-<img src="../assets/visuels/fr/04-matrice.svg" alt="La matrice des 36 scores" width="100%" />
+<picture><source type="image/avif" media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice-tel.avif" /><source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/04-matrice.avif" /><img width="1920" height="1080" alt="La matrice des 36 scores" src="../assets/visuels/fr/04-matrice.webp" /></picture>
 
 ## Les filtres
 

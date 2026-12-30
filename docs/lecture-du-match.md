@@ -4,7 +4,7 @@
 
 Le [simulateur du guide](https://axionsport.fr/guide/filtres) s’ouvre sur une équipe à domicile menée d’un but. Commencez par lire la dernière valeur de chaque courbe. Remontez ensuite de cinq minutes pour voir comment l’écart s’est creusé.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/visuels/fr/exemple-78e-sombre.svg" /><img src="../assets/visuels/fr/exemple-78e-clair.svg" alt="78e minute, 0–1 au score et 63 à 21 en pression" width="100%" /></picture>
+<picture><source type="image/avif" media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/exemple-78e-sombre.avif" /><source type="image/avif" media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="../assets/visuels/fr/exemple-78e-clair.avif" /><source media="(prefers-color-scheme: dark)" srcset="../assets/visuels/fr/exemple-78e-sombre.webp" /><img width="1200" height="480" alt="78e minute, 0–1 au score et 63 à 21 en pression" src="../assets/visuels/fr/exemple-78e-clair.webp" /></picture>
 
 ## Essayez quatre situations
 
